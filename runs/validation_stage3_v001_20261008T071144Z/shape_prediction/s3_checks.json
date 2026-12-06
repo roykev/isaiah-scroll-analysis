@@ -1,0 +1,22 @@
+{
+ "reproduction": {
+  "wikimedia_rows": 390,
+  "identical": true
+ },
+ "zenodo_identity": {
+  "n_components": 42016,
+  "reextracted_measurements_identical": true,
+  "fields": [
+   "x",
+   "y",
+   "w",
+   "h",
+   "area",
+   "stroke_px",
+   "stroke_rel",
+   "column",
+   "line",
+   "global_line"
+  ]
+ }
+}

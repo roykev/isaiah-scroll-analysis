@@ -1,0 +1,3 @@
+run,n_lines,margin_lines,first_eligible_cut_after,last_eligible_cut_after,n_eligible_cuts
+wikimedia full (54 columns),1608,179,7:4,48:13,1251
+wikimedia matched (52 columns),1548,179,7:4,48:13,1191

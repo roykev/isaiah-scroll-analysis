@@ -1,0 +1,230 @@
+{
+ "wikimedia_crops_equal_frozen_cache_signature": {
+  "passed": true,
+  "detail": ""
+ },
+ "wikimedia_col01_all_components_matched": {
+  "passed": true,
+  "detail": "863 comps"
+ },
+ "wikimedia_col02_all_components_matched": {
+  "passed": true,
+  "detail": "705 comps"
+ },
+ "wikimedia_col03_all_components_matched": {
+  "passed": true,
+  "detail": "748 comps"
+ },
+ "wikimedia_col04_all_components_matched": {
+  "passed": true,
+  "detail": "749 comps"
+ },
+ "wikimedia_col05_all_components_matched": {
+  "passed": true,
+  "detail": "778 comps"
+ },
+ "wikimedia_col06_all_components_matched": {
+  "passed": true,
+  "detail": "714 comps"
+ },
+ "wikimedia_col07_all_components_matched": {
+  "passed": true,
+  "detail": "644 comps"
+ },
+ "wikimedia_col08_all_components_matched": {
+  "passed": true,
+  "detail": "904 comps"
+ },
+ "wikimedia_col09_all_components_matched": {
+  "passed": true,
+  "detail": "907 comps"
+ },
+ "wikimedia_col10_all_components_matched": {
+  "passed": true,
+  "detail": "1082 comps"
+ },
+ "wikimedia_col11_all_components_matched": {
+  "passed": true,
+  "detail": "1129 comps"
+ },
+ "wikimedia_col12_all_components_matched": {
+  "passed": true,
+  "detail": "972 comps"
+ },
+ "wikimedia_col13_all_components_matched": {
+  "passed": true,
+  "detail": "968 comps"
+ },
+ "wikimedia_col14_all_components_matched": {
+  "passed": true,
+  "detail": "950 comps"
+ },
+ "wikimedia_col15_all_components_matched": {
+  "passed": true,
+  "detail": "952 comps"
+ },
+ "wikimedia_col16_all_components_matched": {
+  "passed": true,
+  "detail": "902 comps"
+ },
+ "wikimedia_col17_all_components_matched": {
+  "passed": true,
+  "detail": "935 comps"
+ },
+ "wikimedia_col18_all_components_matched": {
+  "passed": true,
+  "detail": "866 comps"
+ },
+ "wikimedia_col19_all_components_matched": {
+  "passed": true,
+  "detail": "873 comps"
+ },
+ "wikimedia_col20_all_components_matched": {
+  "passed": true,
+  "detail": "807 comps"
+ },
+ "wikimedia_col21_all_components_matched": {
+  "passed": true,
+  "detail": "698 comps"
+ },
+ "wikimedia_col22_all_components_matched": {
+  "passed": true,
+  "detail": "841 comps"
+ },
+ "wikimedia_col23_all_components_matched": {
+  "passed": true,
+  "detail": "1031 comps"
+ },
+ "wikimedia_col24_all_components_matched": {
+  "passed": true,
+  "detail": "886 comps"
+ },
+ "wikimedia_col25_all_components_matched": {
+  "passed": true,
+  "detail": "986 comps"
+ },
+ "wikimedia_col26_all_components_matched": {
+  "passed": true,
+  "detail": "821 comps"
+ },
+ "wikimedia_col27_all_components_matched": {
+  "passed": true,
+  "detail": "771 comps"
+ },
+ "wikimedia_col28_all_components_matched": {
+  "passed": true,
+  "detail": "1018 comps"
+ },
+ "wikimedia_col29_all_components_matched": {
+  "passed": true,
+  "detail": "859 comps"
+ },
+ "wikimedia_col30_all_components_matched": {
+  "passed": true,
+  "detail": "1005 comps"
+ },
+ "wikimedia_col31_all_components_matched": {
+  "passed": true,
+  "detail": "938 comps"
+ },
+ "wikimedia_col32_all_components_matched": {
+  "passed": true,
+  "detail": "864 comps"
+ },
+ "wikimedia_col33_all_components_matched": {
+  "passed": true,
+  "detail": "899 comps"
+ },
+ "wikimedia_col34_all_components_matched": {
+  "passed": true,
+  "detail": "942 comps"
+ },
+ "wikimedia_col35_all_components_matched": {
+  "passed": true,
+  "detail": "818 comps"
+ },
+ "wikimedia_col36_all_components_matched": {
+  "passed": true,
+  "detail": "980 comps"
+ },
+ "wikimedia_col37_all_components_matched": {
+  "passed": true,
+  "detail": "844 comps"
+ },
+ "wikimedia_col38_all_components_matched": {
+  "passed": true,
+  "detail": "858 comps"
+ },
+ "wikimedia_col39_all_components_matched": {
+  "passed": true,
+  "detail": "1034 comps"
+ },
+ "wikimedia_col40_all_components_matched": {
+  "passed": true,
+  "detail": "945 comps"
+ },
+ "wikimedia_col41_all_components_matched": {
+  "passed": true,
+  "detail": "933 comps"
+ },
+ "wikimedia_col42_all_components_matched": {
+  "passed": true,
+  "detail": "945 comps"
+ },
+ "wikimedia_col43_all_components_matched": {
+  "passed": true,
+  "detail": "783 comps"
+ },
+ "wikimedia_col44_all_components_matched": {
+  "passed": true,
+  "detail": "705 comps"
+ },
+ "wikimedia_col45_all_components_matched": {
+  "passed": true,
+  "detail": "776 comps"
+ },
+ "wikimedia_col46_all_components_matched": {
+  "passed": true,
+  "detail": "846 comps"
+ },
+ "wikimedia_col47_all_components_matched": {
+  "passed": true,
+  "detail": "938 comps"
+ },
+ "wikimedia_col48_all_components_matched": {
+  "passed": true,
+  "detail": "1005 comps"
+ },
+ "wikimedia_col49_all_components_matched": {
+  "passed": true,
+  "detail": "1141 comps"
+ },
+ "wikimedia_col50_all_components_matched": {
+  "passed": true,
+  "detail": "881 comps"
+ },
+ "wikimedia_col51_all_components_matched": {
+  "passed": true,
+  "detail": "926 comps"
+ },
+ "wikimedia_col52_all_components_matched": {
+  "passed": true,
+  "detail": "604 comps"
+ },
+ "wikimedia_col53_all_components_matched": {
+  "passed": true,
+  "detail": "832 comps"
+ },
+ "wikimedia_col54_all_components_matched": {
+  "passed": true,
+  "detail": "604 comps"
+ },
+ "component_acf_pairs_positive_all_lags": {
+  "passed": true,
+  "detail": ""
+ },
+ "frozen_inputs_unchanged": {
+  "passed": true,
+  "detail": "57 files"
+ }
+}

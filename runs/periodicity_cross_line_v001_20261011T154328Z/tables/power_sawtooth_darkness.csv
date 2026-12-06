@@ -1,0 +1,7 @@
+amplitude_sd,jitter_sd_components,n_sim,detect_component_spectrum,detect_component_peak_in_80_125,detect_line_spectrum,detect_line_peak_in_2p5_4p5_lines
+0.1,0,100,0.0,0.0,1.0,0.0
+0.1,20,100,0.0,0.0,1.0,0.0
+0.2,0,100,0.0,0.0,1.0,0.0
+0.2,20,100,0.0,0.0,1.0,0.0
+0.4,0,100,1.0,1.0,1.0,0.0
+0.4,20,100,0.0,0.0,1.0,0.0

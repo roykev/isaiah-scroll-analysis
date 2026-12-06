@@ -1,0 +1,9 @@
+[check] PASS frozen_scroll_lines_identical_in_all_three_runs 
+[check] PASS A_cache_sha256_equals_hash_consumed_by_matched_run 
+[check] PASS environment_matches_matched_run {'python': '3.12.9', 'numpy': '2.4.6', 'opencv': '5.0.0', 'pandas': '2.3.3', 'scipy': '1.15.2', 'scikit_image': '0.26.0', 'scikit_learn': '1.6.1'}
+[stage] hash inputs, environment checks: {'stage': 'hash inputs, environment checks', 'wall_s': 0.06, 'cpu_s': 0.06}
+[check] PASS A_component_ids_match_frozen_order 45657 components
+[check] PASS A_refit_type_raw_identical_to_frozen mismatches 0
+[check] PASS A_refit_type_stroke_normalized_identical_to_frozen mismatches 0
+[check] FAIL A_stroke_rel_identical_to_frozen 
+check failed: A_stroke_rel_identical_to_frozen

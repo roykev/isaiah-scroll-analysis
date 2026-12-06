@@ -1,0 +1,5 @@
+Task session: start 2026-10-11T15:43:28Z, end 2026-10-11T15:52:50Z (before ZIP); wall 9.4 min, including writing. CPU not reported for this phase. Tree snapshots: I/O bound, about 2 min each.
+Final run of code/periodicity.py (timed: input hashing; darkness for 47,405 components in 54 crops; 4 series x observed statistics + N1 (999 line / 499 component), N2 (999), N3 (499) nulls; two power checks (6 + 10 conditions x 100 simulations); 5 figures; re-hashing)
+  script_start_utc 2026-10-11T15:49:51Z, script_end_utc 2026-10-11T15:51:17Z; wall 85.8 s; process CPU 91.6 s; GNU time elapsed 85.90 s, user 90.72 s, sys 0.99 s, max RSS 400,668 kB; threads 1 (OMP/OPENBLAS/MKL)
+  Runs: 1 (planned; log evidence/console_log_run1.txt), 2 (N3, power v2, windows), 3 (figure shading and title only). Planned outputs are identical across runs; run-2 outputs are identical in run 3.
+Hardware: Intel Core i7-12700F, 20 logical CPUs, Linux 6.8.0-55-generic. Seed: SeedSequence(20261012), scheme in run_metadata.json.

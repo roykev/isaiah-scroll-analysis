@@ -1,0 +1,3 @@
+Whole runs/ tree (excluding this folder) before plan vs after execution: before 1682, after 1682 files
+RESULT: identical
+checked_utc 2026-10-11T15:52:50Z

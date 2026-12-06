@@ -1,0 +1,65 @@
+[check] PASS frozen_scroll_lines_identical_in_all_three_runs 
+[check] PASS A_cache_sha256_equals_hash_consumed_by_matched_run 
+[check] PASS environment_matches_matched_run {'python': '3.12.9', 'numpy': '2.4.6', 'opencv': '5.0.0', 'pandas': '2.3.3', 'scipy': '1.15.2', 'scikit_image': '0.26.0', 'scikit_learn': '1.6.1'}
+[stage] hash inputs, environment checks: {'stage': 'hash inputs, environment checks', 'wall_s': 0.046, 'cpu_s': 0.046}
+[check] PASS A_component_ids_match_frozen_order 45657 components
+[check] PASS A_refit_type_raw_identical_to_frozen mismatches 0
+[check] PASS A_refit_type_stroke_normalized_identical_to_frozen mismatches 0
+[check] PASS A_stroke_rel_equal_to_frozen_within_csv_roundtrip max abs diff 1.78e-15
+[check] PASS A_global_line_identical_to_frozen 
+[check] PASS wikimedia_matched_stroke_width_scan_F_reproduces_frozen 358.143514238338 vs 358.143514238338
+[check] PASS wikimedia_matched_stroke_width_cut_location_reproduces_frozen (29, 1)|(29, 2) vs (29, 1)|(29, 2)
+[check] PASS wikimedia_matched_shape_raw_scan_F_reproduces_frozen 19.72276883893714 vs 19.72276883893714
+[check] PASS wikimedia_matched_shape_raw_cut_location_reproduces_frozen (25, 32)|(26, 1) vs (25, 32)|(26, 1)
+[check] PASS wikimedia_matched_shape_stroke_normalized_scan_F_reproduces_frozen 11.473741594745237 vs 11.473741594745237
+[check] PASS wikimedia_matched_shape_stroke_normalized_cut_location_reproduces_frozen (25, 32)|(26, 1) vs (25, 32)|(26, 1)
+[stage] A: Wikimedia matched re-execution (MiniBatchKMeans+PCA, seed 0) and verification: {'stage': 'A: Wikimedia matched re-execution (MiniBatchKMeans+PCA, seed 0) and verification', 'wall_s': 0.933, 'cpu_s': 9.062}
+[check] PASS B_vectors_join_one_to_one_in_order 42016 components
+[check] PASS zenodo_cleaned_stroke_width_scan_F_reproduces_frozen 584.708015988568 vs 584.7080159885685
+[check] PASS zenodo_cleaned_stroke_width_cut_location_reproduces_frozen (29, 18)|(29, 19) vs (29, 18)|(29, 19)
+[check] PASS zenodo_cleaned_shape_raw_scan_F_reproduces_frozen 20.039516963722672 vs 20.039516963722672
+[check] PASS zenodo_cleaned_shape_raw_cut_location_reproduces_frozen (29, 14)|(29, 15) vs (29, 14)|(29, 15)
+[check] PASS zenodo_cleaned_shape_stroke_normalized_scan_F_reproduces_frozen 18.368450793120708 vs 18.368450793120708
+[check] PASS zenodo_cleaned_shape_stroke_normalized_cut_location_reproduces_frozen (29, 17)|(29, 18) vs (29, 17)|(29, 18)
+[stage] B: Zenodo cleaned from frozen vectors: {'stage': 'B: Zenodo cleaned from frozen vectors', 'wall_s': 0.244, 'cpu_s': 0.244}
+[check] PASS C_vectors_rows_align_with_letter_features 47405 components
+[check] PASS wikimedia_full_54_stroke_width_scan_F_reproduces_frozen 371.23278821898356 vs 371.2327882189836
+[check] PASS wikimedia_full_54_stroke_width_cut_location_reproduces_frozen (29, 1)|(29, 2) vs (29, 1)|(29, 2)
+[check] PASS wikimedia_full_54_shape_raw_scan_F_reproduces_frozen 19.48895326310407 vs 19.48895326310407
+[check] PASS wikimedia_full_54_shape_raw_cut_location_reproduces_frozen (26, 27)|(26, 28) vs (26, 27)|(26, 28)
+[check] PASS wikimedia_full_54_shape_stroke_normalized_scan_F_reproduces_frozen 12.389200595552103 vs 12.389200595552104
+[check] PASS wikimedia_full_54_shape_stroke_normalized_cut_location_reproduces_frozen (25, 32)|(26, 1) vs (25, 32)|(26, 1)
+[stage] C: Wikimedia full 54 from frozen vectors: {'stage': 'C: Wikimedia full 54 from frozen vectors', 'wall_s': 0.145, 'cpu_s': 0.145}
+[check] PASS wikimedia_matched_line_count_and_columns 1548 lines, 52 columns
+[check] PASS wikimedia_matched_unique_line_ids_and_physical_order 
+[check] PASS wikimedia_matched_lines_join_frozen_line_table_one_to_one 
+[check] PASS wikimedia_matched_component_counts_equal_frozen_n_components total 45657
+[check] PASS wikimedia_matched_relative_width_equals_frozen_stroke_width_rel 
+[check] PASS wikimedia_matched_missing_columns_16_46 
+[check] PASS wikimedia_matched_moving_means_within_column_only 
+[check] PASS zenodo_cleaned_line_count_and_columns 1502 lines, 52 columns
+[check] PASS zenodo_cleaned_unique_line_ids_and_physical_order 
+[check] PASS zenodo_cleaned_lines_join_frozen_line_table_one_to_one 
+[check] PASS zenodo_cleaned_component_counts_equal_frozen_n_components total 42016
+[check] PASS zenodo_cleaned_relative_width_equals_frozen_stroke_width_rel 
+[check] PASS zenodo_cleaned_missing_columns_16_46 
+[check] PASS zenodo_cleaned_moving_means_within_column_only 
+[check] PASS wikimedia_full_54_line_count_and_columns 1608 lines, 54 columns
+[check] PASS wikimedia_full_54_unique_line_ids_and_physical_order 
+[check] PASS wikimedia_full_54_lines_join_frozen_line_table_one_to_one 
+[check] PASS wikimedia_full_54_component_counts_equal_frozen_n_components total 47405
+[check] PASS wikimedia_full_54_relative_width_equals_frozen_stroke_width_rel 
+[check] PASS wikimedia_full_54_moving_means_within_column_only 
+[check] PASS wikimedia_matched_width_column_means_reproduce_existing_summary 
+[check] PASS zenodo_cleaned_width_column_means_reproduce_existing_summary 
+[check] PASS wikimedia_full_54_width_column_means_reproduce_existing_summary 
+[stage] moving means, structural checks, column summaries, exports: {'stage': 'moving means, structural checks, column summaries, exports', 'wall_s': 0.105, 'cpu_s': 0.105}
+[check] PASS wikimedia_matched_zoom_and_full_use_identical_values 
+[check] PASS wikimedia_matched_all_points_inside_y_limits 
+[check] PASS zenodo_cleaned_zoom_and_full_use_identical_values 
+[check] PASS zenodo_cleaned_all_points_inside_y_limits 
+[check] PASS wikimedia_full_54_zoom_and_full_use_identical_values 
+[check] PASS wikimedia_full_54_all_points_inside_y_limits 
+[stage] figures (PNG 200 dpi + SVG), 6 figures: {'stage': 'figures (PNG 200 dpi + SVG), 6 figures', 'wall_s': 3.178, 'cpu_s': 3.174}
+[check] PASS frozen_inputs_unchanged 24 files
+done; checks 58 all passed True

@@ -1,0 +1,19 @@
+{
+ "run_id": "position_free_clustering_v001_20261008T185132Z",
+ "analysis_version": "position_free_clustering v001",
+ "sources": {
+  "wikimedia_matched": {"run": "wikimedia_matched_20261005T150210Z", "descriptors": "isaiah_run_20261005T112916Z/results/cache/letters_c12.npz (hog_raw, hog_thin; identity-checked against results/component_features.csv.gz field by field)", "dictionary": "results/component_features.csv.gz type_raw / type_stroke_normalized; centroids refitted with scroll_lines.fit_letter_model(seed=0) and verified against those columns"},
+  "zenodo_cleaned": {"run": "zenodo_isaiah_20261005T142538Z", "variant": "binet_cleaned", "descriptors": "re-extracted with zenodo_isaiah.preprocess_variant from the local Zenodo imagery and the frozen config; measurements verified field by field against results/component_features.csv.gz", "dictionary": "as above; existing shape vectors verified against results/component_shape_vectors_binet_cleaned.npz"}
+ },
+ "feature_families": ["shape_raw", "shape_stroke_normalized"],
+ "line_inclusion": "every line in the frozen line_features table (components with line >= 0 and not touching the crop border; 1548 Wikimedia, 1502 Zenodo lines; minimum 6 components per line in both)",
+ "residual": "r_j = h_j - centroid[type_j] on the 128-dimensional HOG descriptor; x_i = mean of r_j over the components of line i (equal weight per line downstream)",
+ "pca": {"center": true, "standardize": false, "whiten": false, "n_components_fit": 10, "svd_solver": "full", "representations": {"pc3": 3, "pc5": 5, "pc10": 10}},
+ "baseline": "existing frozen line representation: line mean of the component shape vectors (whitened PCA of centroid residuals at 80% variance, fitted globally per source and family with seed 0); Wikimedia reproduced from the cache, Zenodo taken from the frozen npz",
+ "kmeans": {"k_primary": 2, "k_secondary": [3, 4], "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19], "n_init": 20, "max_iter": 500, "algorithm": "lloyd", "reference_display_seed": 0},
+ "subsampling": {"replicates": 100, "column_fraction": 0.8, "columns_available": 52, "columns_per_replicate": 42, "master_seed": 20261008, "seed_rule": "entropy = SHA-256('pfc_v001|subsample|<replicate>')[:32 hex] -> SeedSequence; child 0 draws the column subset (shared by both sources, both families, all representations), child 1 -> generate_state(1)[0] is the KMeans random_state", "k": 2, "comparison": "ARI against the full-data seed-0 partition of the same representation on the shared lines"},
+ "scan_partition": "results/cut_summary.csv rows with unit_lines == 1 of the same source and feature: part 1 = global lines up to and including (left_column, left_line)",
+ "colour_rule": "display only: every partition's labels are permuted (Hungarian, maximum overlap) to the seed-0 pc3 k=2 partition of the same source and family, which is itself oriented so that label 0 holds the majority of the lines of physical column 1",
+ "excluded_from_model_inputs": ["column numbers", "line positions", "positional-part assignments", "scan boundaries", "published boundaries or writer labels", "between-part projection scores"],
+ "threads": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 set by the launcher; observed pools recorded in run_metadata.json"
+}

@@ -1,0 +1,8 @@
+{
+ "start_utc": "2026-10-05T11:29:40Z",
+ "end_utc": "2026-10-05T11:35:08Z",
+ "wall_clock_seconds_monotonic": 327.49,
+ "exit_status": 0,
+ "scope": "process launch to process exit: splitting the image into columns, analysis, figures and all exports; obtaining the image is excluded",
+ "exit_status_note": "status of the Python process as passed through by GNU time"
+}

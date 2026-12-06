@@ -1,0 +1,10 @@
+feature,dependence,drift_ratio_median,step_1sd_ratio_median,step_0_5sd_ratio_median,threshold_5pct_of_drift,share_step_1sd_below_threshold,share_step_0_5sd_below_threshold,note
+stroke_width,D0,1.0115732367960684,0.9728221887838868,0.992918294851307,0.998434373109728,0.9986666666666667,0.91,descriptive separation of a candidate statistic; not a calibrated test
+stroke_width,D1,1.006961892832942,0.9759613164308902,0.9939983962931254,0.9942919265815023,0.932,0.518,descriptive separation of a candidate statistic; not a calibrated test
+stroke_width,D2,0.9984442863857356,0.9878991518560483,0.9938635217571548,0.9707514069531215,0.2633333333333333,0.07733333333333334,descriptive separation of a candidate statistic; not a calibrated test
+shape_raw,D0,1.001414462709737,1.0009022565873673,1.0011896706497994,1.001049549826568,0.7413333333333333,0.208,descriptive separation of a candidate statistic; not a calibrated test
+shape_raw,D1,1.0031279579814718,1.002901433982638,1.0029275849508377,1.0023231750723507,0.12466666666666666,0.082,descriptive separation of a candidate statistic; not a calibrated test
+shape_raw,D2,1.0186870201029499,1.018701728198463,1.018388414560372,1.0138491686443785,0.046,0.05,descriptive separation of a candidate statistic; not a calibrated test
+shape_stroke_normalized,D0,1.0015265803368836,1.0005334139079567,1.001065071634175,1.0009792140445257,0.91,0.358,descriptive separation of a candidate statistic; not a calibrated test
+shape_stroke_normalized,D1,1.003173615283272,1.0025775127512893,1.0028077567095988,1.0021080325342062,0.266,0.09666666666666666,descriptive separation of a candidate statistic; not a calibrated test
+shape_stroke_normalized,D2,1.0178703761107095,1.0184732083203216,1.0175553560846538,1.0121098832813733,0.042666666666666665,0.059333333333333335,descriptive separation of a candidate statistic; not a calibrated test

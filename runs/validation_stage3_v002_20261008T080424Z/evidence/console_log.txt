@@ -1,0 +1,64 @@
+features 1.7655854225158691
+wikimedia_matched 25.41203474998474
+zenodo_cleaned 29.488552808761597
+                source predictor_set                   target                                   model  paired_mean_fold_ratio  paired_pooled_ratio  folds_improved
+6    wikimedia_matched       A_above                shape_raw            spacing vs constant (paired)                   1.024                1.027             1.0
+7    wikimedia_matched       A_above                shape_raw  linear_plus_spacing vs linear (paired)                   1.003                1.006             3.0
+8    wikimedia_matched       A_above                shape_raw  smooth_plus_spacing vs smooth (paired)                   0.995                0.995             3.0
+15   wikimedia_matched       A_above  shape_stroke_normalized            spacing vs constant (paired)                   1.018                1.025             3.0
+16   wikimedia_matched       A_above  shape_stroke_normalized  linear_plus_spacing vs linear (paired)                   1.019                1.022             1.0
+17   wikimedia_matched       A_above  shape_stroke_normalized  smooth_plus_spacing vs smooth (paired)                   1.014                1.015             4.0
+24   wikimedia_matched       A_above             stroke_width            spacing vs constant (paired)                   0.988                0.987             4.0
+25   wikimedia_matched       A_above             stroke_width  linear_plus_spacing vs linear (paired)                   0.989                0.987             4.0
+26   wikimedia_matched       A_above             stroke_width  smooth_plus_spacing vs smooth (paired)                   0.979                0.977             6.0
+33   wikimedia_matched       B_below                shape_raw            spacing vs constant (paired)                   1.010                1.010             1.0
+34   wikimedia_matched       B_below                shape_raw  linear_plus_spacing vs linear (paired)                   1.010                1.017             3.0
+35   wikimedia_matched       B_below                shape_raw  smooth_plus_spacing vs smooth (paired)                   0.998                0.999             3.0
+42   wikimedia_matched       B_below  shape_stroke_normalized            spacing vs constant (paired)                   1.003                1.003             0.0
+43   wikimedia_matched       B_below  shape_stroke_normalized  linear_plus_spacing vs linear (paired)                   1.008                1.010             2.0
+44   wikimedia_matched       B_below  shape_stroke_normalized  smooth_plus_spacing vs smooth (paired)                   1.005                1.004             2.0
+51   wikimedia_matched       B_below             stroke_width            spacing vs constant (paired)                   0.983                0.980             4.0
+52   wikimedia_matched       B_below             stroke_width  linear_plus_spacing vs linear (paired)                   0.987                0.985             5.0
+53   wikimedia_matched       B_below             stroke_width  smooth_plus_spacing vs smooth (paired)                   0.972                0.969             5.0
+60   wikimedia_matched        C_both                shape_raw            spacing vs constant (paired)                   1.032                1.034             1.0
+61   wikimedia_matched        C_both                shape_raw  linear_plus_spacing vs linear (paired)                   1.012                1.021             3.0
+62   wikimedia_matched        C_both                shape_raw  smooth_plus_spacing vs smooth (paired)                   0.994                0.995             3.0
+69   wikimedia_matched        C_both  shape_stroke_normalized            spacing vs constant (paired)                   1.020                1.027             1.0
+70   wikimedia_matched        C_both  shape_stroke_normalized  linear_plus_spacing vs linear (paired)                   1.025                1.030             0.0
+71   wikimedia_matched        C_both  shape_stroke_normalized  smooth_plus_spacing vs smooth (paired)                   1.018                1.018             1.0
+78   wikimedia_matched        C_both             stroke_width            spacing vs constant (paired)                   0.975                0.971             4.0
+79   wikimedia_matched        C_both             stroke_width  linear_plus_spacing vs linear (paired)                   0.981                0.976             4.0
+80   wikimedia_matched        C_both             stroke_width  smooth_plus_spacing vs smooth (paired)                   0.957                0.952             5.0
+168     zenodo_cleaned       A_above                shape_raw            spacing vs constant (paired)                   0.986                0.982             4.0
+169     zenodo_cleaned       A_above                shape_raw  linear_plus_spacing vs linear (paired)                   1.010                1.006             4.0
+170     zenodo_cleaned       A_above                shape_raw  smooth_plus_spacing vs smooth (paired)                   1.001                1.002             2.0
+177     zenodo_cleaned       A_above  shape_stroke_normalized            spacing vs constant (paired)                   1.001                1.001             4.0
+178     zenodo_cleaned       A_above  shape_stroke_normalized  linear_plus_spacing vs linear (paired)                   1.009                1.010             1.0
+179     zenodo_cleaned       A_above  shape_stroke_normalized  smooth_plus_spacing vs smooth (paired)                   1.008                1.012             3.0
+186     zenodo_cleaned       A_above             stroke_width            spacing vs constant (paired)                   0.969                0.973             5.0
+187     zenodo_cleaned       A_above             stroke_width  linear_plus_spacing vs linear (paired)                   1.001                0.999             4.0
+188     zenodo_cleaned       A_above             stroke_width  smooth_plus_spacing vs smooth (paired)                   1.010                1.009             2.0
+195     zenodo_cleaned       B_below                shape_raw            spacing vs constant (paired)                   0.987                0.983             4.0
+196     zenodo_cleaned       B_below                shape_raw  linear_plus_spacing vs linear (paired)                   0.998                0.995             4.0
+197     zenodo_cleaned       B_below                shape_raw  smooth_plus_spacing vs smooth (paired)                   0.997                0.998             2.0
+204     zenodo_cleaned       B_below  shape_stroke_normalized            spacing vs constant (paired)                   1.000                1.002             4.0
+205     zenodo_cleaned       B_below  shape_stroke_normalized  linear_plus_spacing vs linear (paired)                   1.010                1.011             1.0
+206     zenodo_cleaned       B_below  shape_stroke_normalized  smooth_plus_spacing vs smooth (paired)                   1.004                1.007             5.0
+213     zenodo_cleaned       B_below             stroke_width            spacing vs constant (paired)                   0.980                0.983             4.0
+214     zenodo_cleaned       B_below             stroke_width  linear_plus_spacing vs linear (paired)                   1.001                1.001             4.0
+215     zenodo_cleaned       B_below             stroke_width  smooth_plus_spacing vs smooth (paired)                   1.007                1.006             3.0
+222     zenodo_cleaned        C_both                shape_raw            spacing vs constant (paired)                   0.975                0.968             4.0
+223     zenodo_cleaned        C_both                shape_raw  linear_plus_spacing vs linear (paired)                   1.008                1.002             4.0
+224     zenodo_cleaned        C_both                shape_raw  smooth_plus_spacing vs smooth (paired)                   1.000                1.002             2.0
+231     zenodo_cleaned        C_both  shape_stroke_normalized            spacing vs constant (paired)                   1.000                1.002             4.0
+232     zenodo_cleaned        C_both  shape_stroke_normalized  linear_plus_spacing vs linear (paired)                   1.018                1.019             1.0
+233     zenodo_cleaned        C_both  shape_stroke_normalized  smooth_plus_spacing vs smooth (paired)                   1.012                1.018             4.0
+240     zenodo_cleaned        C_both             stroke_width            spacing vs constant (paired)                   0.954                0.960             5.0
+241     zenodo_cleaned        C_both             stroke_width  linear_plus_spacing vs linear (paired)                   1.003                1.001             4.0
+242     zenodo_cleaned        C_both             stroke_width  smooth_plus_spacing vs smooth (paired)                   1.019                1.016             2.0
+                   lines  above_available  ...  no_overlap  crossing
+source                                     ...                      
+wikimedia_matched   1548             1496  ...           0         0
+zenodo_cleaned      1502             1450  ...           0         0
+
+[2 rows x 6 columns]

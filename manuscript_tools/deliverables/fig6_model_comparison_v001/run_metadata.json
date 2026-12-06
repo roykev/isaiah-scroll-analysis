@@ -1,0 +1,17 @@
+{
+  "version": "fig6_model_comparison_v001",
+  "started_utc": "2026-10-11T06:46:13.333643+00:00",
+  "finished_utc": "2026-10-11T06:46:14.520296+00:00",
+  "elapsed_seconds": 1.186674342999595,
+  "cpu_seconds": 1.1865180639999997,
+  "scope": "plot and table generation after imports; no model fitting",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "code_sha256": "ac3632914d8c2dff0dd3586fb34e84c81295773801839a162267c1d6a7332cf0",
+  "input_hashes": {
+    "stage3_v001_s3_fold_losses.csv": "fcda1f90f1341104243db8c2f2c043aa53cf6b169ce3b269a6a97a5bd7749df6",
+    "stage3_v001_s3_summary.csv": "7b4cddf796fad43d6625fc62005ea8d4ce140523dea35ab859390b93846c0e31",
+    "cut_interval_sensitivity_summary.csv": "114287f68f2b63cf2fb5aefed3e6ad638a2f27c4ec56c326591022aeb19d6ccc"
+  }
+}

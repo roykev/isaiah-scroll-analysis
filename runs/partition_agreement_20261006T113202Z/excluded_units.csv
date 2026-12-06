@@ -1,0 +1,6 @@
+comparison,feature,column_rule,unit,physical_column,reason
+matched_vs_zenodo_cleaned,stroke_width,homogeneous,column,29,wikimedia_matched=mixed; zenodo_cleaned=mixed
+matched_vs_zenodo_cleaned,shape_raw,homogeneous,column,29,wikimedia_matched=1; zenodo_cleaned=mixed
+matched_vs_zenodo_cleaned,shape_stroke_normalized,homogeneous,column,29,wikimedia_matched=1; zenodo_cleaned=mixed
+full_vs_matched,stroke_width,homogeneous,column,29,wikimedia_full=mixed; wikimedia_matched=mixed
+full_vs_matched,shape_raw,homogeneous,column,26,wikimedia_full=mixed; wikimedia_matched=1

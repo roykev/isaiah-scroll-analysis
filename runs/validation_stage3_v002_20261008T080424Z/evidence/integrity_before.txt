@@ -1,0 +1,5 @@
+validation_stage3_v001_20261008T071144Z: no manifest yet (v001 manifest written after packaging)
+layout_features_20261008T063718Z verifies
+wikimedia_matched_20261005T150210Z verifies
+zenodo_isaiah_20261005T142538Z verifies
+isaiah_run_20261005T112916Z verifies

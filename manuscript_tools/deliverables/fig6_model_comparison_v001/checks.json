@@ -1,0 +1,110 @@
+[
+  {
+    "source": "wikimedia_matched",
+    "feature": "stroke_width",
+    "model": "step",
+    "matched_folds_counts_and_reference": true
+  },
+  {
+    "source": "wikimedia_matched",
+    "feature": "stroke_width",
+    "model": "linear",
+    "matched_folds_counts_and_reference": true
+  },
+  {
+    "source": "wikimedia_matched",
+    "feature": "stroke_width",
+    "model": "smooth",
+    "matched_folds_counts_and_reference": true
+  },
+  {
+    "source": "zenodo_cleaned",
+    "feature": "stroke_width",
+    "model": "step",
+    "matched_folds_counts_and_reference": true
+  },
+  {
+    "source": "zenodo_cleaned",
+    "feature": "stroke_width",
+    "model": "linear",
+    "matched_folds_counts_and_reference": true
+  },
+  {
+    "source": "zenodo_cleaned",
+    "feature": "stroke_width",
+    "model": "smooth",
+    "matched_folds_counts_and_reference": true
+  },
+  {
+    "source": "wikimedia_matched",
+    "feature": "shape_raw",
+    "model": "step",
+    "matched_folds_counts_and_reference": true
+  },
+  {
+    "source": "wikimedia_matched",
+    "feature": "shape_raw",
+    "model": "linear",
+    "matched_folds_counts_and_reference": true
+  },
+  {
+    "source": "wikimedia_matched",
+    "feature": "shape_raw",
+    "model": "smooth",
+    "matched_folds_counts_and_reference": true
+  },
+  {
+    "source": "zenodo_cleaned",
+    "feature": "shape_raw",
+    "model": "step",
+    "matched_folds_counts_and_reference": true
+  },
+  {
+    "source": "zenodo_cleaned",
+    "feature": "shape_raw",
+    "model": "linear",
+    "matched_folds_counts_and_reference": true
+  },
+  {
+    "source": "zenodo_cleaned",
+    "feature": "shape_raw",
+    "model": "smooth",
+    "matched_folds_counts_and_reference": true
+  },
+  {
+    "source": "wikimedia_matched",
+    "feature": "shape_stroke_normalized",
+    "model": "step",
+    "matched_folds_counts_and_reference": true
+  },
+  {
+    "source": "wikimedia_matched",
+    "feature": "shape_stroke_normalized",
+    "model": "linear",
+    "matched_folds_counts_and_reference": true
+  },
+  {
+    "source": "wikimedia_matched",
+    "feature": "shape_stroke_normalized",
+    "model": "smooth",
+    "matched_folds_counts_and_reference": true
+  },
+  {
+    "source": "zenodo_cleaned",
+    "feature": "shape_stroke_normalized",
+    "model": "step",
+    "matched_folds_counts_and_reference": true
+  },
+  {
+    "source": "zenodo_cleaned",
+    "feature": "shape_stroke_normalized",
+    "model": "linear",
+    "matched_folds_counts_and_reference": true
+  },
+  {
+    "source": "zenodo_cleaned",
+    "feature": "shape_stroke_normalized",
+    "model": "smooth",
+    "matched_folds_counts_and_reference": true
+  }
+]

@@ -1,0 +1,18 @@
+3.12.9 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:56:27) [GCC 11.2.0]
+matplotlib               3.11.2
+numpy                    2.4.6
+opencv-python            5.0.0.93
+pandas                   2.3.3
+scikit-image             0.26.0
+scikit-learn             1.6.1
+scipy                    1.15.2
+
+CPU(s):                               20
+Model name:                           12th Gen Intel(R) Core(TM) i7-12700F
+Thread(s) per core:                   2
+Core(s) per socket:                   12
+CPU(s) scaling MHz:                   81%
+Linux roy-linux 6.8.0-55-generic #57-Ubuntu SMP PREEMPT_DYNAMIC Wed Feb 12 23:42:21 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux
+openblas 20 0.3.31.188.0
+openblas 20 0.3.28
+openmp 20 None

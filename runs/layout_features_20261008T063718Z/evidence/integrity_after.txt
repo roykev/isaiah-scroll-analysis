@@ -1,0 +1,4 @@
+isaiah_run_20261005T112916Z unchanged
+zenodo_isaiah_20261005T142538Z unchanged
+wikimedia_matched_20261005T150210Z unchanged
+followup_validation_20261008T062105Z: analysis_plan.md changed by the dated amendment that points to this layout run (appended after its manifest was written); its manifest was regenerated; no result file changed

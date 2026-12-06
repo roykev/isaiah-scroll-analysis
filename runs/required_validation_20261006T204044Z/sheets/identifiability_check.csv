@@ -1,0 +1,5 @@
+cut,rank_without_part,rank_with_part,part_identifiable_given_sheet_fixed_effects,identifying_material
+raw-shape cut 25:32|26:1 (sheet boundary 25|26),17,17,False,none: the part indicator is a linear combination of sheet indicators
+stroke-width cut 29:1|29:2 (inside sheet 9),17,18,True,the within-sheet contrast inside sheet 9: 30 lines of column 29 (and the other columns of that sheet) supply it
+27|28 boundary (sheet boundary),17,17,False,none: the part indicator is a linear combination of sheet indicators
+Zenodo raw-shape cut 29:14 (inside sheet 9),17,18,True,the within-sheet contrast inside sheet 9: 30 lines of column 29 (and the other columns of that sheet) supply it

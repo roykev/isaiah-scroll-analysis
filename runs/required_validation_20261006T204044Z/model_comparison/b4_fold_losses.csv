@@ -1,0 +1,181 @@
+source,feature,fold,model,held_out_lines,held_out_components,training_columns,buffer_columns,weighted_held_out_loss,step_location,representation
+wikimedia_matched,stroke_width,1-9,constant,262,7012,42,[10],0.07392850758716098,,standardised on training components
+wikimedia_matched,stroke_width,1-9,linear,262,7012,42,[10],0.06555086110446058,,standardised on training components
+wikimedia_matched,stroke_width,1-9,smooth,262,7012,42,[10],0.0790683638644633,,standardised on training components
+wikimedia_matched,stroke_width,1-9,step,262,7012,42,[10],0.05651451164780901,29.03333333333333,standardised on training components
+wikimedia_matched,stroke_width,1-9,linear_plus_step,262,7012,42,[10],0.07897059470866712,39.516129032258064,standardised on training components
+wikimedia_matched,shape_raw,1-9,constant,262,7012,42,[10],3.1536453047040727,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,1-9,linear,262,7012,42,[10],3.1743937342612814,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,1-9,smooth,262,7012,42,[10],3.1953583094917346,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,1-9,step,262,7012,42,[10],3.1169679827835997,26.81818181818182,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,1-9,linear_plus_step,262,7012,42,[10],3.1499184832854943,45.407407407407405,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,1-9,constant,262,7012,42,[10],1.6477027483650921,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,1-9,linear,262,7012,42,[10],1.6376296328448814,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,1-9,smooth,262,7012,42,[10],1.6484151347800733,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,1-9,step,262,7012,42,[10],1.6248606818115667,25.999763257575758,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,1-9,linear_plus_step,262,7012,42,[10],1.6538811928975063,25.999763257575758,letter types and PCA fitted on training components only
+wikimedia_matched,stroke_width,10-18,constant,255,7854,42,"[9, 19]",0.07341142060117946,,standardised on training components
+wikimedia_matched,stroke_width,10-18,linear,255,7854,42,"[9, 19]",0.04775176063007948,,standardised on training components
+wikimedia_matched,stroke_width,10-18,smooth,255,7854,42,"[9, 19]",0.047862475385878435,,standardised on training components
+wikimedia_matched,stroke_width,10-18,step,255,7854,42,"[9, 19]",0.04644646963653625,29.03333333333333,standardised on training components
+wikimedia_matched,stroke_width,10-18,linear_plus_step,255,7854,42,"[9, 19]",0.04568086587781444,29.03333333333333,standardised on training components
+wikimedia_matched,shape_raw,10-18,constant,255,7854,42,"[9, 19]",2.65992528773695,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,10-18,linear,255,7854,42,"[9, 19]",2.6392062369588745,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,10-18,smooth,255,7854,42,"[9, 19]",2.6442475382156823,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,10-18,step,255,7854,42,"[9, 19]",2.6381912301844483,25.999763257575758,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,10-18,linear_plus_step,255,7854,42,"[9, 19]",2.6421424252096317,45.81481481481482,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,10-18,constant,255,7854,42,"[9, 19]",1.3698956501728592,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,10-18,linear,255,7854,42,"[9, 19]",1.3727914096954454,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,10-18,smooth,255,7854,42,"[9, 19]",1.3758516419229496,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,10-18,step,255,7854,42,"[9, 19]",1.3748750156993772,25.999763257575758,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,10-18,linear_plus_step,255,7854,42,"[9, 19]",1.3913000714782302,20.066666666666666,letter types and PCA fitted on training components only
+wikimedia_matched,stroke_width,19-27,constant,283,7714,41,"[18, 28]",0.053999204992315,,standardised on training components
+wikimedia_matched,stroke_width,19-27,linear,283,7714,41,"[18, 28]",0.04873031164991459,,standardised on training components
+wikimedia_matched,stroke_width,19-27,smooth,283,7714,41,"[18, 28]",0.050011738335922,,standardised on training components
+wikimedia_matched,stroke_width,19-27,step,283,7714,41,"[18, 28]",0.050395469114050975,29.03333333333333,standardised on training components
+wikimedia_matched,stroke_width,19-27,linear_plus_step,283,7714,41,"[18, 28]",0.0478179325448381,29.03333333333333,standardised on training components
+wikimedia_matched,shape_raw,19-27,constant,283,7714,41,"[18, 28]",2.8575006006347583,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,19-27,linear,283,7714,41,"[18, 28]",2.842771889181115,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,19-27,smooth,283,7714,41,"[18, 28]",2.8574251578886276,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,19-27,step,283,7714,41,"[18, 28]",2.917162882753907,17.96969696969697,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,19-27,linear_plus_step,283,7714,41,"[18, 28]",2.837402014004292,45.407407407407405,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,19-27,constant,283,7714,41,"[18, 28]",1.502543206723454,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,19-27,linear,283,7714,41,"[18, 28]",1.499010310913648,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,19-27,smooth,283,7714,41,"[18, 28]",1.5204729560168042,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,19-27,step,283,7714,41,"[18, 28]",1.5058287316745391,29.066666666666666,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,19-27,linear_plus_step,283,7714,41,"[18, 28]",1.5448516337845015,29.066666666666666,letter types and PCA fitted on training components only
+wikimedia_matched,stroke_width,28-36,constant,265,8323,41,"[27, 37]",0.06443626904725566,,standardised on training components
+wikimedia_matched,stroke_width,28-36,linear,265,8323,41,"[27, 37]",0.057308867157481916,,standardised on training components
+wikimedia_matched,stroke_width,28-36,smooth,265,8323,41,"[27, 37]",0.06429842995589367,,standardised on training components
+wikimedia_matched,stroke_width,28-36,step,265,8323,41,"[27, 37]",0.05670986516501512,26.727272727272727,standardised on training components
+wikimedia_matched,stroke_width,28-36,linear_plus_step,265,8323,41,"[27, 37]",0.05854220551532563,8.466666666666665,standardised on training components
+wikimedia_matched,shape_raw,28-36,constant,265,8323,41,"[27, 37]",2.50145099196053,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,28-36,linear,265,8323,41,"[27, 37]",2.479627510803436,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,28-36,smooth,265,8323,41,"[27, 37]",2.512698250729599,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,28-36,step,265,8323,41,"[27, 37]",2.46239382078754,26.81818181818182,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,28-36,linear_plus_step,265,8323,41,"[27, 37]",2.480988896585025,45.44444444444444,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,28-36,constant,265,8323,41,"[27, 37]",1.3255500629629302,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,28-36,linear,265,8323,41,"[27, 37]",1.3185405831786132,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,28-36,smooth,265,8323,41,"[27, 37]",1.3245929892672652,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,28-36,step,265,8323,41,"[27, 37]",1.3084275759331097,25.999763257575758,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,28-36,linear_plus_step,265,8323,41,"[27, 37]",1.3253682739303114,17.303030303030305,letter types and PCA fitted on training components only
+wikimedia_matched,stroke_width,37-45,constant,263,7823,42,[36],0.05554941681327918,,standardised on training components
+wikimedia_matched,stroke_width,37-45,linear,263,7823,42,[36],0.04411398409085283,,standardised on training components
+wikimedia_matched,stroke_width,37-45,smooth,263,7823,42,[36],0.04706422551179675,,standardised on training components
+wikimedia_matched,stroke_width,37-45,step,263,7823,42,[36],0.045681096096285644,29.03333333333333,standardised on training components
+wikimedia_matched,stroke_width,37-45,linear_plus_step,263,7823,42,[36],0.045389220253448374,29.03333333333333,standardised on training components
+wikimedia_matched,shape_raw,37-45,constant,263,7823,42,[36],2.5276699701647902,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,37-45,linear,263,7823,42,[36],2.504587949099045,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,37-45,smooth,263,7823,42,[36],2.5669031299035163,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,37-45,step,263,7823,42,[36],2.5161107445260957,29.0002688172043,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,37-45,linear_plus_step,263,7823,42,[36],2.627336027366196,35.96428571428571,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,37-45,constant,263,7823,42,[36],1.2301597119901835,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,37-45,linear,263,7823,42,[36],1.219783754040455,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,37-45,smooth,263,7823,42,[36],1.2572273933412297,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,37-45,step,263,7823,42,[36],1.2189733361282142,26.151515151515152,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,37-45,linear_plus_step,263,7823,42,[36],1.2203416737124637,20.066666666666666,letter types and PCA fitted on training components only
+wikimedia_matched,stroke_width,47-54,constant,220,6931,44,[],0.08109940486540149,,standardised on training components
+wikimedia_matched,stroke_width,47-54,linear,220,6931,44,[],0.047510264314733174,,standardised on training components
+wikimedia_matched,stroke_width,47-54,smooth,220,6931,44,[],0.23392070210391408,,standardised on training components
+wikimedia_matched,stroke_width,47-54,step,220,6931,44,[],0.05339161820966881,26.727272727272727,standardised on training components
+wikimedia_matched,stroke_width,47-54,linear_plus_step,220,6931,44,[],0.04882149963454584,29.03333333333333,standardised on training components
+wikimedia_matched,shape_raw,47-54,constant,220,6931,44,[],2.460435547317053,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,47-54,linear,220,6931,44,[],2.584874726893911,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,47-54,smooth,220,6931,44,[],5.399757177535283,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,47-54,step,220,6931,44,[],2.468091162552618,25.999763257575758,letter types and PCA fitted on training components only
+wikimedia_matched,shape_raw,47-54,linear_plus_step,220,6931,44,[],2.6060328954100913,29.0002688172043,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,47-54,constant,220,6931,44,[],1.2507794399682026,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,47-54,linear,220,6931,44,[],1.29916648660046,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,47-54,smooth,220,6931,44,[],2.4668320149714518,,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,47-54,step,220,6931,44,[],1.2613176811388178,25.999763257575758,letter types and PCA fitted on training components only
+wikimedia_matched,shape_stroke_normalized,47-54,linear_plus_step,220,6931,44,[],1.2962302216121808,28.935483870967744,letter types and PCA fitted on training components only
+zenodo_cleaned_fixed_representation,stroke_width,1-9,constant,254,6259,42,[10],0.08695567123408686,,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,1-9,linear,254,6259,42,[10],0.08594109546172093,,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,1-9,smooth,254,6259,42,[10],0.11658403257871003,,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,1-9,step,254,6259,42,[10],0.06840635398694406,29.6,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,1-9,linear_plus_step,254,6259,42,[10],0.06658872585508133,29.6,standardised on training components
+zenodo_cleaned_fixed_representation,shape_raw,1-9,constant,254,6259,42,[10],3.478507038902048,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,1-9,linear,254,6259,42,[10],3.511683602779881,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,1-9,smooth,254,6259,42,[10],3.6046833786233314,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,1-9,step,254,6259,42,[10],3.4547443453899267,29.46666666666667,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,1-9,linear_plus_step,254,6259,42,[10],3.519236790752359,29.46666666666667,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,1-9,constant,254,6259,42,[10],1.6737335307241674,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,1-9,linear,254,6259,42,[10],1.6680385632028991,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,1-9,smooth,254,6259,42,[10],1.6966227034925265,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,1-9,step,254,6259,42,[10],1.6544369537702321,29.566666666666666,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,1-9,linear_plus_step,254,6259,42,[10],1.6763071612054947,29.0002688172043,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,stroke_width,10-18,constant,246,6906,42,"[9, 19]",0.08979165301290122,,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,10-18,linear,246,6906,42,"[9, 19]",0.057071959813242326,,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,10-18,smooth,246,6906,42,"[9, 19]",0.056680950192329924,,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,10-18,step,246,6906,42,"[9, 19]",0.05105272079895032,29.6,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,10-18,linear_plus_step,246,6906,42,"[9, 19]",0.051274468467297905,29.6,standardised on training components
+zenodo_cleaned_fixed_representation,shape_raw,10-18,constant,246,6906,42,"[9, 19]",2.99607165067305,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,10-18,linear,246,6906,42,"[9, 19]",2.9870518611348933,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,10-18,smooth,246,6906,42,"[9, 19]",2.9943884057794348,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,10-18,step,246,6906,42,"[9, 19]",2.964875140871755,29.46666666666667,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,10-18,linear_plus_step,246,6906,42,"[9, 19]",2.9726077440729055,29.46666666666667,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,10-18,constant,246,6906,42,"[9, 19]",1.4873758002956203,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,10-18,linear,246,6906,42,"[9, 19]",1.4849053054070456,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,10-18,smooth,246,6906,42,"[9, 19]",1.4861929964547338,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,10-18,step,246,6906,42,"[9, 19]",1.4815435870436282,29.566666666666666,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,10-18,linear_plus_step,246,6906,42,"[9, 19]",1.4834130401958476,29.0002688172043,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,stroke_width,19-27,constant,269,7188,41,"[18, 28]",0.07667541420555163,,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,19-27,linear,269,7188,41,"[18, 28]",0.06380793549511243,,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,19-27,smooth,269,7188,41,"[18, 28]",0.07472446016072694,,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,19-27,step,269,7188,41,"[18, 28]",0.04282687919617301,29.6,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,19-27,linear_plus_step,269,7188,41,"[18, 28]",0.042910426566248834,29.6,standardised on training components
+zenodo_cleaned_fixed_representation,shape_raw,19-27,constant,269,7188,41,"[18, 28]",3.2147593883773515,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,19-27,linear,269,7188,41,"[18, 28]",3.1997593453928417,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,19-27,smooth,269,7188,41,"[18, 28]",3.2391711510701198,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,19-27,step,269,7188,41,"[18, 28]",3.1893401259610092,29.46666666666667,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,19-27,linear_plus_step,269,7188,41,"[18, 28]",3.244712790626957,29.46666666666667,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,19-27,constant,269,7188,41,"[18, 28]",1.5437138545143954,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,19-27,linear,269,7188,41,"[18, 28]",1.5350498671901696,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,19-27,smooth,269,7188,41,"[18, 28]",1.5583512439066467,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,19-27,step,269,7188,41,"[18, 28]",1.5355683583212483,29.066666666666666,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,19-27,linear_plus_step,269,7188,41,"[18, 28]",1.588835512738829,23.5002688172043,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,stroke_width,28-36,constant,259,7563,41,"[27, 37]",0.11331531766646112,,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,28-36,linear,259,7563,41,"[27, 37]",0.09962241363935595,,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,28-36,smooth,259,7563,41,"[27, 37]",0.11575999724009216,,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,28-36,step,259,7563,41,"[27, 37]",0.09907487522706708,26.866666666666667,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,28-36,linear_plus_step,259,7563,41,"[27, 37]",0.10700320208111964,26.866666666666667,standardised on training components
+zenodo_cleaned_fixed_representation,shape_raw,28-36,constant,259,7563,41,"[27, 37]",2.929825027717019,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,28-36,linear,259,7563,41,"[27, 37]",2.907121972200903,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,28-36,smooth,259,7563,41,"[27, 37]",2.9694099005661596,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,28-36,step,259,7563,41,"[27, 37]",2.8974665261898664,26.8,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,28-36,linear_plus_step,259,7563,41,"[27, 37]",2.9140854779277845,9.0,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,28-36,constant,259,7563,41,"[27, 37]",1.3883033807189797,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,28-36,linear,259,7563,41,"[27, 37]",1.377643161956938,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,28-36,smooth,259,7563,41,"[27, 37]",1.3891440317154091,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,28-36,step,259,7563,41,"[27, 37]",1.3700136571751702,26.7,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,28-36,linear_plus_step,259,7563,41,"[27, 37]",1.3852163059764784,17.419354838709676,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,stroke_width,37-45,constant,261,7550,42,[36],0.10165951273927497,,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,37-45,linear,261,7550,42,[36],0.07280164045019046,,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,37-45,smooth,261,7550,42,[36],0.07206307873590194,,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,37-45,step,261,7550,42,[36],0.06618722283456331,29.6,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,37-45,linear_plus_step,261,7550,42,[36],0.06595155829017023,29.6,standardised on training components
+zenodo_cleaned_fixed_representation,shape_raw,37-45,constant,261,7550,42,[36],2.8029881427286614,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,37-45,linear,261,7550,42,[36],2.784773588851409,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,37-45,smooth,261,7550,42,[36],2.9485347478924395,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,37-45,step,261,7550,42,[36],2.7888883578794768,29.46666666666667,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,37-45,linear_plus_step,261,7550,42,[36],2.7877074238058137,29.3,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,37-45,constant,261,7550,42,[36],1.3222658121955964,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,37-45,linear,261,7550,42,[36],1.3081912575666366,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,37-45,smooth,261,7550,42,[36],1.4175882291595285,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,37-45,step,261,7550,42,[36],1.3076319657092845,29.566666666666666,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,37-45,linear_plus_step,261,7550,42,[36],1.3106201956592696,14.0,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,stroke_width,47-54,constant,213,6550,44,[],0.08813703023747196,,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,47-54,linear,213,6550,44,[],0.05655187215840183,,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,47-54,smooth,213,6550,44,[],1.9048035457624652,,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,47-54,step,213,6550,44,[],0.05423172429666696,29.6,standardised on training components
+zenodo_cleaned_fixed_representation,stroke_width,47-54,linear_plus_step,213,6550,44,[],0.05556914112480002,29.6,standardised on training components
+zenodo_cleaned_fixed_representation,shape_raw,47-54,constant,213,6550,44,[],2.9157003541194952,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,47-54,linear,213,6550,44,[],2.9481412163744776,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,47-54,smooth,213,6550,44,[],7.905714902327584,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,47-54,step,213,6550,44,[],2.8985379363613886,29.46666666666667,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_raw,47-54,linear_plus_step,213,6550,44,[],2.9574971627065794,29.3,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,47-54,constant,213,6550,44,[],1.3157591104103303,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,47-54,linear,213,6550,44,[],1.3508966632654849,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,47-54,smooth,213,6550,44,[],3.518780534742822,,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,47-54,step,213,6550,44,[],1.3164433280885437,29.0002688172043,frozen representation fitted on all columns (leakage: held-out components entered the representation)
+zenodo_cleaned_fixed_representation,shape_stroke_normalized,47-54,linear_plus_step,213,6550,44,[],1.3565268179710204,28.35483870967742,frozen representation fitted on all columns (leakage: held-out components entered the representation)

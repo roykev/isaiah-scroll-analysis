@@ -1,0 +1,32 @@
+physical_column,stratum,selection,pool_size,already_in_random_or_targeted
+5,1-18,random,17,False
+6,1-18,random,17,False
+9,1-18,random,17,False
+11,1-18,random,17,False
+17,1-18,random,17,False
+18,1-18,random,17,False
+20,19-36,random,12,False
+21,19-36,random,12,False
+24,19-36,random,12,False
+32,19-36,random,12,False
+33,19-36,random,12,False
+36,19-36,random,12,False
+37,37-54,random,17,False
+39,37-54,random,17,False
+40,37-54,random,17,False
+44,37-54,random,17,False
+51,37-54,random,17,False
+54,37-54,random,17,False
+25,25-30,targeted_localization_audit,6,False
+26,25-30,targeted_localization_audit,6,False
+27,25-30,targeted_localization_audit,6,False
+28,25-30,targeted_localization_audit,6,False
+29,25-30,targeted_localization_audit,6,False
+30,25-30,targeted_localization_audit,6,False
+16,coverage_check,wikimedia_only_coverage_check,2,False
+46,coverage_check,wikimedia_only_coverage_check,2,False
+19,image_quality_extreme,"targeted_extreme: zenodo_cleaned, lowest ink share",52,False
+42,image_quality_extreme,"targeted_extreme: zenodo_cleaned, highest ink share",52,False
+52,image_quality_extreme,"targeted_extreme: zenodo_cleaned, fewest retained components per line",52,False
+52,image_quality_extreme,"targeted_extreme: wikimedia, fewest retained components per line",52,True
+1,image_quality_extreme,"targeted_extreme: wikimedia, most components outside text lines",52,False

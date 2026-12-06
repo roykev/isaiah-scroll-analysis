@@ -1,0 +1,33 @@
+{
+ "package": "manuscript_evidence_v001_20261011T065820Z",
+ "kind": "post-review consolidation of existing outputs (no new experiments)",
+ "parent_runs_root": "../ (runs/)",
+ "step_correction": {
+  "applies_to": "position_free_local_trend_v004_20261009T075113Z S4 only (not stage-3 predictive pipeline)",
+  "input": "position_free_units_v002_20261009T061328Z/tables/unit_scores.csv",
+  "window_lines": 10,
+  "position_convention": "unit in physical column c occupies [c, c+1); x = c + (first_line - 1)/max(last_line in column)",
+  "axis_rule": "as v004: PC among PC1-PC3 with max |Spearman| with physical column (frozen axes reproduced)",
+  "candidates": "boundaries between consecutive present physical columns (51)",
+  "assignment": "physical_column >= right_column",
+  "gaps": {"15|17": "spans unobserved column 16", "45|47": "spans unobserved column 46"},
+  "ramp_and_bootstrap": "reused from frozen v004 transition_fits.csv; not recomputed",
+  "reproduction_tolerance_relative": 1e-9
+ },
+ "fig6": {
+  "input": "validation_stage3_v001_20261008T071144Z/shape_prediction/s3_fold_losses.csv",
+  "responses": [["stroke_width", "full_vector"], ["shape_raw", "projected_axis"], ["shape_stroke_normalized", "projected_axis"]],
+  "models": ["step", "linear", "smooth (natural cubic spline, 4 df)"],
+  "reference": "constant",
+  "folds": ["1-9", "10-18", "19-27", "28-36", "37-45", "47-54"],
+  "fold_weight_n_f": "held_out_components",
+  "pooled_R": "sum_f n_f*loss_model_f / sum_f n_f*loss_constant_f",
+  "side_label": "100*(1-R) % . folds with ratio < 1 / 6",
+  "x_axis": {"label": "Held-out loss / constant-model loss — Lower is better", "scale": "log", "limits": [0.25, 4.0], "reference_line": 1.0},
+  "colours": {"step": "#2a78d6", "linear": "#eb6834", "smooth": "#1baf7a"},
+  "png_dpi": 300
+ },
+ "appearance_audit": {"input": "followup_validation_20261008T062105Z/photography/p3_width_prediction_folds.csv", "pooled_weight": "n_held_out_columns", "fitting": "none"},
+ "seeds": "none (no random numbers drawn)",
+ "threads": {"OMP_NUM_THREADS": 1, "OPENBLAS_NUM_THREADS": 1, "MKL_NUM_THREADS": 1}
+}

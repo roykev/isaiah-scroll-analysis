@@ -1,0 +1,7 @@
+run_id,variant,seed,feature,scheme,n_resamples,from_column,from_line,to_column,to_line,most_frequent_column,share_in_that_column,share_on_a_column_boundary
+wikimedia_matched_20261005T150210Z,wikimedia_matched,0,stroke_width,components_within_lines,1000,26,21,29,18,29,0.399,0.04
+wikimedia_matched_20261005T150210Z,wikimedia_matched,0,stroke_width,lines_within_columns,1000,26,6,29,5,28,0.371,0.052
+wikimedia_matched_20261005T150210Z,wikimedia_matched,0,shape_raw,components_within_lines,1000,25,32,28,31,26,0.58,0.381
+wikimedia_matched_20261005T150210Z,wikimedia_matched,0,shape_raw,lines_within_columns,1000,25,30,28,31,26,0.481,0.308
+wikimedia_matched_20261005T150210Z,wikimedia_matched,0,shape_stroke_normalized,components_within_lines,1000,25,30,27,19,25,0.623,0.614
+wikimedia_matched_20261005T150210Z,wikimedia_matched,0,shape_stroke_normalized,lines_within_columns,1000,25,28,27,17,25,0.576,0.368

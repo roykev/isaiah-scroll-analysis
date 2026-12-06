@@ -1,0 +1,112 @@
+wikimedia_matched 1 9
+wikimedia_matched 10 18
+wikimedia_matched 19 27
+wikimedia_matched 28 36
+wikimedia_matched 37 45
+wikimedia_matched 47 54
+zenodo_cleaned 1 9
+zenodo_cleaned 10 18
+zenodo_cleaned 19 27
+zenodo_cleaned 28 36
+zenodo_cleaned 37 45
+zenodo_cleaned 47 54
+               source                  feature model          target  mean_ratio_midpoint  pooled_ratio_midpoint  pooled_ratio_min  pooled_ratio_max  folds_improvement_persists  folds_with_held_out_lines_inside_interval  max_fold_spread  n_folds
+6   wikimedia_matched                shape_raw  step     full_vector                0.997                  0.997             0.997             0.997                           4                                          0              0.0        6
+7   wikimedia_matched                shape_raw  step           pca_1                0.888                  0.831             0.831             0.831                           4                                          0              0.0        6
+8   wikimedia_matched                shape_raw  step          pca_10                0.988                  0.987             0.987             0.987                           4                                          0              0.0        6
+9   wikimedia_matched                shape_raw  step           pca_3                0.987                  0.975             0.975             0.975                           4                                          0              0.0        6
+10  wikimedia_matched                shape_raw  step           pca_5                0.988                  0.981             0.981             0.981                           4                                          0              0.0        6
+11  wikimedia_matched                shape_raw  step  projected_axis                0.960                  0.906             0.906             0.906                           4                                          0              0.0        6
+18  wikimedia_matched  shape_stroke_normalized  step     full_vector                0.996                  0.996             0.996             0.996                           3                                          0              0.0        6
+19  wikimedia_matched  shape_stroke_normalized  step           pca_1                1.016                  0.999             0.999             0.999                           4                                          0              0.0        6
+20  wikimedia_matched  shape_stroke_normalized  step          pca_10                0.988                  0.986             0.986             0.986                           3                                          0              0.0        6
+21  wikimedia_matched  shape_stroke_normalized  step           pca_3                1.005                  0.999             0.999             0.999                           3                                          0              0.0        6
+22  wikimedia_matched  shape_stroke_normalized  step           pca_5                0.986                  0.981             0.981             0.981                           4                                          0              0.0        6
+23  wikimedia_matched  shape_stroke_normalized  step  projected_axis                0.941                  0.893             0.893             0.893                           3                                          0              0.0        6
+25  wikimedia_matched             stroke_width  step     full_vector                0.782                  0.772             0.772             0.772                           6                                          0              0.0        6
+32     zenodo_cleaned                shape_raw  step     full_vector                0.991                  0.991             0.991             0.991                           6                                          0              0.0        6
+33     zenodo_cleaned                shape_raw  step           pca_1                0.910                  0.905             0.905             0.905                           5                                          0              0.0        6
+34     zenodo_cleaned                shape_raw  step          pca_10                0.954                  0.953             0.953             0.953                           6                                          0              0.0        6
+35     zenodo_cleaned                shape_raw  step           pca_3                0.882                  0.879             0.879             0.879                           6                                          0              0.0        6
+36     zenodo_cleaned                shape_raw  step           pca_5                0.925                  0.921             0.921             0.921                           6                                          0              0.0        6
+37     zenodo_cleaned                shape_raw  step  projected_axis                0.708                  0.695             0.695             0.695                           6                                          0              0.0        6
+44     zenodo_cleaned  shape_stroke_normalized  step     full_vector                0.990                  0.990             0.990             0.990                           6                                          0              0.0        6
+45     zenodo_cleaned  shape_stroke_normalized  step           pca_1                1.032                  1.023             1.023             1.023                           2                                          0              0.0        6
+46     zenodo_cleaned  shape_stroke_normalized  step          pca_10                0.972                  0.972             0.972             0.972                           6                                          0              0.0        6
+47     zenodo_cleaned  shape_stroke_normalized  step           pca_3                0.931                  0.930             0.930             0.930                           6                                          0              0.0        6
+48     zenodo_cleaned  shape_stroke_normalized  step           pca_5                0.951                  0.951             0.951             0.951                           6                                          0              0.0        6
+49     zenodo_cleaned  shape_stroke_normalized  step  projected_axis                0.783                  0.767             0.767             0.767                           6                                          0              0.0        6
+51     zenodo_cleaned             stroke_width  step     full_vector                0.676                  0.687             0.687             0.687                           6                                          0              0.0        6
+                source                  feature   fold             model  interval_left  interval_right  interval_spans_excluded_material  held_out_lines_inside_interval
+0    wikimedia_matched                shape_raw    1-9              step      26.803030       26.833333                             False                               0
+6    wikimedia_matched                shape_raw    1-9  linear_plus_step      45.388889       45.425926                             False                               0
+12   wikimedia_matched  shape_stroke_normalized    1-9              step      25.984375       26.015152                             False                               0
+18   wikimedia_matched  shape_stroke_normalized    1-9  linear_plus_step      25.984375       26.015152                             False                               0
+24   wikimedia_matched             stroke_width    1-9              step      29.016667       29.050000                             False                               0
+25   wikimedia_matched             stroke_width    1-9  linear_plus_step      39.500000       39.532258                             False                               0
+26   wikimedia_matched                shape_raw  10-18              step      25.984375       26.015152                             False                               0
+32   wikimedia_matched                shape_raw  10-18  linear_plus_step      45.796296       45.833333                             False                               0
+38   wikimedia_matched  shape_stroke_normalized  10-18              step      25.984375       26.015152                             False                               0
+44   wikimedia_matched  shape_stroke_normalized  10-18  linear_plus_step      20.050000       20.083333                             False                               0
+50   wikimedia_matched             stroke_width  10-18              step      29.016667       29.050000                             False                               0
+51   wikimedia_matched             stroke_width  10-18  linear_plus_step      29.016667       29.050000                             False                               0
+52   wikimedia_matched                shape_raw  19-27              step      17.954545       17.984848                             False                               0
+58   wikimedia_matched                shape_raw  19-27  linear_plus_step      45.388889       45.425926                             False                               0
+64   wikimedia_matched  shape_stroke_normalized  19-27              step      29.050000       29.083333                             False                               0
+70   wikimedia_matched  shape_stroke_normalized  19-27  linear_plus_step      29.050000       29.083333                             False                               0
+76   wikimedia_matched             stroke_width  19-27              step      29.016667       29.050000                             False                               0
+77   wikimedia_matched             stroke_width  19-27  linear_plus_step      29.016667       29.050000                             False                               0
+78   wikimedia_matched                shape_raw  28-36              step      26.803030       26.833333                             False                               0
+84   wikimedia_matched                shape_raw  28-36  linear_plus_step      45.425926       45.462963                             False                               0
+90   wikimedia_matched  shape_stroke_normalized  28-36              step      25.984375       26.015152                             False                               0
+96   wikimedia_matched  shape_stroke_normalized  28-36  linear_plus_step      17.287879       17.318182                             False                               0
+102  wikimedia_matched             stroke_width  28-36              step      26.712121       26.742424                             False                               0
+103  wikimedia_matched             stroke_width  28-36  linear_plus_step       8.450000        8.483333                             False                               0
+104  wikimedia_matched                shape_raw  37-45              step      28.983871       29.016667                             False                               0
+110  wikimedia_matched                shape_raw  37-45  linear_plus_step      35.946429       35.982143                             False                               0
+116  wikimedia_matched  shape_stroke_normalized  37-45              step      26.136364       26.166667                             False                               0
+122  wikimedia_matched  shape_stroke_normalized  37-45  linear_plus_step      20.050000       20.083333                             False                               0
+128  wikimedia_matched             stroke_width  37-45              step      29.016667       29.050000                             False                               0
+129  wikimedia_matched             stroke_width  37-45  linear_plus_step      29.016667       29.050000                             False                               0
+130  wikimedia_matched                shape_raw  47-54              step      25.984375       26.015152                             False                               0
+136  wikimedia_matched                shape_raw  47-54  linear_plus_step      28.983871       29.016667                             False                               0
+142  wikimedia_matched  shape_stroke_normalized  47-54              step      25.984375       26.015152                             False                               0
+148  wikimedia_matched  shape_stroke_normalized  47-54  linear_plus_step      28.919355       28.951613                             False                               0
+154  wikimedia_matched             stroke_width  47-54              step      26.712121       26.742424                             False                               0
+155  wikimedia_matched             stroke_width  47-54  linear_plus_step      29.016667       29.050000                             False                               0
+156     zenodo_cleaned                shape_raw    1-9              step      29.450000       29.483333                             False                               0
+162     zenodo_cleaned                shape_raw    1-9  linear_plus_step      29.416667       29.450000                             False                               0
+168     zenodo_cleaned  shape_stroke_normalized    1-9              step      29.550000       29.583333                             False                               0
+174     zenodo_cleaned  shape_stroke_normalized    1-9  linear_plus_step      29.550000       29.583333                             False                               0
+180     zenodo_cleaned             stroke_width    1-9              step      29.583333       29.616667                             False                               0
+181     zenodo_cleaned             stroke_width    1-9  linear_plus_step      29.583333       29.616667                             False                               0
+182     zenodo_cleaned                shape_raw  10-18              step      29.450000       29.483333                             False                               0
+188     zenodo_cleaned                shape_raw  10-18  linear_plus_step      29.283333       29.316667                             False                               0
+194     zenodo_cleaned  shape_stroke_normalized  10-18              step      29.683333       29.716667                             False                               0
+200     zenodo_cleaned  shape_stroke_normalized  10-18  linear_plus_step      29.250000       29.283333                             False                               0
+206     zenodo_cleaned             stroke_width  10-18              step      29.583333       29.616667                             False                               0
+207     zenodo_cleaned             stroke_width  10-18  linear_plus_step      29.583333       29.616667                             False                               0
+208     zenodo_cleaned                shape_raw  19-27              step      29.450000       29.483333                             False                               0
+214     zenodo_cleaned                shape_raw  19-27  linear_plus_step      29.450000       29.483333                             False                               0
+220     zenodo_cleaned  shape_stroke_normalized  19-27              step      29.350000       29.383333                             False                               0
+226     zenodo_cleaned  shape_stroke_normalized  19-27  linear_plus_step      17.983871       29.016667                              True                             269
+232     zenodo_cleaned             stroke_width  19-27              step      29.583333       29.616667                             False                               0
+233     zenodo_cleaned             stroke_width  19-27  linear_plus_step      29.583333       29.616667                             False                               0
+234     zenodo_cleaned                shape_raw  28-36              step      26.783333       26.816667                             False                               0
+240     zenodo_cleaned                shape_raw  28-36  linear_plus_step      26.783333       26.816667                             False                               0
+246     zenodo_cleaned  shape_stroke_normalized  28-36              step      26.683333       26.716667                             False                               0
+252     zenodo_cleaned  shape_stroke_normalized  28-36  linear_plus_step      18.796875       18.828125                             False                               0
+258     zenodo_cleaned             stroke_width  28-36              step      26.850000       26.883333                             False                               0
+259     zenodo_cleaned             stroke_width  28-36  linear_plus_step      26.850000       26.883333                             False                               0
+260     zenodo_cleaned                shape_raw  37-45              step      29.450000       29.483333                             False                               0
+266     zenodo_cleaned                shape_raw  37-45  linear_plus_step      29.283333       29.316667                             False                               0
+272     zenodo_cleaned  shape_stroke_normalized  37-45              step      29.550000       29.583333                             False                               0
+278     zenodo_cleaned  shape_stroke_normalized  37-45  linear_plus_step      17.403226       17.435484                             False                               0
+284     zenodo_cleaned             stroke_width  37-45              step      29.583333       29.616667                             False                               0
+285     zenodo_cleaned             stroke_width  37-45  linear_plus_step      29.583333       29.616667                             False                               0
+286     zenodo_cleaned                shape_raw  47-54              step      29.450000       29.483333                             False                               0
+292     zenodo_cleaned                shape_raw  47-54  linear_plus_step      29.250000       29.283333                             False                               0
+298     zenodo_cleaned  shape_stroke_normalized  47-54              step      29.250000       29.283333                             False                               0
+304     zenodo_cleaned  shape_stroke_normalized  47-54  linear_plus_step      28.338710       28.370968                             False                               0
+310     zenodo_cleaned             stroke_width  47-54              step      29.583333       29.616667                             False                               0
+311     zenodo_cleaned             stroke_width  47-54  linear_plus_step      29.583333       29.616667                             False                               0

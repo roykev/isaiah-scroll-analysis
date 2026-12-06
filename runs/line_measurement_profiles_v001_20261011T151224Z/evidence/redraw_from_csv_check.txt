@@ -1,0 +1,6 @@
+wikimedia_matched_full_range PNG pixel-identical to figures/: True
+wikimedia_matched_zoom_columns_25_30 PNG pixel-identical to figures/: True
+zenodo_cleaned_full_range PNG pixel-identical to figures/: True
+zenodo_cleaned_zoom_columns_25_30 PNG pixel-identical to figures/: True
+wikimedia_full_54_optional_full_range PNG pixel-identical to figures/: True
+wikimedia_full_54_optional_zoom_columns_25_30 PNG pixel-identical to figures/: True

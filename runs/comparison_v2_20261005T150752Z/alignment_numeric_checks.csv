@@ -1,0 +1,24 @@
+check,zenodo_numbering_shift,n_columns,pearson,wikimedia_column,zenodo_column,wikimedia_lines,zenodo_lines,line_shift_at_best
+"lines per column, Wikimedia against Zenodo cleaned",-2.0,50.0,0.40539830570559965,,,,,
+"lines per column, Wikimedia against Zenodo cleaned",-1.0,51.0,0.4333329533519749,,,,,
+"lines per column, Wikimedia against Zenodo cleaned",0.0,52.0,0.8373007538374704,,,,,
+"lines per column, Wikimedia against Zenodo cleaned",1.0,51.0,0.6057910482372421,,,,,
+"lines per column, Wikimedia against Zenodo cleaned",2.0,50.0,0.42370193492553454,,,,,
+"components per line, best of line shifts -2..2",,,0.12451805514342189,25.0,24.0,32.0,28.0,-2.0
+"components per line, best of line shifts -2..2",,,0.8581122005408429,25.0,25.0,32.0,31.0,0.0
+"components per line, best of line shifts -2..2",,,0.2720027780789279,25.0,26.0,32.0,30.0,-2.0
+"components per line, best of line shifts -2..2",,,0.10913772979191236,26.0,25.0,33.0,31.0,2.0
+"components per line, best of line shifts -2..2",,,0.3336763371382782,26.0,26.0,33.0,30.0,1.0
+"components per line, best of line shifts -2..2",,,0.4643861551960909,26.0,27.0,33.0,29.0,2.0
+"components per line, best of line shifts -2..2",,,0.1687487799472037,27.0,26.0,29.0,30.0,-1.0
+"components per line, best of line shifts -2..2",,,0.7967541657979448,27.0,27.0,29.0,29.0,0.0
+"components per line, best of line shifts -2..2",,,-0.046353916269237384,27.0,28.0,29.0,31.0,1.0
+"components per line, best of line shifts -2..2",,,0.11560868149335933,28.0,27.0,31.0,29.0,-1.0
+"components per line, best of line shifts -2..2",,,0.4182746021555895,28.0,28.0,31.0,31.0,0.0
+"components per line, best of line shifts -2..2",,,0.18005714493836097,28.0,29.0,31.0,30.0,2.0
+"components per line, best of line shifts -2..2",,,0.2571329577595337,29.0,28.0,30.0,31.0,-1.0
+"components per line, best of line shifts -2..2",,,0.283117644723958,29.0,29.0,30.0,30.0,0.0
+"components per line, best of line shifts -2..2",,,0.2092431895380147,29.0,30.0,30.0,30.0,0.0
+"components per line, best of line shifts -2..2",,,0.3606921748825264,30.0,29.0,30.0,30.0,1.0
+"components per line, best of line shifts -2..2",,,0.888492376917821,30.0,30.0,30.0,30.0,0.0
+"components per line, best of line shifts -2..2",,,0.17428466414173377,30.0,31.0,30.0,29.0,1.0

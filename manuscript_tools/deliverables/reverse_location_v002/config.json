@@ -1,0 +1,34 @@
+{
+  "version": "v002",
+  "pcs": [
+    3,
+    10
+  ],
+  "windows": [
+    1,
+    5,
+    10
+  ],
+  "evaluation": "in_sample",
+  "primary_error": "RMSE in physical-column units",
+  "baseline": "constant mean physical column",
+  "weights": "equal units",
+  "spline": {
+    "degree": 3,
+    "n_knots": 3,
+    "knots": "quantile",
+    "include_bias": false,
+    "extrapolation": "linear",
+    "standardize_basis": true,
+    "ridge_alpha": "0.01*n_units"
+  },
+  "forest": {
+    "n_estimators": 300,
+    "max_depth": 4,
+    "min_samples_leaf": "max(5,ceil(0.05*n_units))",
+    "max_features": 1.0,
+    "bootstrap": true,
+    "random_state": 0,
+    "n_jobs": 2
+  }
+}

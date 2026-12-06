@@ -1,0 +1,13 @@
+{
+ "run_id": "periodicity_cross_line_v001_20261011T154328Z",
+ "sources": {"wikimedia": "isaiah_run_20261005T112916Z, 54 columns: stroke_px, darkness B-I (re-derived, exact mask match), ink grey I", "zenodo": "zenodo_isaiah_20261005T142538Z binet_cleaned, 52 columns: stroke_px"},
+ "order": "lines top-to-bottom, components right-to-left (horizontal centre)",
+ "adjustment": "per-column OLS on 30 type_raw levels + log area + log w + log h",
+ "within_line_profile": "column mean residual by within-line position decile subtracted (component series)",
+ "detrend": "linear in line index (line series) / component index (component series), per column",
+ "line_lags": [1, 12], "line_periods": "2.0..15.0 step 0.5 lines", "component_lags": [1, 300], "component_periods": "geomspace(40, 300, 60)",
+ "nulls": {"N1": "line shuffle within column (999 line-level, 499 component-level)", "N2": "AR(1) Yule-Walker on detrended line means (999)", "N3": "within-line deviations kept + AR(1) line means (499)"},
+ "power": {"shape": "sawtooth +a -> -a then reset", "period": 100, "jitter_sd": [0, 20], "amplitudes_sd": [0, 0.1, 0.2, 0.3, 0.4], "n_sim": 100, "series": "Wikimedia darkness"},
+ "darkness": {"ring_px": 8, "ink_halo_px": 2, "min_ring_pixels": 30},
+ "seed": 20261012, "threads": 1
+}

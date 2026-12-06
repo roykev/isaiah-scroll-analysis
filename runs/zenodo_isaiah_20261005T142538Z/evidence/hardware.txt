@@ -1,0 +1,9 @@
+CPU(s):                               20
+Model name:                           12th Gen Intel(R) Core(TM) i7-12700F
+Core(s) per socket:                   12
+Socket(s):                            1
+CPU(s) scaling MHz:                   79%
+MemTotal:       32695964 kB
+Linux roy-linux 6.8.0-55-generic #57-Ubuntu SMP PREEMPT_DYNAMIC Wed Feb 12 23:42:21 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+ 17:34:38 up 6 days, 22:55,  1 user,  load average: 1.71, 2.82, 2.16

@@ -1,0 +1,10 @@
+source,field,n_nonfinite,n_moving_mean_blank
+wikimedia_matched,relative_width,0,208
+wikimedia_matched,raw_shape_score,0,208
+wikimedia_matched,normalized_shape_score,0,208
+zenodo_cleaned,relative_width,0,208
+zenodo_cleaned,raw_shape_score,0,208
+zenodo_cleaned,normalized_shape_score,0,208
+wikimedia_full_54,relative_width,0,216
+wikimedia_full_54,raw_shape_score,0,216
+wikimedia_full_54,normalized_shape_score,0,216

@@ -1,0 +1,18 @@
+{
+ "status": "exploratory; motivated by observed cross-source results; no threshold is a success requirement",
+ "shared_universe": "physical columns 1-54 without 16 and 46 (52 candidates), joined by physical column identity",
+ "primary_comparisons": [
+  {"id": "matched_vs_zenodo_cleaned", "a": "wikimedia_matched", "b": "zenodo_cleaned", "features": ["stroke_width", "shape_raw", "shape_stroke_normalized"], "unit_lines": 1, "family": "primary"}
+ ],
+ "sensitivity_comparisons": [
+  {"id": "full_vs_matched", "a": "wikimedia_full", "b": "wikimedia_matched", "features": ["stroke_width", "shape_raw", "shape_stroke_normalized"], "unit_lines": 1, "family": "sensitivity: full Wikimedia (54 fitted) against matched (52 fitted), scored on shared columns"}
+ ],
+ "clustering_comparisons": "not_available: no independently fitted column-clustering assignment exists for the Zenodo images; the only exported clustering is the Wikimedia column-level two-group solution (column_level_output/columns.csv), which has no counterpart",
+ "column_rule": {"primary": "homogeneous: a column gets a part only if all its analysed lines are in that part; otherwise mixed and excluded from both sides", "sensitivity": "majority of analysed lines; ties unassigned"},
+ "common_universe_sensitivity": "intersection of retained columns over the three primary feature comparisons",
+ "line_level": {"gate": "one-to-one line correspondence from layout geometry, frozen before any metric", "alignment": "per column, monotonic dynamic-programming alignment of line sequences on relative vertical position and relative line extent, skips allowed; automatic acceptance only when unambiguous; review of every column with unequal line counts or any skip, and of columns 25-30 regardless", "assignments": "each source's own frozen scan cut"},
+ "extras_separately_labelled": {"per_column_disagreement": "lines assigned to different parts per column, scan partitions", "score_sign_agreement": "agreement of held-out score signs on accepted line pairs, per column; signs are not a clustering solution"},
+ "metrics": "pair counting on unordered pairs of distinct units: Jaccard = n11/(n11+n10+n01); ARI per Hubert-Arabie, verified against sklearn",
+ "excluded": ["confidence intervals or tests over pairs", "bootstrap over pairs", "label swapping", "any refit or retuning"],
+ "feature_name_mapping": {"wikimedia_full": {"cuts": "cut_by_window.csv (after_column, after_line = last line before the cut; right side from the next row of line_features.csv)", "lines": "line_features.csv (line is 0-based there; +1 applied)", "scores": "held_out_score_<feature>"}, "wikimedia_matched": {"cuts": "cut_summary.csv (left_*, right_*)", "scores": "column_held_out_score_<feature>"}, "zenodo_cleaned": {"cuts": "cut_summary.csv, variant binet_cleaned", "scores": "column_held_out_score_<feature>"}}
+}

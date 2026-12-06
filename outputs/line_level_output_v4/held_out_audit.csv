@@ -1,0 +1,549 @@
+fold,stage,n_components_used,n_held_out_components_used,held_out,letters
+column 1,"letter types, PCA and type frequencies (raw shape)",46542,0,column,both
+column 1,"letter types, PCA and type frequencies (stroke-normalized shape)",46542,0,column,both
+column 1,stroke-width mean and standard deviation,46542,0,column,both
+column 1,training cut and part centroids (stroke_width),46542,0,column,both
+column 1,training cut and part centroids (shape_raw),46542,0,column,both
+column 1,training cut and part centroids (shape_stroke_normalized),46542,0,column,both
+column 1,training cut and part centroids (shape_plus_frequency_raw),46542,0,column,both
+column 2,"letter types, PCA and type frequencies (raw shape)",46700,0,column,both
+column 2,"letter types, PCA and type frequencies (stroke-normalized shape)",46700,0,column,both
+column 2,stroke-width mean and standard deviation,46700,0,column,both
+column 2,training cut and part centroids (stroke_width),46700,0,column,both
+column 2,training cut and part centroids (shape_raw),46700,0,column,both
+column 2,training cut and part centroids (shape_stroke_normalized),46700,0,column,both
+column 2,training cut and part centroids (shape_plus_frequency_raw),46700,0,column,both
+column 3,"letter types, PCA and type frequencies (raw shape)",46657,0,column,both
+column 3,"letter types, PCA and type frequencies (stroke-normalized shape)",46657,0,column,both
+column 3,stroke-width mean and standard deviation,46657,0,column,both
+column 3,training cut and part centroids (stroke_width),46657,0,column,both
+column 3,training cut and part centroids (shape_raw),46657,0,column,both
+column 3,training cut and part centroids (shape_stroke_normalized),46657,0,column,both
+column 3,training cut and part centroids (shape_plus_frequency_raw),46657,0,column,both
+column 4,"letter types, PCA and type frequencies (raw shape)",46656,0,column,both
+column 4,"letter types, PCA and type frequencies (stroke-normalized shape)",46656,0,column,both
+column 4,stroke-width mean and standard deviation,46656,0,column,both
+column 4,training cut and part centroids (stroke_width),46656,0,column,both
+column 4,training cut and part centroids (shape_raw),46656,0,column,both
+column 4,training cut and part centroids (shape_stroke_normalized),46656,0,column,both
+column 4,training cut and part centroids (shape_plus_frequency_raw),46656,0,column,both
+column 5,"letter types, PCA and type frequencies (raw shape)",46627,0,column,both
+column 5,"letter types, PCA and type frequencies (stroke-normalized shape)",46627,0,column,both
+column 5,stroke-width mean and standard deviation,46627,0,column,both
+column 5,training cut and part centroids (stroke_width),46627,0,column,both
+column 5,training cut and part centroids (shape_raw),46627,0,column,both
+column 5,training cut and part centroids (shape_stroke_normalized),46627,0,column,both
+column 5,training cut and part centroids (shape_plus_frequency_raw),46627,0,column,both
+column 6,"letter types, PCA and type frequencies (raw shape)",46691,0,column,both
+column 6,"letter types, PCA and type frequencies (stroke-normalized shape)",46691,0,column,both
+column 6,stroke-width mean and standard deviation,46691,0,column,both
+column 6,training cut and part centroids (stroke_width),46691,0,column,both
+column 6,training cut and part centroids (shape_raw),46691,0,column,both
+column 6,training cut and part centroids (shape_stroke_normalized),46691,0,column,both
+column 6,training cut and part centroids (shape_plus_frequency_raw),46691,0,column,both
+column 7,"letter types, PCA and type frequencies (raw shape)",46761,0,column,both
+column 7,"letter types, PCA and type frequencies (stroke-normalized shape)",46761,0,column,both
+column 7,stroke-width mean and standard deviation,46761,0,column,both
+column 7,training cut and part centroids (stroke_width),46761,0,column,both
+column 7,training cut and part centroids (shape_raw),46761,0,column,both
+column 7,training cut and part centroids (shape_stroke_normalized),46761,0,column,both
+column 7,training cut and part centroids (shape_plus_frequency_raw),46761,0,column,both
+column 8,"letter types, PCA and type frequencies (raw shape)",46501,0,column,both
+column 8,"letter types, PCA and type frequencies (stroke-normalized shape)",46501,0,column,both
+column 8,stroke-width mean and standard deviation,46501,0,column,both
+column 8,training cut and part centroids (stroke_width),46501,0,column,both
+column 8,training cut and part centroids (shape_raw),46501,0,column,both
+column 8,training cut and part centroids (shape_stroke_normalized),46501,0,column,both
+column 8,training cut and part centroids (shape_plus_frequency_raw),46501,0,column,both
+column 9,"letter types, PCA and type frequencies (raw shape)",46498,0,column,both
+column 9,"letter types, PCA and type frequencies (stroke-normalized shape)",46498,0,column,both
+column 9,stroke-width mean and standard deviation,46498,0,column,both
+column 9,training cut and part centroids (stroke_width),46498,0,column,both
+column 9,training cut and part centroids (shape_raw),46498,0,column,both
+column 9,training cut and part centroids (shape_stroke_normalized),46498,0,column,both
+column 9,training cut and part centroids (shape_plus_frequency_raw),46498,0,column,both
+column 10,"letter types, PCA and type frequencies (raw shape)",46323,0,column,both
+column 10,"letter types, PCA and type frequencies (stroke-normalized shape)",46323,0,column,both
+column 10,stroke-width mean and standard deviation,46323,0,column,both
+column 10,training cut and part centroids (stroke_width),46323,0,column,both
+column 10,training cut and part centroids (shape_raw),46323,0,column,both
+column 10,training cut and part centroids (shape_stroke_normalized),46323,0,column,both
+column 10,training cut and part centroids (shape_plus_frequency_raw),46323,0,column,both
+column 11,"letter types, PCA and type frequencies (raw shape)",46276,0,column,both
+column 11,"letter types, PCA and type frequencies (stroke-normalized shape)",46276,0,column,both
+column 11,stroke-width mean and standard deviation,46276,0,column,both
+column 11,training cut and part centroids (stroke_width),46276,0,column,both
+column 11,training cut and part centroids (shape_raw),46276,0,column,both
+column 11,training cut and part centroids (shape_stroke_normalized),46276,0,column,both
+column 11,training cut and part centroids (shape_plus_frequency_raw),46276,0,column,both
+column 12,"letter types, PCA and type frequencies (raw shape)",46433,0,column,both
+column 12,"letter types, PCA and type frequencies (stroke-normalized shape)",46433,0,column,both
+column 12,stroke-width mean and standard deviation,46433,0,column,both
+column 12,training cut and part centroids (stroke_width),46433,0,column,both
+column 12,training cut and part centroids (shape_raw),46433,0,column,both
+column 12,training cut and part centroids (shape_stroke_normalized),46433,0,column,both
+column 12,training cut and part centroids (shape_plus_frequency_raw),46433,0,column,both
+column 13,"letter types, PCA and type frequencies (raw shape)",46437,0,column,both
+column 13,"letter types, PCA and type frequencies (stroke-normalized shape)",46437,0,column,both
+column 13,stroke-width mean and standard deviation,46437,0,column,both
+column 13,training cut and part centroids (stroke_width),46437,0,column,both
+column 13,training cut and part centroids (shape_raw),46437,0,column,both
+column 13,training cut and part centroids (shape_stroke_normalized),46437,0,column,both
+column 13,training cut and part centroids (shape_plus_frequency_raw),46437,0,column,both
+column 14,"letter types, PCA and type frequencies (raw shape)",46455,0,column,both
+column 14,"letter types, PCA and type frequencies (stroke-normalized shape)",46455,0,column,both
+column 14,stroke-width mean and standard deviation,46455,0,column,both
+column 14,training cut and part centroids (stroke_width),46455,0,column,both
+column 14,training cut and part centroids (shape_raw),46455,0,column,both
+column 14,training cut and part centroids (shape_stroke_normalized),46455,0,column,both
+column 14,training cut and part centroids (shape_plus_frequency_raw),46455,0,column,both
+column 15,"letter types, PCA and type frequencies (raw shape)",46453,0,column,both
+column 15,"letter types, PCA and type frequencies (stroke-normalized shape)",46453,0,column,both
+column 15,stroke-width mean and standard deviation,46453,0,column,both
+column 15,training cut and part centroids (stroke_width),46453,0,column,both
+column 15,training cut and part centroids (shape_raw),46453,0,column,both
+column 15,training cut and part centroids (shape_stroke_normalized),46453,0,column,both
+column 15,training cut and part centroids (shape_plus_frequency_raw),46453,0,column,both
+column 16,"letter types, PCA and type frequencies (raw shape)",46503,0,column,both
+column 16,"letter types, PCA and type frequencies (stroke-normalized shape)",46503,0,column,both
+column 16,stroke-width mean and standard deviation,46503,0,column,both
+column 16,training cut and part centroids (stroke_width),46503,0,column,both
+column 16,training cut and part centroids (shape_raw),46503,0,column,both
+column 16,training cut and part centroids (shape_stroke_normalized),46503,0,column,both
+column 16,training cut and part centroids (shape_plus_frequency_raw),46503,0,column,both
+column 17,"letter types, PCA and type frequencies (raw shape)",46470,0,column,both
+column 17,"letter types, PCA and type frequencies (stroke-normalized shape)",46470,0,column,both
+column 17,stroke-width mean and standard deviation,46470,0,column,both
+column 17,training cut and part centroids (stroke_width),46470,0,column,both
+column 17,training cut and part centroids (shape_raw),46470,0,column,both
+column 17,training cut and part centroids (shape_stroke_normalized),46470,0,column,both
+column 17,training cut and part centroids (shape_plus_frequency_raw),46470,0,column,both
+column 18,"letter types, PCA and type frequencies (raw shape)",46539,0,column,both
+column 18,"letter types, PCA and type frequencies (stroke-normalized shape)",46539,0,column,both
+column 18,stroke-width mean and standard deviation,46539,0,column,both
+column 18,training cut and part centroids (stroke_width),46539,0,column,both
+column 18,training cut and part centroids (shape_raw),46539,0,column,both
+column 18,training cut and part centroids (shape_stroke_normalized),46539,0,column,both
+column 18,training cut and part centroids (shape_plus_frequency_raw),46539,0,column,both
+column 19,"letter types, PCA and type frequencies (raw shape)",46532,0,column,both
+column 19,"letter types, PCA and type frequencies (stroke-normalized shape)",46532,0,column,both
+column 19,stroke-width mean and standard deviation,46532,0,column,both
+column 19,training cut and part centroids (stroke_width),46532,0,column,both
+column 19,training cut and part centroids (shape_raw),46532,0,column,both
+column 19,training cut and part centroids (shape_stroke_normalized),46532,0,column,both
+column 19,training cut and part centroids (shape_plus_frequency_raw),46532,0,column,both
+column 20,"letter types, PCA and type frequencies (raw shape)",46598,0,column,both
+column 20,"letter types, PCA and type frequencies (stroke-normalized shape)",46598,0,column,both
+column 20,stroke-width mean and standard deviation,46598,0,column,both
+column 20,training cut and part centroids (stroke_width),46598,0,column,both
+column 20,training cut and part centroids (shape_raw),46598,0,column,both
+column 20,training cut and part centroids (shape_stroke_normalized),46598,0,column,both
+column 20,training cut and part centroids (shape_plus_frequency_raw),46598,0,column,both
+column 21,"letter types, PCA and type frequencies (raw shape)",46707,0,column,both
+column 21,"letter types, PCA and type frequencies (stroke-normalized shape)",46707,0,column,both
+column 21,stroke-width mean and standard deviation,46707,0,column,both
+column 21,training cut and part centroids (stroke_width),46707,0,column,both
+column 21,training cut and part centroids (shape_raw),46707,0,column,both
+column 21,training cut and part centroids (shape_stroke_normalized),46707,0,column,both
+column 21,training cut and part centroids (shape_plus_frequency_raw),46707,0,column,both
+column 22,"letter types, PCA and type frequencies (raw shape)",46564,0,column,both
+column 22,"letter types, PCA and type frequencies (stroke-normalized shape)",46564,0,column,both
+column 22,stroke-width mean and standard deviation,46564,0,column,both
+column 22,training cut and part centroids (stroke_width),46564,0,column,both
+column 22,training cut and part centroids (shape_raw),46564,0,column,both
+column 22,training cut and part centroids (shape_stroke_normalized),46564,0,column,both
+column 22,training cut and part centroids (shape_plus_frequency_raw),46564,0,column,both
+column 23,"letter types, PCA and type frequencies (raw shape)",46374,0,column,both
+column 23,"letter types, PCA and type frequencies (stroke-normalized shape)",46374,0,column,both
+column 23,stroke-width mean and standard deviation,46374,0,column,both
+column 23,training cut and part centroids (stroke_width),46374,0,column,both
+column 23,training cut and part centroids (shape_raw),46374,0,column,both
+column 23,training cut and part centroids (shape_stroke_normalized),46374,0,column,both
+column 23,training cut and part centroids (shape_plus_frequency_raw),46374,0,column,both
+column 24,"letter types, PCA and type frequencies (raw shape)",46519,0,column,both
+column 24,"letter types, PCA and type frequencies (stroke-normalized shape)",46519,0,column,both
+column 24,stroke-width mean and standard deviation,46519,0,column,both
+column 24,training cut and part centroids (stroke_width),46519,0,column,both
+column 24,training cut and part centroids (shape_raw),46519,0,column,both
+column 24,training cut and part centroids (shape_stroke_normalized),46519,0,column,both
+column 24,training cut and part centroids (shape_plus_frequency_raw),46519,0,column,both
+column 25,"letter types, PCA and type frequencies (raw shape)",46419,0,column,both
+column 25,"letter types, PCA and type frequencies (stroke-normalized shape)",46419,0,column,both
+column 25,stroke-width mean and standard deviation,46419,0,column,both
+column 25,training cut and part centroids (stroke_width),46419,0,column,both
+column 25,training cut and part centroids (shape_raw),46419,0,column,both
+column 25,training cut and part centroids (shape_stroke_normalized),46419,0,column,both
+column 25,training cut and part centroids (shape_plus_frequency_raw),46419,0,column,both
+column 26,"letter types, PCA and type frequencies (raw shape)",46584,0,column,both
+column 26,"letter types, PCA and type frequencies (stroke-normalized shape)",46584,0,column,both
+column 26,stroke-width mean and standard deviation,46584,0,column,both
+column 26,training cut and part centroids (stroke_width),46584,0,column,both
+column 26,training cut and part centroids (shape_raw),46584,0,column,both
+column 26,training cut and part centroids (shape_stroke_normalized),46584,0,column,both
+column 26,training cut and part centroids (shape_plus_frequency_raw),46584,0,column,both
+column 27,"letter types, PCA and type frequencies (raw shape)",46634,0,column,both
+column 27,"letter types, PCA and type frequencies (stroke-normalized shape)",46634,0,column,both
+column 27,stroke-width mean and standard deviation,46634,0,column,both
+column 27,training cut and part centroids (stroke_width),46634,0,column,both
+column 27,training cut and part centroids (shape_raw),46634,0,column,both
+column 27,training cut and part centroids (shape_stroke_normalized),46634,0,column,both
+column 27,training cut and part centroids (shape_plus_frequency_raw),46634,0,column,both
+column 28,"letter types, PCA and type frequencies (raw shape)",46387,0,column,both
+column 28,"letter types, PCA and type frequencies (stroke-normalized shape)",46387,0,column,both
+column 28,stroke-width mean and standard deviation,46387,0,column,both
+column 28,training cut and part centroids (stroke_width),46387,0,column,both
+column 28,training cut and part centroids (shape_raw),46387,0,column,both
+column 28,training cut and part centroids (shape_stroke_normalized),46387,0,column,both
+column 28,training cut and part centroids (shape_plus_frequency_raw),46387,0,column,both
+column 29,"letter types, PCA and type frequencies (raw shape)",46546,0,column,both
+column 29,"letter types, PCA and type frequencies (stroke-normalized shape)",46546,0,column,both
+column 29,stroke-width mean and standard deviation,46546,0,column,both
+column 29,training cut and part centroids (stroke_width),46546,0,column,both
+column 29,training cut and part centroids (shape_raw),46546,0,column,both
+column 29,training cut and part centroids (shape_stroke_normalized),46546,0,column,both
+column 29,training cut and part centroids (shape_plus_frequency_raw),46546,0,column,both
+column 30,"letter types, PCA and type frequencies (raw shape)",46400,0,column,both
+column 30,"letter types, PCA and type frequencies (stroke-normalized shape)",46400,0,column,both
+column 30,stroke-width mean and standard deviation,46400,0,column,both
+column 30,training cut and part centroids (stroke_width),46400,0,column,both
+column 30,training cut and part centroids (shape_raw),46400,0,column,both
+column 30,training cut and part centroids (shape_stroke_normalized),46400,0,column,both
+column 30,training cut and part centroids (shape_plus_frequency_raw),46400,0,column,both
+column 31,"letter types, PCA and type frequencies (raw shape)",46467,0,column,both
+column 31,"letter types, PCA and type frequencies (stroke-normalized shape)",46467,0,column,both
+column 31,stroke-width mean and standard deviation,46467,0,column,both
+column 31,training cut and part centroids (stroke_width),46467,0,column,both
+column 31,training cut and part centroids (shape_raw),46467,0,column,both
+column 31,training cut and part centroids (shape_stroke_normalized),46467,0,column,both
+column 31,training cut and part centroids (shape_plus_frequency_raw),46467,0,column,both
+column 32,"letter types, PCA and type frequencies (raw shape)",46541,0,column,both
+column 32,"letter types, PCA and type frequencies (stroke-normalized shape)",46541,0,column,both
+column 32,stroke-width mean and standard deviation,46541,0,column,both
+column 32,training cut and part centroids (stroke_width),46541,0,column,both
+column 32,training cut and part centroids (shape_raw),46541,0,column,both
+column 32,training cut and part centroids (shape_stroke_normalized),46541,0,column,both
+column 32,training cut and part centroids (shape_plus_frequency_raw),46541,0,column,both
+column 33,"letter types, PCA and type frequencies (raw shape)",46506,0,column,both
+column 33,"letter types, PCA and type frequencies (stroke-normalized shape)",46506,0,column,both
+column 33,stroke-width mean and standard deviation,46506,0,column,both
+column 33,training cut and part centroids (stroke_width),46506,0,column,both
+column 33,training cut and part centroids (shape_raw),46506,0,column,both
+column 33,training cut and part centroids (shape_stroke_normalized),46506,0,column,both
+column 33,training cut and part centroids (shape_plus_frequency_raw),46506,0,column,both
+column 34,"letter types, PCA and type frequencies (raw shape)",46463,0,column,both
+column 34,"letter types, PCA and type frequencies (stroke-normalized shape)",46463,0,column,both
+column 34,stroke-width mean and standard deviation,46463,0,column,both
+column 34,training cut and part centroids (stroke_width),46463,0,column,both
+column 34,training cut and part centroids (shape_raw),46463,0,column,both
+column 34,training cut and part centroids (shape_stroke_normalized),46463,0,column,both
+column 34,training cut and part centroids (shape_plus_frequency_raw),46463,0,column,both
+column 35,"letter types, PCA and type frequencies (raw shape)",46587,0,column,both
+column 35,"letter types, PCA and type frequencies (stroke-normalized shape)",46587,0,column,both
+column 35,stroke-width mean and standard deviation,46587,0,column,both
+column 35,training cut and part centroids (stroke_width),46587,0,column,both
+column 35,training cut and part centroids (shape_raw),46587,0,column,both
+column 35,training cut and part centroids (shape_stroke_normalized),46587,0,column,both
+column 35,training cut and part centroids (shape_plus_frequency_raw),46587,0,column,both
+column 36,"letter types, PCA and type frequencies (raw shape)",46425,0,column,both
+column 36,"letter types, PCA and type frequencies (stroke-normalized shape)",46425,0,column,both
+column 36,stroke-width mean and standard deviation,46425,0,column,both
+column 36,training cut and part centroids (stroke_width),46425,0,column,both
+column 36,training cut and part centroids (shape_raw),46425,0,column,both
+column 36,training cut and part centroids (shape_stroke_normalized),46425,0,column,both
+column 36,training cut and part centroids (shape_plus_frequency_raw),46425,0,column,both
+column 37,"letter types, PCA and type frequencies (raw shape)",46561,0,column,both
+column 37,"letter types, PCA and type frequencies (stroke-normalized shape)",46561,0,column,both
+column 37,stroke-width mean and standard deviation,46561,0,column,both
+column 37,training cut and part centroids (stroke_width),46561,0,column,both
+column 37,training cut and part centroids (shape_raw),46561,0,column,both
+column 37,training cut and part centroids (shape_stroke_normalized),46561,0,column,both
+column 37,training cut and part centroids (shape_plus_frequency_raw),46561,0,column,both
+column 38,"letter types, PCA and type frequencies (raw shape)",46547,0,column,both
+column 38,"letter types, PCA and type frequencies (stroke-normalized shape)",46547,0,column,both
+column 38,stroke-width mean and standard deviation,46547,0,column,both
+column 38,training cut and part centroids (stroke_width),46547,0,column,both
+column 38,training cut and part centroids (shape_raw),46547,0,column,both
+column 38,training cut and part centroids (shape_stroke_normalized),46547,0,column,both
+column 38,training cut and part centroids (shape_plus_frequency_raw),46547,0,column,both
+column 39,"letter types, PCA and type frequencies (raw shape)",46371,0,column,both
+column 39,"letter types, PCA and type frequencies (stroke-normalized shape)",46371,0,column,both
+column 39,stroke-width mean and standard deviation,46371,0,column,both
+column 39,training cut and part centroids (stroke_width),46371,0,column,both
+column 39,training cut and part centroids (shape_raw),46371,0,column,both
+column 39,training cut and part centroids (shape_stroke_normalized),46371,0,column,both
+column 39,training cut and part centroids (shape_plus_frequency_raw),46371,0,column,both
+column 40,"letter types, PCA and type frequencies (raw shape)",46460,0,column,both
+column 40,"letter types, PCA and type frequencies (stroke-normalized shape)",46460,0,column,both
+column 40,stroke-width mean and standard deviation,46460,0,column,both
+column 40,training cut and part centroids (stroke_width),46460,0,column,both
+column 40,training cut and part centroids (shape_raw),46460,0,column,both
+column 40,training cut and part centroids (shape_stroke_normalized),46460,0,column,both
+column 40,training cut and part centroids (shape_plus_frequency_raw),46460,0,column,both
+column 41,"letter types, PCA and type frequencies (raw shape)",46472,0,column,both
+column 41,"letter types, PCA and type frequencies (stroke-normalized shape)",46472,0,column,both
+column 41,stroke-width mean and standard deviation,46472,0,column,both
+column 41,training cut and part centroids (stroke_width),46472,0,column,both
+column 41,training cut and part centroids (shape_raw),46472,0,column,both
+column 41,training cut and part centroids (shape_stroke_normalized),46472,0,column,both
+column 41,training cut and part centroids (shape_plus_frequency_raw),46472,0,column,both
+column 42,"letter types, PCA and type frequencies (raw shape)",46460,0,column,both
+column 42,"letter types, PCA and type frequencies (stroke-normalized shape)",46460,0,column,both
+column 42,stroke-width mean and standard deviation,46460,0,column,both
+column 42,training cut and part centroids (stroke_width),46460,0,column,both
+column 42,training cut and part centroids (shape_raw),46460,0,column,both
+column 42,training cut and part centroids (shape_stroke_normalized),46460,0,column,both
+column 42,training cut and part centroids (shape_plus_frequency_raw),46460,0,column,both
+column 43,"letter types, PCA and type frequencies (raw shape)",46622,0,column,both
+column 43,"letter types, PCA and type frequencies (stroke-normalized shape)",46622,0,column,both
+column 43,stroke-width mean and standard deviation,46622,0,column,both
+column 43,training cut and part centroids (stroke_width),46622,0,column,both
+column 43,training cut and part centroids (shape_raw),46622,0,column,both
+column 43,training cut and part centroids (shape_stroke_normalized),46622,0,column,both
+column 43,training cut and part centroids (shape_plus_frequency_raw),46622,0,column,both
+column 44,"letter types, PCA and type frequencies (raw shape)",46700,0,column,both
+column 44,"letter types, PCA and type frequencies (stroke-normalized shape)",46700,0,column,both
+column 44,stroke-width mean and standard deviation,46700,0,column,both
+column 44,training cut and part centroids (stroke_width),46700,0,column,both
+column 44,training cut and part centroids (shape_raw),46700,0,column,both
+column 44,training cut and part centroids (shape_stroke_normalized),46700,0,column,both
+column 44,training cut and part centroids (shape_plus_frequency_raw),46700,0,column,both
+column 45,"letter types, PCA and type frequencies (raw shape)",46629,0,column,both
+column 45,"letter types, PCA and type frequencies (stroke-normalized shape)",46629,0,column,both
+column 45,stroke-width mean and standard deviation,46629,0,column,both
+column 45,training cut and part centroids (stroke_width),46629,0,column,both
+column 45,training cut and part centroids (shape_raw),46629,0,column,both
+column 45,training cut and part centroids (shape_stroke_normalized),46629,0,column,both
+column 45,training cut and part centroids (shape_plus_frequency_raw),46629,0,column,both
+column 46,"letter types, PCA and type frequencies (raw shape)",46559,0,column,both
+column 46,"letter types, PCA and type frequencies (stroke-normalized shape)",46559,0,column,both
+column 46,stroke-width mean and standard deviation,46559,0,column,both
+column 46,training cut and part centroids (stroke_width),46559,0,column,both
+column 46,training cut and part centroids (shape_raw),46559,0,column,both
+column 46,training cut and part centroids (shape_stroke_normalized),46559,0,column,both
+column 46,training cut and part centroids (shape_plus_frequency_raw),46559,0,column,both
+column 47,"letter types, PCA and type frequencies (raw shape)",46467,0,column,both
+column 47,"letter types, PCA and type frequencies (stroke-normalized shape)",46467,0,column,both
+column 47,stroke-width mean and standard deviation,46467,0,column,both
+column 47,training cut and part centroids (stroke_width),46467,0,column,both
+column 47,training cut and part centroids (shape_raw),46467,0,column,both
+column 47,training cut and part centroids (shape_stroke_normalized),46467,0,column,both
+column 47,training cut and part centroids (shape_plus_frequency_raw),46467,0,column,both
+column 48,"letter types, PCA and type frequencies (raw shape)",46400,0,column,both
+column 48,"letter types, PCA and type frequencies (stroke-normalized shape)",46400,0,column,both
+column 48,stroke-width mean and standard deviation,46400,0,column,both
+column 48,training cut and part centroids (stroke_width),46400,0,column,both
+column 48,training cut and part centroids (shape_raw),46400,0,column,both
+column 48,training cut and part centroids (shape_stroke_normalized),46400,0,column,both
+column 48,training cut and part centroids (shape_plus_frequency_raw),46400,0,column,both
+column 49,"letter types, PCA and type frequencies (raw shape)",46264,0,column,both
+column 49,"letter types, PCA and type frequencies (stroke-normalized shape)",46264,0,column,both
+column 49,stroke-width mean and standard deviation,46264,0,column,both
+column 49,training cut and part centroids (stroke_width),46264,0,column,both
+column 49,training cut and part centroids (shape_raw),46264,0,column,both
+column 49,training cut and part centroids (shape_stroke_normalized),46264,0,column,both
+column 49,training cut and part centroids (shape_plus_frequency_raw),46264,0,column,both
+column 50,"letter types, PCA and type frequencies (raw shape)",46524,0,column,both
+column 50,"letter types, PCA and type frequencies (stroke-normalized shape)",46524,0,column,both
+column 50,stroke-width mean and standard deviation,46524,0,column,both
+column 50,training cut and part centroids (stroke_width),46524,0,column,both
+column 50,training cut and part centroids (shape_raw),46524,0,column,both
+column 50,training cut and part centroids (shape_stroke_normalized),46524,0,column,both
+column 50,training cut and part centroids (shape_plus_frequency_raw),46524,0,column,both
+column 51,"letter types, PCA and type frequencies (raw shape)",46479,0,column,both
+column 51,"letter types, PCA and type frequencies (stroke-normalized shape)",46479,0,column,both
+column 51,stroke-width mean and standard deviation,46479,0,column,both
+column 51,training cut and part centroids (stroke_width),46479,0,column,both
+column 51,training cut and part centroids (shape_raw),46479,0,column,both
+column 51,training cut and part centroids (shape_stroke_normalized),46479,0,column,both
+column 51,training cut and part centroids (shape_plus_frequency_raw),46479,0,column,both
+column 52,"letter types, PCA and type frequencies (raw shape)",46801,0,column,both
+column 52,"letter types, PCA and type frequencies (stroke-normalized shape)",46801,0,column,both
+column 52,stroke-width mean and standard deviation,46801,0,column,both
+column 52,training cut and part centroids (stroke_width),46801,0,column,both
+column 52,training cut and part centroids (shape_raw),46801,0,column,both
+column 52,training cut and part centroids (shape_stroke_normalized),46801,0,column,both
+column 52,training cut and part centroids (shape_plus_frequency_raw),46801,0,column,both
+column 53,"letter types, PCA and type frequencies (raw shape)",46573,0,column,both
+column 53,"letter types, PCA and type frequencies (stroke-normalized shape)",46573,0,column,both
+column 53,stroke-width mean and standard deviation,46573,0,column,both
+column 53,training cut and part centroids (stroke_width),46573,0,column,both
+column 53,training cut and part centroids (shape_raw),46573,0,column,both
+column 53,training cut and part centroids (shape_stroke_normalized),46573,0,column,both
+column 53,training cut and part centroids (shape_plus_frequency_raw),46573,0,column,both
+column 54,"letter types, PCA and type frequencies (raw shape)",46801,0,column,both
+column 54,"letter types, PCA and type frequencies (stroke-normalized shape)",46801,0,column,both
+column 54,stroke-width mean and standard deviation,46801,0,column,both
+column 54,training cut and part centroids (stroke_width),46801,0,column,both
+column 54,training cut and part centroids (shape_raw),46801,0,column,both
+column 54,training cut and part centroids (shape_stroke_normalized),46801,0,column,both
+column 54,training cut and part centroids (shape_plus_frequency_raw),46801,0,column,both
+sheet 1,"letter types, PCA and type frequencies (raw shape)",45089,0,sheet,raw
+sheet 1,"letter types, PCA and type frequencies (stroke-normalized shape)",45089,0,sheet,raw
+sheet 1,stroke-width mean and standard deviation,45089,0,sheet,raw
+sheet 1,training cut and part centroids (shape_raw),45089,0,sheet,raw
+sheet 1,training cut and part centroids (shape_plus_frequency_raw),45089,0,sheet,raw
+sheet 2,"letter types, PCA and type frequencies (raw shape)",44520,0,sheet,raw
+sheet 2,"letter types, PCA and type frequencies (stroke-normalized shape)",44520,0,sheet,raw
+sheet 2,stroke-width mean and standard deviation,44520,0,sheet,raw
+sheet 2,training cut and part centroids (shape_raw),44520,0,sheet,raw
+sheet 2,training cut and part centroids (shape_plus_frequency_raw),44520,0,sheet,raw
+sheet 3,"letter types, PCA and type frequencies (raw shape)",43383,0,sheet,raw
+sheet 3,"letter types, PCA and type frequencies (stroke-normalized shape)",43383,0,sheet,raw
+sheet 3,stroke-width mean and standard deviation,43383,0,sheet,raw
+sheet 3,training cut and part centroids (shape_raw),43383,0,sheet,raw
+sheet 3,training cut and part centroids (shape_plus_frequency_raw),43383,0,sheet,raw
+sheet 4,"letter types, PCA and type frequencies (raw shape)",43563,0,sheet,raw
+sheet 4,"letter types, PCA and type frequencies (stroke-normalized shape)",43563,0,sheet,raw
+sheet 4,stroke-width mean and standard deviation,43563,0,sheet,raw
+sheet 4,training cut and part centroids (shape_raw),43563,0,sheet,raw
+sheet 4,training cut and part centroids (shape_plus_frequency_raw),43563,0,sheet,raw
+sheet 5,"letter types, PCA and type frequencies (raw shape)",43829,0,sheet,raw
+sheet 5,"letter types, PCA and type frequencies (stroke-normalized shape)",43829,0,sheet,raw
+sheet 5,stroke-width mean and standard deviation,43829,0,sheet,raw
+sheet 5,training cut and part centroids (shape_raw),43829,0,sheet,raw
+sheet 5,training cut and part centroids (shape_plus_frequency_raw),43829,0,sheet,raw
+sheet 6,"letter types, PCA and type frequencies (raw shape)",45059,0,sheet,raw
+sheet 6,"letter types, PCA and type frequencies (stroke-normalized shape)",45059,0,sheet,raw
+sheet 6,stroke-width mean and standard deviation,45059,0,sheet,raw
+sheet 6,training cut and part centroids (shape_raw),45059,0,sheet,raw
+sheet 6,training cut and part centroids (shape_plus_frequency_raw),45059,0,sheet,raw
+sheet 7,"letter types, PCA and type frequencies (raw shape)",44502,0,sheet,raw
+sheet 7,"letter types, PCA and type frequencies (stroke-normalized shape)",44502,0,sheet,raw
+sheet 7,stroke-width mean and standard deviation,44502,0,sheet,raw
+sheet 7,training cut and part centroids (shape_raw),44502,0,sheet,raw
+sheet 7,training cut and part centroids (shape_plus_frequency_raw),44502,0,sheet,raw
+sheet 8,"letter types, PCA and type frequencies (raw shape)",45813,0,sheet,raw
+sheet 8,"letter types, PCA and type frequencies (stroke-normalized shape)",45813,0,sheet,raw
+sheet 8,stroke-width mean and standard deviation,45813,0,sheet,raw
+sheet 8,training cut and part centroids (shape_raw),45813,0,sheet,raw
+sheet 8,training cut and part centroids (shape_plus_frequency_raw),45813,0,sheet,raw
+sheet 9,"letter types, PCA and type frequencies (raw shape)",44523,0,sheet,raw
+sheet 9,"letter types, PCA and type frequencies (stroke-normalized shape)",44523,0,sheet,raw
+sheet 9,stroke-width mean and standard deviation,44523,0,sheet,raw
+sheet 9,training cut and part centroids (shape_raw),44523,0,sheet,raw
+sheet 9,training cut and part centroids (shape_plus_frequency_raw),44523,0,sheet,raw
+sheet 10,"letter types, PCA and type frequencies (raw shape)",44704,0,sheet,raw
+sheet 10,"letter types, PCA and type frequencies (stroke-normalized shape)",44704,0,sheet,raw
+sheet 10,stroke-width mean and standard deviation,44704,0,sheet,raw
+sheet 10,training cut and part centroids (shape_raw),44704,0,sheet,raw
+sheet 10,training cut and part centroids (shape_plus_frequency_raw),44704,0,sheet,raw
+sheet 11,"letter types, PCA and type frequencies (raw shape)",44665,0,sheet,raw
+sheet 11,"letter types, PCA and type frequencies (stroke-normalized shape)",44665,0,sheet,raw
+sheet 11,stroke-width mean and standard deviation,44665,0,sheet,raw
+sheet 11,training cut and part centroids (shape_raw),44665,0,sheet,raw
+sheet 11,training cut and part centroids (shape_plus_frequency_raw),44665,0,sheet,raw
+sheet 12,"letter types, PCA and type frequencies (raw shape)",44669,0,sheet,raw
+sheet 12,"letter types, PCA and type frequencies (stroke-normalized shape)",44669,0,sheet,raw
+sheet 12,stroke-width mean and standard deviation,44669,0,sheet,raw
+sheet 12,training cut and part centroids (shape_raw),44669,0,sheet,raw
+sheet 12,training cut and part centroids (shape_plus_frequency_raw),44669,0,sheet,raw
+sheet 13,"letter types, PCA and type frequencies (raw shape)",43799,0,sheet,raw
+sheet 13,"letter types, PCA and type frequencies (stroke-normalized shape)",43799,0,sheet,raw
+sheet 13,stroke-width mean and standard deviation,43799,0,sheet,raw
+sheet 13,training cut and part centroids (shape_raw),43799,0,sheet,raw
+sheet 13,training cut and part centroids (shape_plus_frequency_raw),43799,0,sheet,raw
+sheet 14,"letter types, PCA and type frequencies (raw shape)",45078,0,sheet,raw
+sheet 14,"letter types, PCA and type frequencies (stroke-normalized shape)",45078,0,sheet,raw
+sheet 14,stroke-width mean and standard deviation,45078,0,sheet,raw
+sheet 14,training cut and part centroids (shape_raw),45078,0,sheet,raw
+sheet 14,training cut and part centroids (shape_plus_frequency_raw),45078,0,sheet,raw
+sheet 15,"letter types, PCA and type frequencies (raw shape)",44321,0,sheet,raw
+sheet 15,"letter types, PCA and type frequencies (stroke-normalized shape)",44321,0,sheet,raw
+sheet 15,stroke-width mean and standard deviation,44321,0,sheet,raw
+sheet 15,training cut and part centroids (shape_raw),44321,0,sheet,raw
+sheet 15,training cut and part centroids (shape_plus_frequency_raw),44321,0,sheet,raw
+sheet 16,"letter types, PCA and type frequencies (raw shape)",44994,0,sheet,raw
+sheet 16,"letter types, PCA and type frequencies (stroke-normalized shape)",44994,0,sheet,raw
+sheet 16,stroke-width mean and standard deviation,44994,0,sheet,raw
+sheet 16,training cut and part centroids (shape_raw),44994,0,sheet,raw
+sheet 16,training cut and part centroids (shape_plus_frequency_raw),44994,0,sheet,raw
+sheet 17,"letter types, PCA and type frequencies (raw shape)",45969,0,sheet,raw
+sheet 17,"letter types, PCA and type frequencies (stroke-normalized shape)",45969,0,sheet,raw
+sheet 17,stroke-width mean and standard deviation,45969,0,sheet,raw
+sheet 17,training cut and part centroids (shape_raw),45969,0,sheet,raw
+sheet 17,training cut and part centroids (shape_plus_frequency_raw),45969,0,sheet,raw
+sheet 1,"letter types, PCA and type frequencies (raw shape)",45089,0,sheet,stroke_normalized
+sheet 1,"letter types, PCA and type frequencies (stroke-normalized shape)",45089,0,sheet,stroke_normalized
+sheet 1,stroke-width mean and standard deviation,45089,0,sheet,stroke_normalized
+sheet 1,training cut and part centroids (shape_raw),45089,0,sheet,stroke_normalized
+sheet 1,training cut and part centroids (shape_plus_frequency_raw),45089,0,sheet,stroke_normalized
+sheet 2,"letter types, PCA and type frequencies (raw shape)",44520,0,sheet,stroke_normalized
+sheet 2,"letter types, PCA and type frequencies (stroke-normalized shape)",44520,0,sheet,stroke_normalized
+sheet 2,stroke-width mean and standard deviation,44520,0,sheet,stroke_normalized
+sheet 2,training cut and part centroids (shape_raw),44520,0,sheet,stroke_normalized
+sheet 2,training cut and part centroids (shape_plus_frequency_raw),44520,0,sheet,stroke_normalized
+sheet 3,"letter types, PCA and type frequencies (raw shape)",43383,0,sheet,stroke_normalized
+sheet 3,"letter types, PCA and type frequencies (stroke-normalized shape)",43383,0,sheet,stroke_normalized
+sheet 3,stroke-width mean and standard deviation,43383,0,sheet,stroke_normalized
+sheet 3,training cut and part centroids (shape_raw),43383,0,sheet,stroke_normalized
+sheet 3,training cut and part centroids (shape_plus_frequency_raw),43383,0,sheet,stroke_normalized
+sheet 4,"letter types, PCA and type frequencies (raw shape)",43563,0,sheet,stroke_normalized
+sheet 4,"letter types, PCA and type frequencies (stroke-normalized shape)",43563,0,sheet,stroke_normalized
+sheet 4,stroke-width mean and standard deviation,43563,0,sheet,stroke_normalized
+sheet 4,training cut and part centroids (shape_raw),43563,0,sheet,stroke_normalized
+sheet 4,training cut and part centroids (shape_plus_frequency_raw),43563,0,sheet,stroke_normalized
+sheet 5,"letter types, PCA and type frequencies (raw shape)",43829,0,sheet,stroke_normalized
+sheet 5,"letter types, PCA and type frequencies (stroke-normalized shape)",43829,0,sheet,stroke_normalized
+sheet 5,stroke-width mean and standard deviation,43829,0,sheet,stroke_normalized
+sheet 5,training cut and part centroids (shape_raw),43829,0,sheet,stroke_normalized
+sheet 5,training cut and part centroids (shape_plus_frequency_raw),43829,0,sheet,stroke_normalized
+sheet 6,"letter types, PCA and type frequencies (raw shape)",45059,0,sheet,stroke_normalized
+sheet 6,"letter types, PCA and type frequencies (stroke-normalized shape)",45059,0,sheet,stroke_normalized
+sheet 6,stroke-width mean and standard deviation,45059,0,sheet,stroke_normalized
+sheet 6,training cut and part centroids (shape_raw),45059,0,sheet,stroke_normalized
+sheet 6,training cut and part centroids (shape_plus_frequency_raw),45059,0,sheet,stroke_normalized
+sheet 7,"letter types, PCA and type frequencies (raw shape)",44502,0,sheet,stroke_normalized
+sheet 7,"letter types, PCA and type frequencies (stroke-normalized shape)",44502,0,sheet,stroke_normalized
+sheet 7,stroke-width mean and standard deviation,44502,0,sheet,stroke_normalized
+sheet 7,training cut and part centroids (shape_raw),44502,0,sheet,stroke_normalized
+sheet 7,training cut and part centroids (shape_plus_frequency_raw),44502,0,sheet,stroke_normalized
+sheet 8,"letter types, PCA and type frequencies (raw shape)",45813,0,sheet,stroke_normalized
+sheet 8,"letter types, PCA and type frequencies (stroke-normalized shape)",45813,0,sheet,stroke_normalized
+sheet 8,stroke-width mean and standard deviation,45813,0,sheet,stroke_normalized
+sheet 8,training cut and part centroids (shape_raw),45813,0,sheet,stroke_normalized
+sheet 8,training cut and part centroids (shape_plus_frequency_raw),45813,0,sheet,stroke_normalized
+sheet 9,"letter types, PCA and type frequencies (raw shape)",44523,0,sheet,stroke_normalized
+sheet 9,"letter types, PCA and type frequencies (stroke-normalized shape)",44523,0,sheet,stroke_normalized
+sheet 9,stroke-width mean and standard deviation,44523,0,sheet,stroke_normalized
+sheet 9,training cut and part centroids (shape_raw),44523,0,sheet,stroke_normalized
+sheet 9,training cut and part centroids (shape_plus_frequency_raw),44523,0,sheet,stroke_normalized
+sheet 10,"letter types, PCA and type frequencies (raw shape)",44704,0,sheet,stroke_normalized
+sheet 10,"letter types, PCA and type frequencies (stroke-normalized shape)",44704,0,sheet,stroke_normalized
+sheet 10,stroke-width mean and standard deviation,44704,0,sheet,stroke_normalized
+sheet 10,training cut and part centroids (shape_raw),44704,0,sheet,stroke_normalized
+sheet 10,training cut and part centroids (shape_plus_frequency_raw),44704,0,sheet,stroke_normalized
+sheet 11,"letter types, PCA and type frequencies (raw shape)",44665,0,sheet,stroke_normalized
+sheet 11,"letter types, PCA and type frequencies (stroke-normalized shape)",44665,0,sheet,stroke_normalized
+sheet 11,stroke-width mean and standard deviation,44665,0,sheet,stroke_normalized
+sheet 11,training cut and part centroids (shape_raw),44665,0,sheet,stroke_normalized
+sheet 11,training cut and part centroids (shape_plus_frequency_raw),44665,0,sheet,stroke_normalized
+sheet 12,"letter types, PCA and type frequencies (raw shape)",44669,0,sheet,stroke_normalized
+sheet 12,"letter types, PCA and type frequencies (stroke-normalized shape)",44669,0,sheet,stroke_normalized
+sheet 12,stroke-width mean and standard deviation,44669,0,sheet,stroke_normalized
+sheet 12,training cut and part centroids (shape_raw),44669,0,sheet,stroke_normalized
+sheet 12,training cut and part centroids (shape_plus_frequency_raw),44669,0,sheet,stroke_normalized
+sheet 13,"letter types, PCA and type frequencies (raw shape)",43799,0,sheet,stroke_normalized
+sheet 13,"letter types, PCA and type frequencies (stroke-normalized shape)",43799,0,sheet,stroke_normalized
+sheet 13,stroke-width mean and standard deviation,43799,0,sheet,stroke_normalized
+sheet 13,training cut and part centroids (shape_raw),43799,0,sheet,stroke_normalized
+sheet 13,training cut and part centroids (shape_plus_frequency_raw),43799,0,sheet,stroke_normalized
+sheet 14,"letter types, PCA and type frequencies (raw shape)",45078,0,sheet,stroke_normalized
+sheet 14,"letter types, PCA and type frequencies (stroke-normalized shape)",45078,0,sheet,stroke_normalized
+sheet 14,stroke-width mean and standard deviation,45078,0,sheet,stroke_normalized
+sheet 14,training cut and part centroids (shape_raw),45078,0,sheet,stroke_normalized
+sheet 14,training cut and part centroids (shape_plus_frequency_raw),45078,0,sheet,stroke_normalized
+sheet 15,"letter types, PCA and type frequencies (raw shape)",44321,0,sheet,stroke_normalized
+sheet 15,"letter types, PCA and type frequencies (stroke-normalized shape)",44321,0,sheet,stroke_normalized
+sheet 15,stroke-width mean and standard deviation,44321,0,sheet,stroke_normalized
+sheet 15,training cut and part centroids (shape_raw),44321,0,sheet,stroke_normalized
+sheet 15,training cut and part centroids (shape_plus_frequency_raw),44321,0,sheet,stroke_normalized
+sheet 16,"letter types, PCA and type frequencies (raw shape)",44994,0,sheet,stroke_normalized
+sheet 16,"letter types, PCA and type frequencies (stroke-normalized shape)",44994,0,sheet,stroke_normalized
+sheet 16,stroke-width mean and standard deviation,44994,0,sheet,stroke_normalized
+sheet 16,training cut and part centroids (shape_raw),44994,0,sheet,stroke_normalized
+sheet 16,training cut and part centroids (shape_plus_frequency_raw),44994,0,sheet,stroke_normalized
+sheet 17,"letter types, PCA and type frequencies (raw shape)",45969,0,sheet,stroke_normalized
+sheet 17,"letter types, PCA and type frequencies (stroke-normalized shape)",45969,0,sheet,stroke_normalized
+sheet 17,stroke-width mean and standard deviation,45969,0,sheet,stroke_normalized
+sheet 17,training cut and part centroids (shape_raw),45969,0,sheet,stroke_normalized
+sheet 17,training cut and part centroids (shape_plus_frequency_raw),45969,0,sheet,stroke_normalized

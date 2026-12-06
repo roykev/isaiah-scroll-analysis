@@ -1,0 +1,6 @@
+{
+  "input_unchanged": true,
+  "fits": 72,
+  "prediction_rows": 47700,
+  "ols_rmse_matches_v001_max_difference": 1.7763568394002505e-15
+}

@@ -1,0 +1,4 @@
+Whole runs/ tree (excluding this run folder): snapshot before the plan vs after all execution
+before 1598 files; after 1598 files
+RESULT: identical (no file added, removed or changed; no __pycache__ written into frozen code folders)
+checked_utc 2026-10-11T15:18:47Z

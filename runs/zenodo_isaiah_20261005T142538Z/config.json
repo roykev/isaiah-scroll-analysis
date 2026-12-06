@@ -1,0 +1,62 @@
+{
+ "experiment": "Standalone analysis of Zenodo record 4469996 (1QIsaa, BiNet binarised column images) with the v4 line-level method",
+ "frozen": "Written before any segmentation or scan was computed on these images. Not edited afterwards; any change is a new run.",
+ "seed": 0,
+ "variants": {
+  "binet_cleaned": {"filename_pattern": "1QIsaa_col<NN>_cleaned.pbm", "role": "primary"},
+  "binet_direct": {"filename_pattern": "1QIsaa_col<NN>.pbm", "role": "predefined preprocessing-sensitivity analysis"}
+ },
+ "variants_are_never_pooled": true,
+ "input_decoding": {
+  "format": "NetPBM P4",
+  "ink": "pixels decoded as black (value 0 by OpenCV, bit 1 in the file)",
+  "polarity_check": "ink must cover less than half of every image; a from-scratch P4 decoder must agree with OpenCV",
+  "bypassed_from_v4": ["parchment mask", "adaptive threshold", "splitting a composite image into columns"]
+ },
+ "scale_adaptation": {
+  "rule": "All v4 pixel thresholds are applied at a reference scale. Component geometry (position, width, height) is divided by k and area by k squared before the v4 size filter and the v4 line segmentation, which then run unchanged.",
+  "k": "variant line pitch / reference line pitch; one k per variant",
+  "reference_line_pitch_px": 36.0,
+  "reference_source": "the default line pitch constant built into scroll_lines.segment_lines (a code setting, not a measurement from another run)",
+  "column_line_pitch": "lag of the highest peak of the autocorrelation of the pixelwise row-ink profile (ink pixels per image row, mean removed), searched after the first lag at which the autocorrelation becomes negative and up to one sixth of the image height",
+  "variant_line_pitch": "median of the column line pitches of all files of the variant",
+  "no_resizing": "images are not resized or rebinarised; patches are size-normalised exactly as in v4",
+  "widths": "stroke_rel is measured on the size-normalised patch (dimensionless); stroke_px is in source pixels and is not used in the analysis"
+ },
+ "inherited_from_v4": {
+  "component_size_at_reference_scale": {"min_width": 5, "min_height": 8, "max_width": 45, "max_height": 40, "min_area": 25},
+  "patch": {"size": 32, "inner": 24, "interpolation": "area"},
+  "exclusions": ["components outside text lines", "components touching the left or right image border"],
+  "segmentation": {"n_strips": 4, "interlinear_fraction": 0.35, "min_letters_per_line": 4, "min_ink_fraction": 0.12, "profile_smoothing_sigma": 3},
+  "hog": {"orientations": 8, "pixels_per_cell": 8, "cells_per_block": 1},
+  "stroke_normalisation": {"skeleton": "skimage.morphology.skeletonize", "redraw_kernel": "3x3 square"},
+  "letter_model": {"n_types": 30, "pca_variance": 0.8, "whiten": true, "kmeans": "MiniBatchKMeans, n_init 3, batch 4096"},
+  "features": ["stroke_width", "shape_raw", "shape_stroke_normalized"],
+  "scan": {"statistic": "F-like weighted separation", "unit_sizes_lines": [1, 2, 3, 5], "admissibility": "no cut closer to either end than round(N * 6 / number of available columns) units, at least 2"},
+  "held_out": {"window_lines": [1, 2, 3, 5, 10], "reference_side": "from the training cut bracket only; bracketed blocks are ambiguous and excluded from agreement"}
+ },
+ "resampling": {"permutations": 10000, "permutation_blocks": ["columns", "sheets (auxiliary)"], "bootstrap_resamples": 1000,
+                "bootstrap_schemes": ["components within lines", "lines within columns, order kept"]},
+ "multiple_testing": {"family": "3 features x 2 variants x available block schemes", "adjustment": "Holm"},
+ "eligibility": {
+  "rule": "A file is eligible unless: it is not a readable P4 image; its decoded pixels equal those of an earlier file of the same variant; its ink-density thumbnail (96 x 64, area-averaged) correlates above 0.9 with an earlier file of the same variant; or segmentation yields fewer than 5 text lines or fewer than 100 retained components.",
+  "missing_columns": "left as gaps; never renumbered or filled"
+ },
+ "qc_flags": {
+  "line_count_outlier": "number of lines differs from the variant median by more than 25%",
+  "pitch_outlier": "segmentation line pitch differs from the variant line pitch by more than 20%",
+  "many_outside_lines": "more than 20% of size-eligible components fall outside text lines",
+  "few_components_per_line": "mean retained components per line below 10",
+  "purpose": "flags select columns for visual inspection; they do not exclude anything"
+ },
+ "segmentation_inspection": {"fixed_sample": "every sixth available column of each variant in physical order, starting with the first", "also": "every flagged column"},
+ "sheet_map": {
+  "first_columns": [1, 4, 8, 12, 16, 20, 23, 26, 28, 31, 34, 37, 40, 44, 47, 50, 53],
+  "status": "external structural input, declared before any test; used only for sheet-block permutation and sheet-held-out evaluation",
+  "provenance": "the list carried in scroll.py (SHEET_FIRST_COLUMNS), read by eye from a photograph of the scroll during earlier work on this manuscript",
+  "uncertainty": "not verified against a published column-by-sheet table. It agrees with published summary statements (17 sheets, three or four columns on most sheets, two-column sheets at the end of each half, a sheet change between columns 27 and 28). Individual seam positions may be wrong."
+ },
+ "threads": "not set by the pipeline; the actual thread pools are recorded in run_metadata.json",
+ "feature_caches": "disabled; every run computes everything from the images",
+ "excluded_inputs": ["Zenodo feature files (Hinge, Adjoined) and plotting scripts", "any image, crop, cache, model, result or boundary from the earlier analysis of another image of this scroll", "transcriptions", "pretrained models"]
+}

@@ -1,0 +1,14 @@
+{
+  "anchor_column": 29,
+  "anchor_component_index": 451,
+  "selection": "3 nearest Euclidean 128-dimensional stroke-normalized HOG descriptors per source column; stable index tie break; reference included",
+  "dictionary_assignments_used": false,
+  "selection_for_illustration_only": true,
+  "features_computed_with_archived_functions": true,
+  "selection_pool": "Extracted components; frozen line-retention/component-type assignment exports unavailable.",
+  "column_image_sha256": {
+    "1": "c1acda2dc136adac89bddcbfa51ffc33d57b315e5125b3434a6059a8acd66764",
+    "29": "8590ad459968bab3cbd93e60075ce7716335b59e4655b87406df0baf5c727d01",
+    "50": "dca866431cc2ed893a3fef1fca82704c3ef07a50517118cf77f9aad7bd1fa67e"
+  }
+}

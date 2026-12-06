@@ -1,0 +1,46 @@
+{
+ "run_id": "validation_stage3_v001_20261008T071144Z",
+ "cpu": "Intel Core i7-12700F, 12 cores / 20 threads",
+ "threads": "no thread variables set; 16-process pool for simulations; GPU not used",
+ "cache_reuse": "Wikimedia measurement cache (letters_c12.npz) reused for deterministic measurements only, signature-verified; Zenodo measurements re-extracted and verified; all learned stages refitted in scope",
+ "external_wall_clock": "not measured for the whole run (stages launched separately); per-stage GNU time where available; the whole run spanned 07:12 to ~08:50 UTC including waiting and the interruption",
+ "peak_rss": "per stage, GNU time, kB (ru_maxrss of the parent process; worker processes not included for the simulation pool)",
+ "stages": {
+  "section 3 shape prediction (feature extraction for Zenodo + representation fitting + predictive evaluation)": {
+   "start": "2026-10-08T07:12:19Z",
+   "end": "2026-10-08T07:13:18Z",
+   "user_s": 562.91,
+   "system_s": 3.93,
+   "elapsed": "0:59.23",
+   "peak_rss_kb": 573468
+  },
+  "section 4 spacing (representation fitting + predictive evaluation)": {
+   "start": "2026-10-08T07:15:36Z",
+   "end": "2026-10-08T07:16:10Z",
+   "user_s": 145.96,
+   "system_s": 4.07,
+   "elapsed": "0:34.32",
+   "peak_rss_kb": 522180
+  },
+  "section 5 pilot (first, slow statistic)": {
+   "start": "2026-10-08T07:16:55Z",
+   "end": "2026-10-08T07:26:33Z"
+  },
+  "section 5 pilot (closed form)": {
+   "start": "2026-10-08T07:27:09Z",
+   "end": "2026-10-08T07:27:28Z"
+  },
+  "section 5 simulations part 1 (30,800 replicates, interrupted)": {
+   "start": "2026-10-08T07:27:28Z",
+   "end": "interrupted after 1550 s of script time"
+  },
+  "section 5 simulations part 2 (23,200 replicates, resumed)": {
+   "user_s": 22639.59,
+   "system_s": 27.39,
+   "elapsed": "19:51.87",
+   "peak_rss_kb": 418664
+  },
+  "figures and report": "seconds; not separately timed"
+ },
+ "exit_statuses": "all final stage runs 0; one s4 failure (code error, no output) and one interrupted s5 run recorded in timings.txt"
+}

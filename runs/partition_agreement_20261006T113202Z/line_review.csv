@@ -1,0 +1,98 @@
+physical_column,wikimedia_line_id,zenodo_line_id,review_status,evidence
+24,1,1,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,2,2,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,3,3,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,4,4,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,5,5,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,6,6,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,7,7,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,8,8,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,9,9,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,10,10,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,12,11,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,13,12,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,14,13,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,15,14,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,16,15,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,17,16,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,18,17,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,20,18,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,21,19,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,22,20,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,23,21,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,25,22,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,26,23,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,27,24,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,28,25,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,29,26,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,30,27,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,31,28,accepted_after_review,"visual review of the whole column side by side: Wikimedia lines 11, 19 and 24 are short lines that the Zenodo segmentation leaves outside its numbered lines; line 32 is at the lower edge"
+24,11,,unmatched_after_review,"short or interlinear line in the Wikimedia segmentation with no numbered counterpart in the Zenodo segmentation, or a line cut off by the Zenodo crop"
+24,19,,unmatched_after_review,"short or interlinear line in the Wikimedia segmentation with no numbered counterpart in the Zenodo segmentation, or a line cut off by the Zenodo crop"
+24,24,,unmatched_after_review,"short or interlinear line in the Wikimedia segmentation with no numbered counterpart in the Zenodo segmentation, or a line cut off by the Zenodo crop"
+24,32,,unmatched_after_review,"short or interlinear line in the Wikimedia segmentation with no numbered counterpart in the Zenodo segmentation, or a line cut off by the Zenodo crop"
+25,1,1,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,2,2,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,3,3,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,4,4,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,5,5,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,6,6,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,7,7,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,8,8,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,9,9,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,10,10,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,11,11,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,12,12,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,13,13,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,14,14,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,15,15,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,16,16,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,17,17,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,18,18,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,19,19,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,20,20,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,21,21,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,22,22,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,23,23,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,24,24,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,25,25,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,26,26,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,27,27,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,28,28,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,29,29,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,30,30,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,31,31,accepted_after_review,visual review of the top of the column and the column overview; line 32 lies at the lower edge of the Wikimedia crop and has no Zenodo counterpart
+25,32,,unmatched_after_review,"short or interlinear line in the Wikimedia segmentation with no numbered counterpart in the Zenodo segmentation, or a line cut off by the Zenodo crop"
+26,1,1,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,2,2,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,4,3,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,5,4,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,6,5,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,7,6,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,8,7,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,9,8,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,10,9,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,11,10,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,12,11,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,13,12,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,14,13,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,15,14,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,16,15,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,17,16,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,19,17,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,20,18,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,21,19,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,22,20,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,23,21,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,24,22,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,25,23,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,26,24,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,27,25,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,28,26,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,29,27,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,30,28,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,31,29,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,32,30,accepted_after_review,visual review of two zoomed stretches (lines 9-20 and 24-33) and the top: Wikimedia lines 3 and 18 are short lines left unnumbered in the Zenodo segmentation; line 33 is cut off
+26,3,,unmatched_after_review,"short or interlinear line in the Wikimedia segmentation with no numbered counterpart in the Zenodo segmentation, or a line cut off by the Zenodo crop"
+26,18,,unmatched_after_review,"short or interlinear line in the Wikimedia segmentation with no numbered counterpart in the Zenodo segmentation, or a line cut off by the Zenodo crop"
+26,33,,unmatched_after_review,"short or interlinear line in the Wikimedia segmentation with no numbered counterpart in the Zenodo segmentation, or a line cut off by the Zenodo crop"

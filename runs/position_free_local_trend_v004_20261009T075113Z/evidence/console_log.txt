@@ -1,0 +1,21 @@
+[   15.6s] wikimedia_matched shape_raw w10 column_block: p spearman 0.0001 slope 0.0050 contrast k3 0.7809 k5 0.0357
+[   31.4s] wikimedia_matched shape_raw w10 sheet_block: p spearman 0.0160 slope 0.1303 contrast k3 0.9681 k5 0.2689
+[   36.2s] fits: step at 20.5, ramp 1.5-30.0 (width CI [8.5, 32.0]), ramp/step RSS 0.930
+[   81.3s] wikimedia_matched shape_raw w5 column_block: p spearman 0.0001 slope 0.0013 contrast k3 0.7700 k5 0.0183
+[  126.3s] wikimedia_matched shape_raw w5 sheet_block: p spearman 0.0283 slope 0.0795 contrast k3 0.9715 k5 0.2360
+[  142.4s] wikimedia_matched shape_stroke_normalized w10 column_block: p spearman 0.0243 slope 0.1941 contrast k3 0.8767 k5 0.7124
+[  158.8s] wikimedia_matched shape_stroke_normalized w10 sheet_block: p spearman 0.1879 slope 0.5304 contrast k3 0.9684 k5 0.9177
+[  163.7s] fits: step at 19.5, ramp 19.5-20.5 (width CI [1.0, 14.0]), ramp/step RSS 0.989
+[  210.8s] wikimedia_matched shape_stroke_normalized w5 column_block: p spearman 0.0115 slope 0.1168 contrast k3 0.8257 k5 0.6918
+[  258.9s] wikimedia_matched shape_stroke_normalized w5 sheet_block: p spearman 0.1559 slope 0.4533 contrast k3 0.9215 k5 0.9207
+[  275.7s] zenodo_cleaned shape_raw w10 column_block: p spearman 0.0001 slope 0.2513 contrast k3 0.6197 k5 0.5722
+[  292.4s] zenodo_cleaned shape_raw w10 sheet_block: p spearman 0.0025 slope 0.6471 contrast k3 0.7830 k5 0.8329
+[  296.8s] fits: step at 26.5, ramp 26.0-28.0 (width CI [1.0, 13.5]), ramp/step RSS 0.996
+[  341.9s] zenodo_cleaned shape_raw w5 column_block: p spearman 0.0001 slope 0.0520 contrast k3 0.6772 k5 0.3639
+[  389.8s] zenodo_cleaned shape_raw w5 sheet_block: p spearman 0.0015 slope 0.2694 contrast k3 0.8086 k5 0.6928
+[  409.0s] zenodo_cleaned shape_stroke_normalized w10 column_block: p spearman 0.0001 slope 0.3040 contrast k3 0.8300 k5 0.5132
+[  428.2s] zenodo_cleaned shape_stroke_normalized w10 sheet_block: p spearman 0.0022 slope 0.6160 contrast k3 0.9685 k5 0.7944
+[  433.3s] fits: step at 26.5, ramp 12.5-30.5 (width CI [1.0, 22.5]), ramp/step RSS 0.976
+[  481.3s] zenodo_cleaned shape_stroke_normalized w5 column_block: p spearman 0.0001 slope 0.5205 contrast k3 0.9164 k5 0.7126
+[  524.6s] zenodo_cleaned shape_stroke_normalized w5 sheet_block: p spearman 0.0015 slope 0.8732 contrast k3 0.9888 k5 0.9532
+done 525.1

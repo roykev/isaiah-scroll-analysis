@@ -1,0 +1,83 @@
+[check] PASS wikimedia_crops_equal_frozen_cache_signature 
+[stage] {'stage': 'hash inputs', 'wall_s': 0.07, 'cpu_s': 0.07}
+[check] PASS wikimedia_col01_all_components_matched 863 comps
+[check] PASS wikimedia_col02_all_components_matched 705 comps
+[check] PASS wikimedia_col03_all_components_matched 748 comps
+[check] PASS wikimedia_col04_all_components_matched 749 comps
+[check] PASS wikimedia_col05_all_components_matched 778 comps
+[check] PASS wikimedia_col06_all_components_matched 714 comps
+[check] PASS wikimedia_col07_all_components_matched 644 comps
+[check] PASS wikimedia_col08_all_components_matched 904 comps
+[check] PASS wikimedia_col09_all_components_matched 907 comps
+[check] PASS wikimedia_col10_all_components_matched 1082 comps
+[check] PASS wikimedia_col11_all_components_matched 1129 comps
+[check] PASS wikimedia_col12_all_components_matched 972 comps
+[check] PASS wikimedia_col13_all_components_matched 968 comps
+[check] PASS wikimedia_col14_all_components_matched 950 comps
+[check] PASS wikimedia_col15_all_components_matched 952 comps
+[check] PASS wikimedia_col16_all_components_matched 902 comps
+[check] PASS wikimedia_col17_all_components_matched 935 comps
+[check] PASS wikimedia_col18_all_components_matched 866 comps
+[check] PASS wikimedia_col19_all_components_matched 873 comps
+[check] PASS wikimedia_col20_all_components_matched 807 comps
+[check] PASS wikimedia_col21_all_components_matched 698 comps
+[check] PASS wikimedia_col22_all_components_matched 841 comps
+[check] PASS wikimedia_col23_all_components_matched 1031 comps
+[check] PASS wikimedia_col24_all_components_matched 886 comps
+[check] PASS wikimedia_col25_all_components_matched 986 comps
+[check] PASS wikimedia_col26_all_components_matched 821 comps
+[check] PASS wikimedia_col27_all_components_matched 771 comps
+[check] PASS wikimedia_col28_all_components_matched 1018 comps
+[check] PASS wikimedia_col29_all_components_matched 859 comps
+[check] PASS wikimedia_col30_all_components_matched 1005 comps
+[check] PASS wikimedia_col31_all_components_matched 938 comps
+[check] PASS wikimedia_col32_all_components_matched 864 comps
+[check] PASS wikimedia_col33_all_components_matched 899 comps
+[check] PASS wikimedia_col34_all_components_matched 942 comps
+[check] PASS wikimedia_col35_all_components_matched 818 comps
+[check] PASS wikimedia_col36_all_components_matched 980 comps
+[check] PASS wikimedia_col37_all_components_matched 844 comps
+[check] PASS wikimedia_col38_all_components_matched 858 comps
+[check] PASS wikimedia_col39_all_components_matched 1034 comps
+[check] PASS wikimedia_col40_all_components_matched 945 comps
+[check] PASS wikimedia_col41_all_components_matched 933 comps
+[check] PASS wikimedia_col42_all_components_matched 945 comps
+[check] PASS wikimedia_col43_all_components_matched 783 comps
+[check] PASS wikimedia_col44_all_components_matched 705 comps
+[check] PASS wikimedia_col45_all_components_matched 776 comps
+[check] PASS wikimedia_col46_all_components_matched 846 comps
+[check] PASS wikimedia_col47_all_components_matched 938 comps
+[check] PASS wikimedia_col48_all_components_matched 1005 comps
+[check] PASS wikimedia_col49_all_components_matched 1141 comps
+[check] PASS wikimedia_col50_all_components_matched 881 comps
+[check] PASS wikimedia_col51_all_components_matched 926 comps
+[check] PASS wikimedia_col52_all_components_matched 604 comps
+[check] PASS wikimedia_col53_all_components_matched 832 comps
+[check] PASS wikimedia_col54_all_components_matched 604 comps
+darkness NaN 4
+[stage] {'stage': 'Wikimedia darkness for all 54 columns (exact mask match)', 'wall_s': 2.48, 'cpu_s': 8.31}
+[stage] {'stage': 'wikimedia_width: observed + nulls', 'wall_s': 16.64, 'cpu_s': 16.63}
+[stage] {'stage': 'wikimedia_darkness: observed + nulls', 'wall_s': 16.65, 'cpu_s': 16.65}
+[stage] {'stage': 'wikimedia_ink_grey: observed + nulls', 'wall_s': 16.68, 'cpu_s': 16.68}
+[stage] {'stage': 'zenodo_width: observed + nulls', 'wall_s': 15.27, 'cpu_s': 15.27}
+[check] PASS component_acf_pairs_positive_all_lags 
+[power] {'amplitude_sd': 0.1, 'jitter_sd_components': 0, 'n_sim': 100, 'detect_component_spectrum': np.float64(0.0), 'detect_component_peak_in_80_125': np.float64(0.0), 'detect_line_spectrum': np.float64(1.0), 'detect_line_peak_in_2p5_4p5_lines': np.float64(0.0)}
+[power] {'amplitude_sd': 0.1, 'jitter_sd_components': 20, 'n_sim': 100, 'detect_component_spectrum': np.float64(0.0), 'detect_component_peak_in_80_125': np.float64(0.0), 'detect_line_spectrum': np.float64(1.0), 'detect_line_peak_in_2p5_4p5_lines': np.float64(0.0)}
+[power] {'amplitude_sd': 0.2, 'jitter_sd_components': 0, 'n_sim': 100, 'detect_component_spectrum': np.float64(0.0), 'detect_component_peak_in_80_125': np.float64(0.0), 'detect_line_spectrum': np.float64(1.0), 'detect_line_peak_in_2p5_4p5_lines': np.float64(0.0)}
+[power] {'amplitude_sd': 0.2, 'jitter_sd_components': 20, 'n_sim': 100, 'detect_component_spectrum': np.float64(0.0), 'detect_component_peak_in_80_125': np.float64(0.0), 'detect_line_spectrum': np.float64(1.0), 'detect_line_peak_in_2p5_4p5_lines': np.float64(0.0)}
+[power] {'amplitude_sd': 0.4, 'jitter_sd_components': 0, 'n_sim': 100, 'detect_component_spectrum': np.float64(1.0), 'detect_component_peak_in_80_125': np.float64(1.0), 'detect_line_spectrum': np.float64(1.0), 'detect_line_peak_in_2p5_4p5_lines': np.float64(0.0)}
+[power] {'amplitude_sd': 0.4, 'jitter_sd_components': 20, 'n_sim': 100, 'detect_component_spectrum': np.float64(0.0), 'detect_component_peak_in_80_125': np.float64(0.0), 'detect_line_spectrum': np.float64(1.0), 'detect_line_peak_in_2p5_4p5_lines': np.float64(0.0)}
+[power2] {'amplitude_sd': 0.0, 'jitter_sd_components': 0, 'n_sim': 100, 'component_all_periods_vs_N3': np.float64(0.0), 'component_window_80_125_vs_N3': np.float64(0.0), 'line_all_periods_vs_N2': np.float64(1.0), 'line_window_2p5_4p5_vs_N2': np.float64(0.0)}
+[power2] {'amplitude_sd': 0.0, 'jitter_sd_components': 20, 'n_sim': 100, 'component_all_periods_vs_N3': np.float64(0.0), 'component_window_80_125_vs_N3': np.float64(0.0), 'line_all_periods_vs_N2': np.float64(1.0), 'line_window_2p5_4p5_vs_N2': np.float64(0.0)}
+[power2] {'amplitude_sd': 0.1, 'jitter_sd_components': 0, 'n_sim': 100, 'component_all_periods_vs_N3': np.float64(0.34), 'component_window_80_125_vs_N3': np.float64(0.43), 'line_all_periods_vs_N2': np.float64(1.0), 'line_window_2p5_4p5_vs_N2': np.float64(0.06)}
+[power2] {'amplitude_sd': 0.1, 'jitter_sd_components': 20, 'n_sim': 100, 'component_all_periods_vs_N3': np.float64(0.0), 'component_window_80_125_vs_N3': np.float64(0.0), 'line_all_periods_vs_N2': np.float64(1.0), 'line_window_2p5_4p5_vs_N2': np.float64(0.02)}
+[power2] {'amplitude_sd': 0.2, 'jitter_sd_components': 0, 'n_sim': 100, 'component_all_periods_vs_N3': np.float64(1.0), 'component_window_80_125_vs_N3': np.float64(1.0), 'line_all_periods_vs_N2': np.float64(1.0), 'line_window_2p5_4p5_vs_N2': np.float64(0.86)}
+[power2] {'amplitude_sd': 0.2, 'jitter_sd_components': 20, 'n_sim': 100, 'component_all_periods_vs_N3': np.float64(0.51), 'component_window_80_125_vs_N3': np.float64(0.67), 'line_all_periods_vs_N2': np.float64(1.0), 'line_window_2p5_4p5_vs_N2': np.float64(0.64)}
+[power2] {'amplitude_sd': 0.3, 'jitter_sd_components': 0, 'n_sim': 100, 'component_all_periods_vs_N3': np.float64(1.0), 'component_window_80_125_vs_N3': np.float64(1.0), 'line_all_periods_vs_N2': np.float64(1.0), 'line_window_2p5_4p5_vs_N2': np.float64(1.0)}
+[power2] {'amplitude_sd': 0.3, 'jitter_sd_components': 20, 'n_sim': 100, 'component_all_periods_vs_N3': np.float64(1.0), 'component_window_80_125_vs_N3': np.float64(1.0), 'line_all_periods_vs_N2': np.float64(1.0), 'line_window_2p5_4p5_vs_N2': np.float64(0.99)}
+[power2] {'amplitude_sd': 0.4, 'jitter_sd_components': 0, 'n_sim': 100, 'component_all_periods_vs_N3': np.float64(1.0), 'component_window_80_125_vs_N3': np.float64(1.0), 'line_all_periods_vs_N2': np.float64(1.0), 'line_window_2p5_4p5_vs_N2': np.float64(1.0)}
+[power2] {'amplitude_sd': 0.4, 'jitter_sd_components': 20, 'n_sim': 100, 'component_all_periods_vs_N3': np.float64(1.0), 'component_window_80_125_vs_N3': np.float64(1.0), 'line_all_periods_vs_N2': np.float64(1.0), 'line_window_2p5_4p5_vs_N2': np.float64(1.0)}
+[stage] {'stage': 'power check', 'wall_s': 15.79, 'cpu_s': 15.79}
+[stage] {'stage': 'figures', 'wall_s': 1.73, 'cpu_s': 1.73}
+[check] PASS frozen_inputs_unchanged 57 files
+done

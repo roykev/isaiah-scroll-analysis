@@ -1,0 +1,8 @@
+{
+ "reproduces_linear_function_exactly": true,
+ "second_derivative_zero_outside_boundary_knots": true,
+ "linear_extrapolation_left_and_right": true,
+ "second_derivative_continuous_at_interior_knots": true,
+ "basis_dimension": 4,
+ "rank": 4
+}

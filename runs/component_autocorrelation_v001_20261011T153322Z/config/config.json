@@ -1,0 +1,12 @@
+{
+ "run_id": "component_autocorrelation_v001_20261011T153322Z",
+ "source_run": "isaiah_run_20261005T112916Z (Wikimedia full; frozen letter_features.csv.gz and columns/col_XX.png)",
+ "columns": [5, 14, 23, 32, 41, 50], "column_rule": "c_i = 9*i - 4, i = 1..6",
+ "order": "right to left by horizontal centre within line", "lags": [1, 15],
+ "width_primary": "stroke_px (frozen)", "width_sensitivity": "stroke_rel (frozen)",
+ "darkness": {"definition": "B - I", "I": "mean grey of component ink pixels", "B": "median grey of parchment pixels within 8 px of bbox, excluding thresholded ink dilated by 2 px", "min_ring_pixels": 30, "image": "frozen column crop read as grayscale (cv2.IMREAD_GRAYSCALE)"},
+ "mask_rederivation": {"parchment": "GaussianBlur sigma 15 > 90, erode 41x41", "threshold": "adaptiveThreshold Gaussian, block 25, C 12, on GaussianBlur 3x3", "connectivity": 8, "match": "exact (x, y, w, h, area) to frozen components"},
+ "versions": {"raw_lc": "line-centred", "adj_lc": "per-column OLS residual on 30 letter types (type_raw) + log area + log w + log h, then line-centred"},
+ "null": {"kind": "within-line permutation of finite values", "n_perm": 999, "bands": ["pointwise 2.5-97.5%", "simultaneous 95% of max_k |r - mean|"], "master_seed": 20261011},
+ "threads": {"OMP_NUM_THREADS": 1, "OPENBLAS_NUM_THREADS": 1, "MKL_NUM_THREADS": 1}
+}

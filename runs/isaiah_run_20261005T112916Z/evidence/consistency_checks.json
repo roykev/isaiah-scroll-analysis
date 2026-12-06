@@ -1,0 +1,189 @@
+{
+ "all_passed": true,
+ "checks": [
+  {
+   "check": "python exited successfully; log has no errors or warnings; all stages ran",
+   "passed": true,
+   "detail": "exit status 0; 0 suspicious log lines; 11 stages; Python warnings were suppressed on the console with -W ignore"
+  },
+  {
+   "check": "script hashes: before run = after run = now = run_metadata",
+   "passed": true,
+   "detail": {
+    "scroll_lines.py": "4ceb1dfef87568662714b269eb48bb26ed98ed955fb1988a539d7812aaddb450",
+    "scroll_lines_v4.py": "1be8b507b3c683ce5ba19a9120576d3cc8b878ac7bcb8f0b6e7b408f6ccbb731",
+    "scroll.py": "8f7f79b39fcb36a610f8c42d3277e200476901ce1df5e735f471c08034d4619e"
+   }
+  },
+  {
+   "check": "input image hash = run_metadata = verified Wikimedia hash",
+   "passed": true,
+   "detail": "093dee0b11bfff857edd495d7ba702ea168b81cc6d5de409dee614d01041d0a2"
+  },
+  {
+   "check": "run used the image in input/",
+   "passed": true,
+   "detail": "/media/roy/hdd/git/PythonProject/runs/isaiah_run_20261005T112916Z/input/Great_Isaiah_Scroll.jpg"
+  },
+  {
+   "check": "54 crops; hashes equal those recorded by the pipeline",
+   "passed": true,
+   "detail": "54 crops"
+  },
+  {
+   "check": "clean scope: crops regenerated during this run; no feature cache reused",
+   "passed": true,
+   "detail": "6 caches, all misses: ['no cache file', 'no cache file', 'no cache file', 'no cache file', 'no cache file', 'no cache file']; run_kind: clean (no cache reused)"
+  },
+  {
+   "check": "permutation and bootstrap counts and seed match the configuration",
+   "passed": true,
+   "detail": "main scans 10000 permutations (8 tests); further cuts and simulation scans 2000; bootstrap 1000 per feature and scheme; seed 0"
+  },
+  {
+   "check": "component totals reconcile with mutually exclusive categories, overall and per column",
+   "passed": true,
+   "detail": {
+    "total_extracted": 50834,
+    "outside_text_lines_only": 3144,
+    "clipped_at_border_only": 198,
+    "both": 87,
+    "retained": 47405
+   }
+  },
+  {
+   "check": "accuracy tables: n_correct <= n_evaluated and n_evaluated + n_ambiguous = n_candidate_snippets",
+   "passed": true,
+   "detail": [
+    "column_held_out_window_accuracy.csv: 20 rows, 0 with nothing evaluated",
+    "sheet_held_out_snippet_accuracy.csv: 20 rows, 0 with nothing evaluated",
+    "column_held_out_window_accuracy_by_column.csv: 1080 rows, 10 with nothing evaluated",
+    "sheet_held_out_snippet_accuracy_by_column.csv: 1080 rows, 0 with nothing evaluated"
+   ]
+  },
+  {
+   "check": "accuracy and coverage recompute from counts; zero-denominator rows are missing, not zero",
+   "passed": true,
+   "detail": [
+    "column_held_out_window_accuracy.csv: 20 rows, 0 with nothing evaluated",
+    "sheet_held_out_snippet_accuracy.csv: 20 rows, 0 with nothing evaluated",
+    "column_held_out_window_accuracy_by_column.csv: 1080 rows, 10 with nothing evaluated",
+    "sheet_held_out_snippet_accuracy_by_column.csv: 1080 rows, 0 with nothing evaluated"
+   ]
+  },
+  {
+   "check": "held-out audit: no held-out component entered a fitted quantity",
+   "passed": true,
+   "detail": "548 audited fits; supplements, does not replace, reading the code"
+  },
+  {
+   "check": "permutation p-values recompute from saved null maxima and exceedance counts",
+   "passed": true,
+   "detail": [
+    {
+     "feature": "stroke_width",
+     "blocks": "columns",
+     "n_exceedances": 0,
+     "p": 9.999000099990002e-05
+    },
+    {
+     "feature": "stroke_width",
+     "blocks": "sheets",
+     "n_exceedances": 0,
+     "p": 9.999000099990002e-05
+    },
+    {
+     "feature": "shape_raw",
+     "blocks": "columns",
+     "n_exceedances": 0,
+     "p": 9.999000099990002e-05
+    },
+    {
+     "feature": "shape_raw",
+     "blocks": "sheets",
+     "n_exceedances": 0,
+     "p": 9.999000099990002e-05
+    },
+    {
+     "feature": "shape_stroke_normalized",
+     "blocks": "columns",
+     "n_exceedances": 0,
+     "p": 9.999000099990002e-05
+    },
+    {
+     "feature": "shape_stroke_normalized",
+     "blocks": "sheets",
+     "n_exceedances": 107,
+     "p": 0.0107989201079892
+    },
+    {
+     "feature": "shape_plus_frequency_raw",
+     "blocks": "columns",
+     "n_exceedances": 0,
+     "p": 9.999000099990002e-05
+    },
+    {
+     "feature": "shape_plus_frequency_raw",
+     "blocks": "sheets",
+     "n_exceedances": 2,
+     "p": 0.0002999700029997
+    }
+   ]
+  },
+  {
+   "check": "summary values match their tables; simulation boundary and maximum statistics are distinct and consistent",
+   "passed": true,
+   "detail": "strongest cuts, permutation counts, accuracy counts, component totals, stroke-width split; boundary value never exceeds the maximum of its scan; difference = after - before"
+  },
+  {
+   "check": "every artifact in the output manifest exists and is readable",
+   "passed": true,
+   "detail": "34 entries; missing []; unreadable []; 7 figures and 54 overlays; files not listed in the manifest: []"
+  }
+ ],
+ "comparison_with_previous_run": {
+  "previous_run": "/home/roy/FS/git/PythonProject/line_level_output_v4",
+  "previous_finished": "2026-10-05 12:31:29",
+  "previous_scripts_sha256": {
+   "scroll.py": "8f7f79b39fcb36a610f8c42d3277e200476901ce1df5e735f471c08034d4619e",
+   "scroll_lines.py": "4ceb1dfef87568662714b269eb48bb26ed98ed955fb1988a539d7812aaddb450",
+   "scroll_lines_v4.py": "1be8b507b3c683ce5ba19a9120576d3cc8b878ac7bcb8f0b6e7b408f6ccbb731"
+  },
+  "scripts_identical": true,
+  "crops_identical": true,
+  "tables_identical": [
+   "before_after_comparison.csv",
+   "bootstrap_cuts.csv",
+   "bootstrap_summary.csv",
+   "change_models.csv",
+   "column_held_out_folds.csv",
+   "column_held_out_window_accuracy.csv",
+   "column_held_out_window_accuracy_by_column.csv",
+   "column_summary.csv",
+   "component_accounting.csv",
+   "cut_by_window.csv",
+   "cut_scan_curves.csv",
+   "dropout.csv",
+   "further_cuts.csv",
+   "held_out_audit.csv",
+   "letter_features.csv.gz",
+   "line_features.csv",
+   "permutation_null.csv",
+   "permutation_tests.csv",
+   "position_in_column.csv",
+   "seam_distances.csv",
+   "seam_tests.csv",
+   "sensitivity_table.csv",
+   "sheet_held_out_folds.csv",
+   "sheet_held_out_snippet_accuracy.csv",
+   "sheet_held_out_snippet_accuracy_by_column.csv",
+   "thickness_simulation.csv",
+   "thickness_simulation_calibration.csv"
+  ],
+  "tables_different": [],
+  "previous_total_seconds": 368.4,
+  "this_total_seconds": 326.3
+ },
+ "internal_timer_seconds": 326.3,
+ "external_wall_clock_seconds": 327.49
+}

@@ -1,0 +1,22 @@
+[
+ {
+  "check": "within-column order intact after a block permutation",
+  "passed": true
+ },
+ {
+  "check": "admissible cuts are NaN within the margin at both ends",
+  "passed": true
+ },
+ {
+  "check": "a planted step is detected (p at the resolution floor) and located at the boundary",
+  "passed": true
+ },
+ {
+  "check": "permuted statistic equals the scan of the reordered units (no caching of the observed order)",
+  "passed": true
+ },
+ {
+  "check": "null maxima count = permutations",
+  "passed": true
+ }
+]

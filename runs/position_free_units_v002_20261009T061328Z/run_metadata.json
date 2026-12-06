@@ -1,0 +1,98 @@
+{
+ "run_id": "position_free_units_v002_20261009T061328Z",
+ "parent": "position_free_clustering_v001_20261008T185132Z",
+ "windows": [
+  1,
+  5,
+  10
+ ],
+ "checks": {
+  "wikimedia_matched": {
+   "n_lines": 1548,
+   "n_components": 45657,
+   "dictionary_assignments_identical": true,
+   "loader": {
+    "n_components": 45657,
+    "cache_rows_matched_in_order": true,
+    "id_convention": "row index within the cache restricted to the 52 shared columns (as in matched_run.py)",
+    "fields_compared": [
+     "x",
+     "y",
+     "w",
+     "h",
+     "area",
+     "line",
+     "column",
+     "stroke_px",
+     "stroke_rel"
+    ]
+   }
+  },
+  "zenodo_cleaned": {
+   "n_lines": 1502,
+   "n_components": 42016,
+   "dictionary_assignments_identical": true,
+   "loader": {
+    "n_components": 42016,
+    "reextracted_measurements_identical": true,
+    "fields": [
+     "x",
+     "y",
+     "w",
+     "h",
+     "area",
+     "stroke_px",
+     "stroke_rel",
+     "column",
+     "line",
+     "global_line"
+    ]
+   }
+  }
+ },
+ "code_sha256": {
+  "b4_model_comparison.py": "13eff9e96d53ad6e6136b8187927ad8ac90e347e34d34e7ca03c7822444e892e",
+  "p1_shape_prediction.py": "6c3f3649d70a0a4655ae613eb8acb2dde45fbcac214f6c96279c5c77da11220c",
+  "pf_package.py": "f283a0f117cf1ce217abb4773f350fdf6904eef18f84333d3afe6706ea6a73b4",
+  "pf_units.py": "9bba623ef7b1d863b61b5d08fcc42e19ad656f79a3e11b02c0332fda876fb98e",
+  "s3_shape_prediction.py": "bac23c400fe1e7cbd92868c610d3fde536efdd690e809eec949de66084b8c0f9",
+  "scroll.py": "8f7f79b39fcb36a610f8c42d3277e200476901ce1df5e735f471c08034d4619e",
+  "scroll_lines.py": "4ceb1dfef87568662714b269eb48bb26ed98ed955fb1988a539d7812aaddb450",
+  "scroll_lines_v4.py": "1be8b507b3c683ce5ba19a9120576d3cc8b878ac7bcb8f0b6e7b408f6ccbb731",
+  "zenodo_isaiah.py": "e8fbd767035dde460e1a416b9b6bf0bd99592cd915bc9fbd583bca84e09b1c31"
+ },
+ "plan_sha256": "94f31538975d121edd745d078aa3d27ad200d8d8e48dddd6374ebc74fdc135b9",
+ "environment": {
+  "python": "3.12.9 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:56:27) [GCC 11.2.0]",
+  "platform": "Linux-6.8.0-55-generic-x86_64-with-glibc2.39",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3",
+  "scipy": "1.15.2",
+  "sklearn": "1.6.1",
+  "matplotlib": "3.11.2"
+ },
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1"
+ },
+ "seconds": 27.0,
+ "finished_utc": "2026-10-09T06:15:49Z",
+ "plan_sha256_final_with_deviations": "4ed8b4e2b614333c99a488042c33d42d0b524c2dd835db75d3bfd5bac619c269",
+ "runtime": {
+  "timings": [
+   "start 2026-10-09T06:14:21Z",
+   "exit 0 2026-10-09T06:14:50Z",
+   "rerun after deviation 1 start 2026-10-09T06:15:21Z",
+   "exit 0 2026-10-09T06:15:49Z"
+  ],
+  "gnu_time": [
+   "User time (seconds): 31.79",
+   "System time (seconds): 1.76",
+   "Elapsed (wall clock) time (h:mm:ss or m:ss): 0:28.00",
+   "Maximum resident set size (kbytes): 542400"
+  ],
+  "peak_rss_method": "GNU time ru_maxrss, single process",
+  "cpu": "Intel Core i7-12700F, 12 cores / 20 threads, 32 GB RAM"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "hashes": {
+  "launch1_w16": "8371729df8b3d6ac985cb7155d3314fe2d976a0ec70d6e7cd647241d04fb0899",
+  "launch2_w1": "8371729df8b3d6ac985cb7155d3314fe2d976a0ec70d6e7cd647241d04fb0899",
+  "interrupted_resumed": "8371729df8b3d6ac985cb7155d3314fe2d976a0ec70d6e7cd647241d04fb0899"
+ },
+ "n_partial_before_resume": 5,
+ "identical": true
+}

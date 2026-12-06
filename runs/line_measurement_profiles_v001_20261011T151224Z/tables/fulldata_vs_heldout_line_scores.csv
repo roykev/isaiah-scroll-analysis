@@ -1,0 +1,5 @@
+source,family,n_lines,pearson_fulldata_vs_column_held_out_line_score
+wikimedia_matched,shape_raw,1548,0.9513314780807183
+wikimedia_matched,shape_stroke_normalized,1548,0.8570065045732238
+zenodo_cleaned,shape_raw,1502,0.9576857865819717
+zenodo_cleaned,shape_stroke_normalized,1502,0.8956156040100968

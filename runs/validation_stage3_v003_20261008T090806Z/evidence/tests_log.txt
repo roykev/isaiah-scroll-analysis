@@ -1,0 +1,4 @@
+passed test_determinism_separate_launch_and_pool_sizes
+passed test_gap_aware_offsets
+passed test_localisation_metrics_on_synthetic_examples
+passed test_seed_mapping_is_stable_and_distinct

@@ -1,0 +1,2 @@
+# position_free_trend_v003_20261009T070505Z
+Trend of the position-correlated unit PC along the scroll (LOWESS and linear, descriptive) from the v002 unit tables. Read `comparison_report.md`; `analysis_plan.md` (deviation 1); `code/pf_trend.py`; `tables/trend_curves.csv`; `figures/trend_by_column.png`; `manifest.sha256`. Reproduce: `python code/pf_trend.py` with v002 at `../position_free_units_v002_20261009T061328Z/`.

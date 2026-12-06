@@ -1,0 +1,14 @@
+{
+ "stroke_width": {
+  "sigma_along_direction": 0.22734569112062136,
+  "definition": "seeded random unit vector in the representation; amplitude unit = residual SD along it"
+ },
+ "shape_raw": {
+  "sigma_along_direction": 0.20085511601692957,
+  "definition": "seeded random unit vector in the representation; amplitude unit = residual SD along it"
+ },
+ "shape_stroke_normalized": {
+  "sigma_along_direction": 0.1985978547451467,
+  "definition": "seeded random unit vector in the representation; amplitude unit = residual SD along it"
+ }
+}

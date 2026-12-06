@@ -1,0 +1,78 @@
+# Analysis plan, written before any outcome-producing analysis of this run. Amendments are appended, dated, with reason.
+run: required_validation
+written_utc: 2026-10-06T20:40:44Z
+status: exploratory follow-up; not a preregistration of the original study
+inputs:
+  frozen_runs:
+    - isaiah_run_20261005T112916Z            # full Wikimedia (54 columns); measurement cache reused for refits
+    - zenodo_isaiah_20261005T142538Z         # Zenodo, variant binet_cleaned only
+    - wikimedia_matched_20261005T150210Z     # matched Wikimedia (52 columns)
+    - comparison_v2_20261005T150752Z
+    - partition_agreement_20261006T113202Z
+  measurements_reused: per-component positions, line membership, raw HOG (Wikimedia cache); per-component fitted shape vectors (both sources, for fixed-representation analyses)
+  refitted_here: everything learned inside held-out folds of B4 (Wikimedia); simulation nuisance parameters
+  not_a_new_image_to_results_run: true
+human_inputs:
+  reference_line_annotations: unavailable (decided by the author on 6 October 2026); workstream A quantitative parts are blocked
+  manuscript_text: the reports in runs/ are the current claims to audit
+workstream_A:
+  shared_columns: 1-54 without 16 and 46
+  strata: [[1, 18], [19, 36], [37, 54]]
+  targeted_columns: [25, 26, 27, 28, 29, 30]      # excluded from random selection
+  random_per_stratum: 6
+  seed: 20261006
+  coverage_check_columns: [16, 46]                # full Wikimedia only
+  image_quality_extremes: lowest and highest ink share per source, lowest mean retained components per line, from frozen segmentation tables only
+  deliverables: sampling table, contact sheets (private), overlays, annotation template; A3 and A4 blocked without annotations
+workstream_B:
+  B1_audit: read the permutation code (scroll_lines.block_permutation_test, cut_scan, margin_for, make_units); unit checks on synthetic input
+  B2_geometry_source: wikimedia_matched line table (1548 lines, 52 columns, component weights, gaps at 16 and 46)
+  B2_features: "[stroke_width (d=1), shape_raw (d=72), shape_stroke_normalized (d=37)]"
+  B2_response_space: the frozen per-line mean of the component shape vectors (fixed representation); simulated data are generated in that space
+  B2_nuisance_estimates: within-column residual covariance (Ledoit-Wolf shrinkage), column-offset covariance (shrinkage), lag-1 column correlation, within-column lag-1 line correlation, all from the frozen matched Wikimedia lines
+  B2_pilot: a 5-replicate numerical pilot of every scenario is run first to check the generator (no scenario selection)
+  B2_dependence_settings:
+    - independent: no column offsets, independent lines
+    - column_offsets: offsets with estimated scale, independent lines, no lag correlation
+    - correlated: offsets with lag-1 column correlation 0.5 and within-column line correlation 0.3 (prespecified, bracketing the estimates)
+  B2_mean_patterns:
+    - constant
+    - linear_drift (total change 1 unit across the scroll)
+    - nonlinear_drift (half-sine, amplitude 1 unit)
+    - step at the line after column 12, 27, 42 (amplitude 1 unit)
+    - linear_drift_plus_step (0.5 unit drift + 0.5 unit step after column 27)
+  B2_amplitude_unit: residual standard deviation along the signal direction; signal direction = a fixed seeded random unit vector per feature (not derived from the observed cut)
+  B2_amplitude_levels: [1.0]                      # smoke test: one level; the observed between-part separation in these units is reported as context only
+  B2_replicates: 100   # smoke test, decided by the author; preliminary calibration only
+  B2_permutations: 100   # nominal level evaluated 0.05; 0.01 reported with the resolution caveat (minimum p = 1/101)
+  B2_seed: 0
+  B2_blocks: columns (the primary archived scheme)
+  B2_outputs: replicate-level results (resumable), rejection rates with binomial Monte Carlo intervals, cut-location error
+  B4_sources: wikimedia_matched (full refit per fold from raw HOG); zenodo_cleaned (fixed representation, supplementary, leakage caveat)
+  B4_folds: "6 contiguous blocks of physical columns (1-9, 10-18, 19-27, 28-36, 37-45, 47-54 by physical number); buffer: one column on each side of the held-out block excluded from training"
+  B4_models: "[constant, linear, smooth (natural cubic spline, 4 df over physical position), step (location chosen on training by the scan statistic), linear_plus_step]"
+  B4_response: per-line mean vector in the fold's training-fitted representation (Wikimedia) or the frozen representation (Zenodo); loss = component-weighted squared error summed over dimensions, per held-out line
+  B4_evaluation: held-out weighted loss per fold; paired fold differences; no independent-line t-test
+workstream_C:
+  sheet_map: scroll.SHEET_FIRST_COLUMNS, by-eye, status unverified; identifiability check of part indicator against sheet indicators by matrix rank
+workstream_D:
+  sources_of_claims: zenodo report.md, comparison_v2 comparison_report.md, partition_agreement comparison_report.md, wikimedia_matched README.md, CHANGELOG_v4.md, report/index_v2.html
+budget: smoke test; under 2 hours of wall clock on 20 cores
+
+amendments:
+  - dated_utc: 2026-10-06T20:43:31Z
+    reason: the author asked whether the reporting checks of spec section 5 were itemised; they were not. Added before any B2/B4 outcome was produced (B1 audit and workstream C were complete; the B2 pilot had not run).
+    results_already_seen: workstream C identifiability table; B1 audit; A sampling table
+    workstream_D_checklist:
+      - use "stroke-normalized shape", never "thickness-free" or "pure morphology"
+      - define primary relative width as normalized-patch ink area divided by skeleton pixel count; do not substitute EDT measures
+      - verify the source-pixel stroke distribution (stroke_px) before any "2-3 pixels wide" statement; never use normalized-patch widths as source pixels
+      - mark any width-independent-morphology claim unsupported (no separately specified sensitivity analysis exists)
+      - distinguish the 30-type MiniBatchKMeans component dictionary, the ordered strongest-single-split partition, and the 80-type column baseline with explicit two-group Ward grouping
+      - every Pearson/Spearman value names the compared runs, the exact common columns, N and the missing-value policy; descriptive status retained
+      - state that columns 16 and 46 have no files in the archived image variants; do not invent the provider's reason
+      - keep the download date 5 October 2026 as the author-confirmed date; frozen metadata untouched
+      - describe resampling ranges as conditional on fixed preprocessing/representation; sorted within-column line resampling is not a moving-block bootstrap
+      - line-level Jaccard stays provisional with accepted-pair coverage and reviewed-versus-rule-based provenance; no silent extension by equal line count
+      - no inference of writer identity, pen, ink, preservation or photographic cause from feature association
+      - every declared scenario and test outcome is reported; no p-value, interval or ranking is an acceptance criterion

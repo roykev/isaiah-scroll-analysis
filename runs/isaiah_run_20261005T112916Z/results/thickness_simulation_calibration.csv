@@ -1,0 +1,27 @@
+stretch,method,setting,calibration_columns,width_ratio_on_calibration_columns,target_ratio
+first_part,threshold,"{""threshold_c"": 11}","[1, 2, 3, 4]",1.007333915687237,1.066694419716613
+first_part,threshold,"{""threshold_c"": 10}","[1, 2, 3, 4]",1.0078761273506713,1.066694419716613
+first_part,threshold,"{""threshold_c"": 9}","[1, 2, 3, 4]",1.0090465242182003,1.066694419716613
+first_part,threshold,"{""threshold_c"": 8}","[1, 2, 3, 4]",1.0087581908160732,1.066694419716613
+first_part,threshold,"{""threshold_c"": 7}","[1, 2, 3, 4]",1.001872861830467,1.066694419716613
+first_part,threshold,"{""threshold_c"": 6}","[1, 2, 3, 4]",0.9990547523603028,1.066694419716613
+first_part,ink_spread,"{""ink_spread"": 0.05}","[1, 2, 3, 4]",1.010400559753225,1.066694419716613
+first_part,ink_spread,"{""ink_spread"": 0.1}","[1, 2, 3, 4]",1.0230606879126178,1.066694419716613
+first_part,ink_spread,"{""ink_spread"": 0.15}","[1, 2, 3, 4]",1.034535265773601,1.066694419716613
+first_part,ink_spread,"{""ink_spread"": 0.2}","[1, 2, 3, 4]",1.044684628801544,1.066694419716613
+first_part,ink_spread,"{""ink_spread"": 0.3}","[1, 2, 3, 4]",1.065302413657452,1.066694419716613
+first_part,ink_spread,"{""ink_spread"": 0.4}","[1, 2, 3, 4]",1.089041733421449,1.066694419716613
+first_part,ink_spread,"{""ink_spread"": 0.5}","[1, 2, 3, 4]",1.1172275957078817,1.066694419716613
+second_part,threshold,"{""threshold_c"": 11}","[41, 42, 43, 44]",1.0028338045953458,1.066694419716613
+second_part,threshold,"{""threshold_c"": 10}","[41, 42, 43, 44]",1.0045734161956432,1.066694419716613
+second_part,threshold,"{""threshold_c"": 9}","[41, 42, 43, 44]",1.0070762405922875,1.066694419716613
+second_part,threshold,"{""threshold_c"": 8}","[41, 42, 43, 44]",1.009129915821089,1.066694419716613
+second_part,threshold,"{""threshold_c"": 7}","[41, 42, 43, 44]",1.007570825826831,1.066694419716613
+second_part,threshold,"{""threshold_c"": 6}","[41, 42, 43, 44]",1.004895082454502,1.066694419716613
+second_part,ink_spread,"{""ink_spread"": 0.05}","[41, 42, 43, 44]",1.0065306731997532,1.066694419716613
+second_part,ink_spread,"{""ink_spread"": 0.1}","[41, 42, 43, 44]",1.0141393277022546,1.066694419716613
+second_part,ink_spread,"{""ink_spread"": 0.15}","[41, 42, 43, 44]",1.0217544585481686,1.066694419716613
+second_part,ink_spread,"{""ink_spread"": 0.2}","[41, 42, 43, 44]",1.0322245033838202,1.066694419716613
+second_part,ink_spread,"{""ink_spread"": 0.3}","[41, 42, 43, 44]",1.0542851753537303,1.066694419716613
+second_part,ink_spread,"{""ink_spread"": 0.4}","[41, 42, 43, 44]",1.0729636707251236,1.066694419716613
+second_part,ink_spread,"{""ink_spread"": 0.5}","[41, 42, 43, 44]",1.0895900013940027,1.066694419716613

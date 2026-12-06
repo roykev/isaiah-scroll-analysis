@@ -1,0 +1,130 @@
+{
+ "all_passed": true,
+ "checks": [
+  {
+   "check": "wikimedia_full: columns are the expected universe",
+   "passed": true,
+   "detail": "54 columns"
+  },
+  {
+   "check": "wikimedia_matched: columns are the expected universe",
+   "passed": true,
+   "detail": "52 columns"
+  },
+  {
+   "check": "zenodo_cleaned: columns are the expected universe",
+   "passed": true,
+   "detail": "52 columns"
+  },
+  {
+   "check": "pair counts sum to T (matched_vs_zenodo_cleaned, stroke_width, column, homogeneous)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "pair counts sum to T (matched_vs_zenodo_cleaned, stroke_width, column, majority)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "pair counts sum to T (matched_vs_zenodo_cleaned, shape_raw, column, homogeneous)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "pair counts sum to T (matched_vs_zenodo_cleaned, shape_raw, column, majority)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "pair counts sum to T (matched_vs_zenodo_cleaned, shape_stroke_normalized, column, homogeneous)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "pair counts sum to T (matched_vs_zenodo_cleaned, shape_stroke_normalized, column, majority)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "pair counts sum to T (full_vs_matched, stroke_width, column, homogeneous)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "pair counts sum to T (full_vs_matched, stroke_width, column, majority)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "pair counts sum to T (full_vs_matched, shape_raw, column, homogeneous)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "pair counts sum to T (full_vs_matched, shape_raw, column, majority)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "pair counts sum to T (full_vs_matched, shape_stroke_normalized, column, homogeneous)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "pair counts sum to T (full_vs_matched, shape_stroke_normalized, column, majority)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "pair counts sum to T (matched_vs_zenodo_cleaned, stroke_width, column, homogeneous)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "pair counts sum to T (matched_vs_zenodo_cleaned, shape_raw, column, homogeneous)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "pair counts sum to T (matched_vs_zenodo_cleaned, shape_stroke_normalized, column, homogeneous)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "pair counts sum to T (matched_vs_zenodo_cleaned, stroke_width, line, n/a)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "pair counts sum to T (matched_vs_zenodo_cleaned, shape_raw, line, n/a)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "pair counts sum to T (matched_vs_zenodo_cleaned, shape_stroke_normalized, line, n/a)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "no missing label entered a metric",
+   "passed": true,
+   "detail": "metrics() raises on missing labels; unit_assignments marks excluded units"
+  },
+  {
+   "check": "accepted line pairs are one-to-one",
+   "passed": true,
+   "detail": "852 pairs"
+  },
+  {
+   "check": "line correspondence frozen before metrics (review file hashed; equal-count rule fixed in code)",
+   "passed": true,
+   "detail": "review file: line_review.csv"
+  },
+  {
+   "check": "input hashes unchanged after the comparison",
+   "passed": true,
+   "detail": ""
+  }
+ ]
+}

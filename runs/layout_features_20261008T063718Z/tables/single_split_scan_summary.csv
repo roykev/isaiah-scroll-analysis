@@ -1,0 +1,11 @@
+source,feature_set,n_lines,F_like_max,cut_after_column,cut_after_line,right_column,right_line,margin_lines,note
+wikimedia_matched,layout_5,1496,13.018317674933376,9,1,9,2,173,strongest split under a single-split model; descriptive; no permutation p-value
+wikimedia_matched,spacing,1496,33.01294349943648,45,7,45,8,173,strongest split under a single-split model; descriptive; no permutation p-value
+wikimedia_matched,gap,1548,8.271748496585026,33,4,33,5,179,strongest split under a single-split model; descriptive; no permutation p-value
+wikimedia_matched,occupied_span,1548,11.453562968853438,7,5,7,6,179,strongest split under a single-split model; descriptive; no permutation p-value
+wikimedia_matched,endpoints,1548,24.835833602198953,9,31,10,1,179,strongest split under a single-split model; descriptive; no permutation p-value
+zenodo_cleaned,layout_5,1450,18.631481586797506,7,14,7,15,167,strongest split under a single-split model; descriptive; no permutation p-value
+zenodo_cleaned,spacing,1450,68.50962392132514,29,22,29,23,167,strongest split under a single-split model; descriptive; no permutation p-value
+zenodo_cleaned,gap,1502,17.21653088905725,11,19,11,20,173,strongest split under a single-split model; descriptive; no permutation p-value
+zenodo_cleaned,occupied_span,1502,11.836114848032441,10,10,10,11,173,strongest split under a single-split model; descriptive; no permutation p-value
+zenodo_cleaned,endpoints,1502,43.97104188160336,9,3,9,4,173,strongest split under a single-split model; descriptive; no permutation p-value

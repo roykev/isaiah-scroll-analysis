@@ -1,0 +1,7 @@
+feature,variant,n_boundaries,pearson_relative_F,wikimedia_best_boundary,zenodo_best_boundary
+stroke_width,binet_cleaned,37,0.8950087321423549,28|29,29|30
+stroke_width,binet_direct,37,0.9107531954478428,28|29,29|30
+shape_raw,binet_cleaned,37,0.9019717061045877,25|26,29|30
+shape_raw,binet_direct,37,0.9295396144096283,25|26,29|30
+shape_stroke_normalized,binet_cleaned,37,0.906150105036944,25|26,28|29
+shape_stroke_normalized,binet_direct,37,0.9354557690056456,25|26,26|27

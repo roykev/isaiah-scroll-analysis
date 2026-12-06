@@ -1,0 +1,55 @@
+{
+ "run_id": "validation_stage3_v003_20261008T090806Z",
+ "timing_log": "evidence/timings.txt (UTC, written by the launcher before and after each stage)",
+ "stages_external_wall_clock": {
+  "tests (4 launches; first three failed on test assertions, see tests_log)": "2026-10-08T09:09:59Z to 2026-10-08T09:11:41Z",
+  "pilot (2 replicates per scenario)": "2026-10-08T09:12:14Z to 2026-10-08T09:12:33Z (18.7 s)",
+  "cut_interval (concurrent with the full calibration)": "2026-10-08T09:12:33Z to 2026-10-08T09:44:17Z (1904.7 s)",
+  "full calibration (72,000 replicates, four launches, resumable from the saved table)": "2026-10-08T09:12:33Z to 2026-10-08T10:25:53Z (4400 s including the three interruptions)",
+  "summarise + report + packaging": "see summarise_log.txt and packaging_seconds below"
+ },
+ "gnu_time_per_launch": {
+  "tests": {
+   "user_s": 142.5,
+   "system_s": 9.37,
+   "elapsed_s": 18.83,
+   "peak_rss_kb": 402484,
+   "exit": 0
+  },
+  "pilot": {
+   "user_s": 260.56,
+   "system_s": 2.83,
+   "elapsed_s": 18.65,
+   "peak_rss_kb": 402352,
+   "exit": 0
+  },
+  "cut_interval": {
+   "user_s": 8279.72,
+   "system_s": 8.9,
+   "elapsed_s": 1904.74,
+   "peak_rss_kb": 530540,
+   "exit": 0
+  },
+  "full": null,
+  "full_part2": null,
+  "full_part3": null,
+  "full_part4": null
+ },
+ "gnu_time_note": "GNU time files for the three killed launches of the full calibration are empty (the parent was killed before writing); CPU time for those launches is not recorded. CPU user time for cut_interval (8280 s in 1905 s wall) reflects default BLAS threading.",
+ "peak_rss_method": "GNU time ru_maxrss of the parent process of each launch (largest single process, not a sum over the 16 worker processes)",
+ "cpu": "Intel Core i7-12700F, 12 cores / 20 threads, 32 GB",
+ "gpu": "not used",
+ "workers": 16,
+ "thread_settings": "tests, pilot, cut_interval and the first full launch: no thread variables (default OpenBLAS threads; the first full launch oversubscribed the CPU, load average ~90); launches 2-4 of the full calibration: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1. Results are deterministic per replicate (seeded; determinism verified across worker counts and interrupted resume, calibration/determinism_check.json), so the thread change does not affect the values.",
+ "interruptions": [
+  "full interrupted at 38000 saved replicates 2026-10-08T09:44:58Z: load average ~90 from BLAS thread oversubscription (16 workers x default OpenBLAS threads); resumed with OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1",
+  "resumed run killed by mistake during orphan cleanup 2026-10-08T09:52:02Z; relaunched from 40000 saved replicates with single-threaded BLAS",
+  "part3 killed at 44000 saved replicates 2026-10-08T10:04:00Z (shell cleanup error, not a code failure); relaunched part4 from 44000 saved replicates, 16 workers, single-threaded BLAS"
+ ],
+ "python": "3.12.9 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:56:27) [GCC 11.2.0]",
+ "numpy": "2.4.6",
+ "pandas": "2.3.3",
+ "scipy": "1.15.2",
+ "sklearn": "1.6.1",
+ "platform": "Linux-6.8.0-55-generic-x86_64-with-glibc2.39"
+}

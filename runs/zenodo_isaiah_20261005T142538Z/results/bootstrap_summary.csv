@@ -1,0 +1,13 @@
+run_id,variant,seed,feature,scheme,n_resamples,from_column,from_line,to_column,to_line,most_frequent_column,share_in_that_column,share_on_a_column_boundary
+zenodo_isaiah_20261005T142538Z,binet_cleaned,0,stroke_width,components_within_lines,1000,29,15,29,30,29,1.0,0.027
+zenodo_isaiah_20261005T142538Z,binet_cleaned,0,stroke_width,lines_within_columns,1000,29,15,29,23,29,1.0,0.0
+zenodo_isaiah_20261005T142538Z,binet_cleaned,0,shape_raw,components_within_lines,1000,29,9,29,28,29,0.993,0.009
+zenodo_isaiah_20261005T142538Z,binet_cleaned,0,shape_raw,lines_within_columns,1000,29,10,29,28,29,1.0,0.0
+zenodo_isaiah_20261005T142538Z,binet_cleaned,0,shape_stroke_normalized,components_within_lines,1000,28,22,29,21,29,0.694,0.049
+zenodo_isaiah_20261005T142538Z,binet_cleaned,0,shape_stroke_normalized,lines_within_columns,1000,28,20,29,20,29,0.757,0.066
+zenodo_isaiah_20261005T142538Z,binet_direct,0,stroke_width,components_within_lines,1000,29,26,29,30,29,1.0,0.545
+zenodo_isaiah_20261005T142538Z,binet_direct,0,stroke_width,lines_within_columns,1000,29,25,29,30,29,1.0,0.618
+zenodo_isaiah_20261005T142538Z,binet_direct,0,shape_raw,components_within_lines,1000,29,28,29,30,29,0.999,0.715
+zenodo_isaiah_20261005T142538Z,binet_direct,0,shape_raw,lines_within_columns,1000,29,17,29,30,29,1.0,0.605
+zenodo_isaiah_20261005T142538Z,binet_direct,0,shape_stroke_normalized,components_within_lines,1000,26,24,29,30,26,0.484,0.045
+zenodo_isaiah_20261005T142538Z,binet_direct,0,shape_stroke_normalized,lines_within_columns,1000,26,21,29,30,26,0.439,0.041

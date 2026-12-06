@@ -1,0 +1,21 @@
+{
+ "run_id": "validation_stage3_v002_20261008T080424Z",
+ "start_utc": "2026-10-08T08:17:46Z",
+ "end_utc": "2026-10-08T08:18:16Z",
+ "wall_clock_seconds_external": 30.540189334,
+ "exit_status": 0,
+ "cpu_user_s": 135.65,
+ "cpu_system_s": 3.73,
+ "peak_rss_kb": 563104,
+ "peak_rss_method": "GNU time ru_maxrss of the single process",
+ "cpu": "Intel Core i7-12700F, 12 cores / 20 threads",
+ "threads": "no thread variables set; single process (BLAS pools default)",
+ "gpu": "not used",
+ "cache_reuse": "Wikimedia measurement cache (signature-verified) and frozen layout pair table; Zenodo measurements re-extracted and verified; all learned stages refitted per fold",
+ "stages": {
+  "features (from frozen pair table)": "~2 s",
+  "feature extraction (Zenodo re-extraction) + representation fitting + predictive evaluation": "~28 s",
+  "figure/report": "seconds"
+ },
+ "external_vs_internal": "external launch-to-exit 30.5 s; script internal timer not separately recorded"
+}

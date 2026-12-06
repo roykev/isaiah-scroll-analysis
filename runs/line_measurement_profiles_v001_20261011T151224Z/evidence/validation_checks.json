@@ -1,0 +1,234 @@
+{
+ "frozen_scroll_lines_identical_in_all_three_runs": {
+  "passed": true,
+  "detail": ""
+ },
+ "A_cache_sha256_equals_hash_consumed_by_matched_run": {
+  "passed": true,
+  "detail": ""
+ },
+ "environment_matches_matched_run": {
+  "passed": true,
+  "detail": "{'python': '3.12.9', 'numpy': '2.4.6', 'opencv': '5.0.0', 'pandas': '2.3.3', 'scipy': '1.15.2', 'scikit_image': '0.26.0', 'scikit_learn': '1.6.1'}"
+ },
+ "A_component_ids_match_frozen_order": {
+  "passed": true,
+  "detail": "45657 components"
+ },
+ "A_refit_type_raw_identical_to_frozen": {
+  "passed": true,
+  "detail": "mismatches 0"
+ },
+ "A_refit_type_stroke_normalized_identical_to_frozen": {
+  "passed": true,
+  "detail": "mismatches 0"
+ },
+ "A_stroke_rel_equal_to_frozen_within_csv_roundtrip": {
+  "passed": true,
+  "detail": "max abs diff 1.78e-15"
+ },
+ "A_global_line_identical_to_frozen": {
+  "passed": true,
+  "detail": ""
+ },
+ "wikimedia_matched_stroke_width_scan_F_reproduces_frozen": {
+  "passed": true,
+  "detail": "358.143514238338 vs 358.143514238338"
+ },
+ "wikimedia_matched_stroke_width_cut_location_reproduces_frozen": {
+  "passed": true,
+  "detail": "(29, 1)|(29, 2) vs (29, 1)|(29, 2)"
+ },
+ "wikimedia_matched_shape_raw_scan_F_reproduces_frozen": {
+  "passed": true,
+  "detail": "19.72276883893714 vs 19.72276883893714"
+ },
+ "wikimedia_matched_shape_raw_cut_location_reproduces_frozen": {
+  "passed": true,
+  "detail": "(25, 32)|(26, 1) vs (25, 32)|(26, 1)"
+ },
+ "wikimedia_matched_shape_stroke_normalized_scan_F_reproduces_frozen": {
+  "passed": true,
+  "detail": "11.473741594745237 vs 11.473741594745237"
+ },
+ "wikimedia_matched_shape_stroke_normalized_cut_location_reproduces_frozen": {
+  "passed": true,
+  "detail": "(25, 32)|(26, 1) vs (25, 32)|(26, 1)"
+ },
+ "B_vectors_join_one_to_one_in_order": {
+  "passed": true,
+  "detail": "42016 components"
+ },
+ "zenodo_cleaned_stroke_width_scan_F_reproduces_frozen": {
+  "passed": true,
+  "detail": "584.708015988568 vs 584.7080159885685"
+ },
+ "zenodo_cleaned_stroke_width_cut_location_reproduces_frozen": {
+  "passed": true,
+  "detail": "(29, 18)|(29, 19) vs (29, 18)|(29, 19)"
+ },
+ "zenodo_cleaned_shape_raw_scan_F_reproduces_frozen": {
+  "passed": true,
+  "detail": "20.039516963722672 vs 20.039516963722672"
+ },
+ "zenodo_cleaned_shape_raw_cut_location_reproduces_frozen": {
+  "passed": true,
+  "detail": "(29, 14)|(29, 15) vs (29, 14)|(29, 15)"
+ },
+ "zenodo_cleaned_shape_stroke_normalized_scan_F_reproduces_frozen": {
+  "passed": true,
+  "detail": "18.368450793120708 vs 18.368450793120708"
+ },
+ "zenodo_cleaned_shape_stroke_normalized_cut_location_reproduces_frozen": {
+  "passed": true,
+  "detail": "(29, 17)|(29, 18) vs (29, 17)|(29, 18)"
+ },
+ "C_vectors_rows_align_with_letter_features": {
+  "passed": true,
+  "detail": "47405 components"
+ },
+ "wikimedia_full_54_stroke_width_scan_F_reproduces_frozen": {
+  "passed": true,
+  "detail": "371.23278821898356 vs 371.2327882189836"
+ },
+ "wikimedia_full_54_stroke_width_cut_location_reproduces_frozen": {
+  "passed": true,
+  "detail": "(29, 1)|(29, 2) vs (29, 1)|(29, 2)"
+ },
+ "wikimedia_full_54_shape_raw_scan_F_reproduces_frozen": {
+  "passed": true,
+  "detail": "19.48895326310407 vs 19.48895326310407"
+ },
+ "wikimedia_full_54_shape_raw_cut_location_reproduces_frozen": {
+  "passed": true,
+  "detail": "(26, 27)|(26, 28) vs (26, 27)|(26, 28)"
+ },
+ "wikimedia_full_54_shape_stroke_normalized_scan_F_reproduces_frozen": {
+  "passed": true,
+  "detail": "12.389200595552103 vs 12.389200595552104"
+ },
+ "wikimedia_full_54_shape_stroke_normalized_cut_location_reproduces_frozen": {
+  "passed": true,
+  "detail": "(25, 32)|(26, 1) vs (25, 32)|(26, 1)"
+ },
+ "wikimedia_matched_line_count_and_columns": {
+  "passed": true,
+  "detail": "1548 lines, 52 columns"
+ },
+ "wikimedia_matched_unique_line_ids_and_physical_order": {
+  "passed": true,
+  "detail": ""
+ },
+ "wikimedia_matched_lines_join_frozen_line_table_one_to_one": {
+  "passed": true,
+  "detail": ""
+ },
+ "wikimedia_matched_component_counts_equal_frozen_n_components": {
+  "passed": true,
+  "detail": "total 45657"
+ },
+ "wikimedia_matched_relative_width_equals_frozen_stroke_width_rel": {
+  "passed": true,
+  "detail": ""
+ },
+ "wikimedia_matched_missing_columns_16_46": {
+  "passed": true,
+  "detail": ""
+ },
+ "wikimedia_matched_moving_means_within_column_only": {
+  "passed": true,
+  "detail": ""
+ },
+ "zenodo_cleaned_line_count_and_columns": {
+  "passed": true,
+  "detail": "1502 lines, 52 columns"
+ },
+ "zenodo_cleaned_unique_line_ids_and_physical_order": {
+  "passed": true,
+  "detail": ""
+ },
+ "zenodo_cleaned_lines_join_frozen_line_table_one_to_one": {
+  "passed": true,
+  "detail": ""
+ },
+ "zenodo_cleaned_component_counts_equal_frozen_n_components": {
+  "passed": true,
+  "detail": "total 42016"
+ },
+ "zenodo_cleaned_relative_width_equals_frozen_stroke_width_rel": {
+  "passed": true,
+  "detail": ""
+ },
+ "zenodo_cleaned_missing_columns_16_46": {
+  "passed": true,
+  "detail": ""
+ },
+ "zenodo_cleaned_moving_means_within_column_only": {
+  "passed": true,
+  "detail": ""
+ },
+ "wikimedia_full_54_line_count_and_columns": {
+  "passed": true,
+  "detail": "1608 lines, 54 columns"
+ },
+ "wikimedia_full_54_unique_line_ids_and_physical_order": {
+  "passed": true,
+  "detail": ""
+ },
+ "wikimedia_full_54_lines_join_frozen_line_table_one_to_one": {
+  "passed": true,
+  "detail": ""
+ },
+ "wikimedia_full_54_component_counts_equal_frozen_n_components": {
+  "passed": true,
+  "detail": "total 47405"
+ },
+ "wikimedia_full_54_relative_width_equals_frozen_stroke_width_rel": {
+  "passed": true,
+  "detail": ""
+ },
+ "wikimedia_full_54_moving_means_within_column_only": {
+  "passed": true,
+  "detail": ""
+ },
+ "wikimedia_matched_width_column_means_reproduce_existing_summary": {
+  "passed": true,
+  "detail": ""
+ },
+ "zenodo_cleaned_width_column_means_reproduce_existing_summary": {
+  "passed": true,
+  "detail": ""
+ },
+ "wikimedia_full_54_width_column_means_reproduce_existing_summary": {
+  "passed": true,
+  "detail": ""
+ },
+ "wikimedia_matched_zoom_and_full_use_identical_values": {
+  "passed": true,
+  "detail": ""
+ },
+ "wikimedia_matched_all_points_inside_y_limits": {
+  "passed": true,
+  "detail": ""
+ },
+ "zenodo_cleaned_zoom_and_full_use_identical_values": {
+  "passed": true,
+  "detail": ""
+ },
+ "zenodo_cleaned_all_points_inside_y_limits": {
+  "passed": true,
+  "detail": ""
+ },
+ "wikimedia_full_54_zoom_and_full_use_identical_values": {
+  "passed": true,
+  "detail": ""
+ },
+ "wikimedia_full_54_all_points_inside_y_limits": {
+  "passed": true,
+  "detail": ""
+ },
+ "frozen_inputs_unchanged": {
+  "passed": true,
+  "detail": "24 files"
+ }
+}

@@ -1,0 +1,113 @@
+                                                                                                                       family                  feature  column_rule    unit  candidate_N  retained_N     n11    n10    n01     n00  jaccard    ari status columns_assigned_differently
+0                                                                                                                     primary             stroke_width  homogeneous  column           52          51     627      0      0     648    1.000  1.000     ok                           []
+1                                                                                         primary / majority-rule sensitivity             stroke_width     majority  column           52          52     627     24     27     648    0.925  0.923     ok                         [29]
+2                                                                                                                     primary                shape_raw  homogeneous  column           52          51     555     72     72     576    0.794  0.774     ok                 [26, 27, 28]
+3                                                                                         primary / majority-rule sensitivity                shape_raw     majority  column           52          52     579     75     72     600    0.798  0.778     ok                 [26, 27, 28]
+4                                                                                                                     primary  shape_stroke_normalized  homogeneous  column           52          51     555     72     72     576    0.794  0.774     ok                 [26, 27, 28]
+5                                                                                         primary / majority-rule sensitivity  shape_stroke_normalized     majority  column           52          52     558     96     96     576    0.744  0.710     ok             [26, 27, 28, 29]
+6                               sensitivity: full Wikimedia (54 fitted) against matched (52 fitted), scored on shared columns             stroke_width  homogeneous  column           52          51     627      0      0     648    1.000  1.000     ok                           []
+7   sensitivity: full Wikimedia (54 fitted) against matched (52 fitted), scored on shared columns / majority-rule sensitivity             stroke_width     majority  column           52          52     651      0      0     675    1.000  1.000     ok                           []
+8                               sensitivity: full Wikimedia (54 fitted) against matched (52 fitted), scored on shared columns                shape_raw  homogeneous  column           52          51     627      0      0     648    1.000  1.000     ok                           []
+9   sensitivity: full Wikimedia (54 fitted) against matched (52 fitted), scored on shared columns / majority-rule sensitivity                shape_raw     majority  column           52          52     627     24     27     648    0.925  0.923     ok                         [26]
+10                              sensitivity: full Wikimedia (54 fitted) against matched (52 fitted), scored on shared columns  shape_stroke_normalized  homogeneous  column           52          52     654      0      0     672    1.000  1.000     ok                           []
+11  sensitivity: full Wikimedia (54 fitted) against matched (52 fitted), scored on shared columns / majority-rule sensitivity  shape_stroke_normalized     majority  column           52          52     654      0      0     672    1.000  1.000     ok                           []
+12                                                                                      primary / common-universe sensitivity             stroke_width  homogeneous  column           52          51     627      0      0     648    1.000  1.000     ok                           []
+13                                                                                      primary / common-universe sensitivity                shape_raw  homogeneous  column           52          51     555     72     72     576    0.794  0.774     ok                 [26, 27, 28]
+14                                                                                      primary / common-universe sensitivity  shape_stroke_normalized  homogeneous  column           52          51     555     72     72     576    0.794  0.774     ok                 [26, 27, 28]
+15                                                                            primary (line level, accepted one-to-one pairs)             stroke_width          n/a    line         1548         852  174037   7038   7157  174294    0.925  0.922     ok                          NaN
+16                                                                            primary (line level, accepted one-to-one pairs)                shape_raw          n/a    line         1548         852  146794  43472  34320  137940    0.654  0.571     ok                          NaN
+17                                                                            primary (line level, accepted one-to-one pairs)  shape_stroke_normalized          n/a    line         1548         852  145861  44405  35310  136950    0.647  0.560     ok                          NaN
+    physical_column  wikimedia_lines  zenodo_lines  accepted_pairs  proposed_unreviewed  unmatched  coverage_wikimedia  coverage_zenodo
+0                 1               29            28               0                   30          3            0.000000              0.0
+1                 2               30            28               0                   30          2            0.000000              0.0
+2                 3               30            28               0                   31          4            0.000000              0.0
+3                 4               29            26               0                   29          3            0.000000              0.0
+4                 5               29            29              29                    0          0            1.000000              1.0
+5                 6               28            28              28                    0          0            1.000000              1.0
+6                 7               26            27               0                   27          1            0.000000              0.0
+7                 8               30            30              30                    0          0            1.000000              1.0
+8                 9               31            30               0                   32          3            0.000000              0.0
+9                10               30            30              30                    0          0            1.000000              1.0
+10               11               30            30              30                    0          0            1.000000              1.0
+11               12               31            30               0                   31          1            0.000000              0.0
+12               13               32            31               0                   34          5            0.000000              0.0
+13               14               36            31               0                   38          9            0.000000              0.0
+14               15               31            31              31                    0          0            1.000000              1.0
+15               17               33            31               0                   33          2            0.000000              0.0
+16               18               32            32              32                    0          0            1.000000              1.0
+17               19               34            31               0                   34          3            0.000000              0.0
+18               20               30            30              30                    0          0            1.000000              1.0
+19               21               30            29               0                   30          1            0.000000              0.0
+20               22               32            30               0                   32          2            0.000000              0.0
+21               23               31            31              31                    0          0            1.000000              1.0
+22               24               32            28              28                    0          4            0.875000              1.0
+23               25               32            31              31                    0          1            0.968750              1.0
+24               26               33            30              30                    0          3            0.909091              1.0
+25               27               29            29              29                    0          0            1.000000              1.0
+26               28               31            31              31                    0          0            1.000000              1.0
+27               29               30            30              30                    0          0            1.000000              1.0
+28               30               30            30              30                    0          0            1.000000              1.0
+29               31               29            29              29                    0          0            1.000000              1.0
+30               32               30            29               0                   30          1            0.000000              0.0
+31               33               29            27               0                   30          4            0.000000              0.0
+32               34               29            27               0                   29          2            0.000000              0.0
+33               35               28            27               0                   28          1            0.000000              0.0
+34               36               29            29              29                    0          0            1.000000              1.0
+35               37               28            28              28                    0          0            1.000000              1.0
+36               38               30            30              30                    0          0            1.000000              1.0
+37               39               31            30               0                   31          1            0.000000              0.0
+38               40               31            31              31                    0          0            1.000000              1.0
+39               41               29            29              29                    0          0            1.000000              1.0
+40               42               29            29              29                    0          0            1.000000              1.0
+41               43               30            29               0                   30          1            0.000000              0.0
+42               44               28            28              28                    0          0            1.000000              1.0
+43               45               27            27              27                    0          0            1.000000              1.0
+44               47               28            27               0                   28          1            0.000000              0.0
+45               48               28            28              28                    0          0            1.000000              1.0
+46               49               30            29               0                   30          1            0.000000              0.0
+47               50               28            28              28                    0          0            1.000000              1.0
+48               51               28            28              28                    0          0            1.000000              1.0
+49               52               28            28              28                    0          0            1.000000              1.0
+50               53               29            27               0                   29          2            0.000000              0.0
+51               54               21            18               0                   21          3            0.000000              0.0
+{'accepted_by_rule_equal_counts': 763, 'proposed_unreviewed': 697, 'accepted_after_review': 89, 'unmatched_after_review': 8}
+                    feature  physical_column  accepted_pairs  lines_in_different_parts  part_share_wikimedia  part_share_zenodo  within_column_jaccard within_column_jaccard_status
+14             stroke_width               29              30                        17              0.966667           0.400000               0.477541                           ok
+40                shape_raw               26              30                        30              1.000000           0.000000               1.000000   degenerate_ari_denominator
+41                shape_raw               27              29                        29              1.000000           0.000000               1.000000   degenerate_ari_denominator
+42                shape_raw               28              31                        31              1.000000           0.000000               1.000000   degenerate_ari_denominator
+43                shape_raw               29              30                        14              1.000000           0.533333               0.485057                           ok
+69  shape_stroke_normalized               26              30                        30              1.000000           0.000000               1.000000   degenerate_ari_denominator
+70  shape_stroke_normalized               27              29                        29              1.000000           0.000000               1.000000   degenerate_ari_denominator
+71  shape_stroke_normalized               28              31                        31              1.000000           0.000000               1.000000   degenerate_ari_denominator
+72  shape_stroke_normalized               29              30                        17              1.000000           0.433333               0.491954                           ok
+      feature  physical_column  accepted_pairs_with_scores  same_sign  same_sign_share  mean_score_wikimedia  mean_score_zenodo  line_score_pearson
+29  shape_raw                5                          29         20             0.69                 -0.80              -1.14                0.10
+30  shape_raw                6                          28         22             0.79                 -0.73              -1.13                0.50
+31  shape_raw                8                          30         16             0.53                 -0.50              -0.58               -0.07
+32  shape_raw               10                          30         17             0.57                 -0.43              -0.22                0.29
+33  shape_raw               11                          30         24             0.80                 -0.72              -0.63                0.58
+34  shape_raw               15                          31         23             0.74                 -1.26              -1.39                0.70
+35  shape_raw               18                          32         28             0.88                 -1.12              -1.65                0.28
+36  shape_raw               20                          30         23             0.77                 -1.00              -1.01                0.39
+37  shape_raw               23                          31         23             0.74                 -0.54              -1.02                0.32
+38  shape_raw               24                          28         16             0.57                 -0.36              -0.72                0.33
+39  shape_raw               25                          31         28             0.90                 -1.37              -1.91                0.22
+40  shape_raw               26                          30         16             0.53                 -0.07              -0.84                0.34
+41  shape_raw               27                          29         15             0.52                  0.24              -0.66                0.21
+42  shape_raw               28                          31         14             0.45                 -0.30              -0.84                0.03
+43  shape_raw               29                          30         15             0.50                  1.09              -0.48                0.25
+44  shape_raw               30                          30         25             0.83                  1.29               1.49                0.21
+45  shape_raw               31                          29         19             0.66                  0.64               1.05               -0.05
+46  shape_raw               36                          29         28             0.97                  2.12               2.48                0.23
+47  shape_raw               37                          28         21             0.75                  1.43               0.77                0.38
+48  shape_raw               38                          30         27             0.90                  1.56               1.51               -0.04
+49  shape_raw               40                          31         23             0.74                  1.01               0.86                0.39
+50  shape_raw               41                          29         23             0.79                  0.24               0.79                0.43
+51  shape_raw               42                          29         14             0.48                  0.04              -0.58                0.04
+52  shape_raw               44                          28         20             0.71                  1.46               0.68                0.30
+53  shape_raw               45                          27         19             0.70                  1.21               0.58                0.50
+54  shape_raw               48                          28         22             0.79                  1.11               1.16                0.24
+55  shape_raw               50                          28         18             0.64                  0.56               1.19                0.47
+56  shape_raw               51                          28         18             0.64                  0.94               0.91                0.02
+57  shape_raw               52                          28         16             0.57                  0.45               0.20                0.27

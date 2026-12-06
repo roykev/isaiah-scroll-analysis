@@ -1,0 +1,32 @@
+{
+ "command": "python compare.py --wikimedia-full ../isaiah_run_20261005T112916Z --wikimedia-matched ../wikimedia_matched_20261005T150210Z --zenodo ../zenodo_isaiah_20261005T142538Z --comparison-v1 ../comparison_20261005T144748Z",
+ "files_consumed_sha256": {
+  "isaiah_run_20261005T112916Z/results/line_features.csv": "da5fe6528005b816e8e60bd6deff5c4dd1cfa3ac9923bfe146732298ed856d73",
+  "wikimedia_matched_20261005T150210Z/results/line_features.csv": "98f77fd7e51a3477f24a7517068494e47f2721eb416e5c6cd237550c7bf7b7df",
+  "zenodo_isaiah_20261005T142538Z/results/line_features.csv": "77b137c7340c0f0fcb14ac308b2b652f6279ea9d50de37d30fa4437c8318bc83",
+  "isaiah_run_20261005T112916Z/results/column_held_out_folds.csv": "3f2a478e51a6eadba6b68bb71606701521b322d228dabd51203b2691754f8529",
+  "wikimedia_matched_20261005T150210Z/results/held_out_folds.csv": "e433e1ca673649413e00393a24892c4e5ab4465492d125e7c45b875b340d973c",
+  "zenodo_isaiah_20261005T142538Z/results/held_out_folds.csv": "98c3bfc6c27fd70479193e1ae460be0d76ef7c598e81839570d3c0600036ace2",
+  "isaiah_run_20261005T112916Z/results/cut_by_window.csv": "932ff53900872a7be9b1b85b74a5bea2487bd02e42d8f1bcd82e3e9b6625292f",
+  "isaiah_run_20261005T112916Z/results/bootstrap_summary.csv": "cfc0c671d8a6dac8557d80dfecc0717d4a7c474f80376ee7c951a5801067383b",
+  "isaiah_run_20261005T112916Z/results/permutation_tests.csv": "6b5a7d0dde8823f5566ebe121a303516d04fc9bb9a0ee81ef1378985268826e7",
+  "wikimedia_matched_20261005T150210Z/results/cut_summary.csv": "d0665484d52adb52edba58f39bf2d9153a5357f78b36920a980eb6903900ec28",
+  "wikimedia_matched_20261005T150210Z/results/bootstrap_summary.csv": "8629a2dfc25c739e58c593bc68f96a7e0be0d112e49d2f561550fd73ba46d1de",
+  "wikimedia_matched_20261005T150210Z/results/permutation_tests.csv": "f5956ea008feb135871c1ea63596493caeacf558c7d76944f6e5aa973f9de635",
+  "zenodo_isaiah_20261005T142538Z/results/cut_summary.csv": "07937a209c2e0c27c6e40bd0da3bbf8442b6b9a2c0ee6ecb7735b59aa6fff51e",
+  "zenodo_isaiah_20261005T142538Z/results/bootstrap_summary.csv": "d527644d42f43e890f9fdd55173de94283881dc07ca701e76132f7c5e19c3910",
+  "zenodo_isaiah_20261005T142538Z/results/permutation_tests.csv": "2bb09377c1cf0454423000a9d027b50e6e77f0903e74c39731a43bda444db7ca",
+  "isaiah_run_20261005T112916Z/results/cut_scan_curves.csv": "8d8cff9dcdf6ceabdf0fded23bd61a6accbf2cd0e176c7e55b23c27350864ebe",
+  "wikimedia_matched_20261005T150210Z/results/cut_curves.csv": "c38462abfd6b05887faa153b1459e9e7f2e310813b4d33fb9653a608aecf8b38",
+  "zenodo_isaiah_20261005T142538Z/results/cut_curves.csv": "9f1847cf9ac67d40081372391ffe7c02b2c764db350dcd924e3720a5f5385c50",
+  "isaiah_run_20261005T112916Z/results/column_held_out_window_accuracy.csv": "c2c8bd8ef5c03dd1305369eb6526870273e985548afa322df9a410d19d44941a",
+  "isaiah_run_20261005T112916Z/results/sheet_held_out_snippet_accuracy.csv": "a724deadc23637211f38a387dcd5d96a4a29ca6bd41e3faac1b12cf9ca1d98ba",
+  "wikimedia_matched_20261005T150210Z/results/held_out_snippet_metrics.csv": "cbee6264717981187292fb77f0483734d1e42d00c61142979e7c704eb110bd64",
+  "zenodo_isaiah_20261005T142538Z/results/held_out_snippet_metrics.csv": "c0e3bf403b28b892861b0736a997be9e3d260f8346ede13ca1c8ae0a440204be",
+  "isaiah_run_20261005T112916Z/results/sheet_held_out_folds.csv": "243d9f7da57e11fb2494d2823bd0fde3fa64708c273e63ad5a275fc103abb7f5",
+  "comparison_v1/per_column_agreement.csv": "c11e19a6378113e147b1f4e8585f5a12ff8fec91c4eb47f08d0f38b0c88a4fa6"
+ },
+ "zenodo_freeze_manifest_sha256": "570674b671e01361c6a0f537266f2a58fc734f2eb6799309d867b9f34eccd205",
+ "matched_freeze_manifest_sha256": "e2eae777f1deda090060afcb200dfb5db4880134b2aa0f6982d3f18f66fd2a5a",
+ "nonfinite_or_invalid_inputs_found": 0
+}

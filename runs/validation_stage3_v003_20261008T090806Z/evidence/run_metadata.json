@@ -1,0 +1,48 @@
+{
+ "run_id": "validation_stage3_v003_20261008T090806Z",
+ "analysis_version": "stage3 v003 (correction of v001 calibration; cut-interval sensitivity)",
+ "parent_runs": [
+  "validation_stage3_v001_20261008T071144Z",
+  "validation_stage3_v002_20261008T080424Z"
+ ],
+ "code_version": "not a git repository; snapshot hashes",
+ "code_sha256": {
+  "b4_model_comparison.py": "13eff9e96d53ad6e6136b8187927ad8ac90e347e34d34e7ca03c7822444e892e",
+  "p1_shape_prediction.py": "6c3f3649d70a0a4655ae613eb8acb2dde45fbcac214f6c96279c5c77da11220c",
+  "s3_shape_prediction.py": "bac23c400fe1e7cbd92868c610d3fde536efdd690e809eec949de66084b8c0f9",
+  "scroll.py": "8f7f79b39fcb36a610f8c42d3277e200476901ce1df5e735f471c08034d4619e",
+  "scroll_lines.py": "4ceb1dfef87568662714b269eb48bb26ed98ed955fb1988a539d7812aaddb450",
+  "scroll_lines_v4.py": "1be8b507b3c683ce5ba19a9120576d3cc8b878ac7bcb8f0b6e7b408f6ccbb731",
+  "test_v3.py": "adcbac764835ecbc3966e43edf43da05303951a8d724d7207d245ec458a9bce0",
+  "v3_calibration.py": "62a8e9a5b63f4cd1a2b51cca48b5ed06f8ddc950abd2bf2de076ba704e681932",
+  "v3_cut_interval.py": "42a5c5aa153f42a5a883f4bdc4ac550460b372c92d539fbb63526afe84dc01f0",
+  "v3_provenance.py": "a0f2bbdbe5b4df079f6c46ce338ac434f174e20f8728a88018c0d90abf74a91b",
+  "v3_summarise.py": "caa269f62a417fbff7a5039e5fcb2ee11d9c7b89ad379fab9ecaa324043958ba",
+  "zenodo_isaiah.py": "e8fbd767035dde460e1a416b9b6bf0bd99592cd915bc9fbd583bca84e09b1c31"
+ },
+ "configuration_sha256": "bc6e606101aecc3338fd781099872490d04a99d150e62e525b7d99f1afd5f6ba",
+ "plan_sha256": "0ef604680627173f35060867faecd0aace1c36d44984c293aa4786a260c9c6ab",
+ "output_schema_version": 1,
+ "seeds": {
+  "master_seed": 20261008,
+  "scheme": "SHA-256 of \"master|scenario_id|feature|replicate\" -> 128-bit entropy -> numpy SeedSequence; two spawned children (data, permutations); representation seed 0 (frozen runs)"
+ },
+ "commands": [
+  "python code/test_v3.py",
+  "python code/v3_calibration.py --pilot",
+  "python code/v3_cut_interval.py",
+  "python code/v3_calibration.py --workers 16 (resumable; four launches)",
+  "python code/v3_summarise.py",
+  "python code/v3_provenance.py"
+ ],
+ "environment": {
+  "python": "3.12.9 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:56:27) [GCC 11.2.0]",
+  "platform": "Linux-6.8.0-55-generic-x86_64-with-glibc2.39",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3",
+  "scipy": "1.15.2",
+  "sklearn": "1.6.1"
+ },
+ "warnings": "not suppressed; see evidence logs",
+ "finished_utc": "2026-10-08T10:30:29Z"
+}

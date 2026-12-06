@@ -1,0 +1,6 @@
+working directory: /media/roy/hdd/git/PythonProject/runs/isaiah_run_20261005T112916Z
+environment additions: MPLBACKEND=Agg (matplotlib writes files without a display)
+interpreter flag -W ignore: suppresses Python warnings on the console (does not change computations)
+wrapped by: /usr/bin/time -v -o evidence/gnu_time.txt (GNU time; measures the Python process)
+command:
+/home/roy/FS/miniconda3/bin/python -u -W ignore /media/roy/hdd/git/PythonProject/runs/isaiah_run_20261005T112916Z/code/scroll_lines_v4.py --image /media/roy/hdd/git/PythonProject/runs/isaiah_run_20261005T112916Z/input/Great_Isaiah_Scroll.jpg --columns-dir /media/roy/hdd/git/PythonProject/runs/isaiah_run_20261005T112916Z/columns --output-dir /media/roy/hdd/git/PythonProject/runs/isaiah_run_20261005T112916Z/results --baseline-dir /home/roy/FS/git/PythonProject/line_level_output

@@ -1,0 +1,5 @@
+{"analysis_version": "stage3 v001", "output_schema_version": 1, "seed": 0, "folds": [[1, 9], [10, 18], [19, 27], [28, 36], [37, 45], [47, 54]], "buffer_columns": 1,
+ "shape": {"n_types": 30, "pca_variance": 0.8, "whiten": true, "targets": ["full_vector", "projected_axis", "pca_1", "pca_3", "pca_5", "pca_10"], "models": ["constant", "linear", "smooth", "step", "linear_plus_step"]},
+ "spacing": {"measure": "spacing_over_height (layout run column summaries)", "models": ["constant", "linear", "step", "smooth"], "incremental_models": ["constant", "spacing", "linear", "linear_plus_spacing", "smooth", "smooth_plus_spacing"]},
+ "calibration": {"replicates": 500, "permutations": 199, "pilot_replicates": 3, "dependence": {"D0": {"offsets": 0.0, "rho_c": 0.0, "rho_l": 0.0}, "D1": {"offsets": 1.0, "rho_c": 0.0, "rho_l": 0.0}, "D2": {"offsets": 2.0, "rho_c": 0.5, "rho_l": 0.3}},
+   "patterns": ["constant", "linear_drift", "nonlinear_drift", "step_after_12", "step_after_27", "step_after_42", "linear_drift_plus_step"], "amplitudes_sd": [0.5, 1.0], "offset_scale_reference": "spline-detrended column-offset covariance"}}

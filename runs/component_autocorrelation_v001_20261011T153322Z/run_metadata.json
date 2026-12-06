@@ -1,0 +1,90 @@
+{
+ "run_id": "component_autocorrelation_v001_20261011T153322Z",
+ "script_start_utc": "2026-10-11T15:37:40Z",
+ "script_end_utc": "2026-10-11T15:38:16Z",
+ "wall_s": 35.36,
+ "cpu_process_s": 36.01,
+ "cpu_user_s": 35.794948,
+ "cpu_system_s": 0.237979,
+ "peak_rss_kb": 298396,
+ "stages": [
+  {
+   "stage": "hash inputs, checks",
+   "wall_s": 0.059,
+   "cpu_s": 0.059
+  },
+  {
+   "stage": "mask re-derivation and darkness",
+   "wall_s": 0.374,
+   "cpu_s": 1.03
+  },
+  {
+   "stage": "ordering, adjustment, centring",
+   "wall_s": 0.029,
+   "cpu_s": 0.029
+  },
+  {
+   "stage": "ACF + 999 within-line permutations per series",
+   "wall_s": 31.818,
+   "cpu_s": 31.813
+  },
+  {
+   "stage": "exports",
+   "wall_s": 0.065,
+   "cpu_s": 0.065
+  },
+  {
+   "stage": "figures",
+   "wall_s": 2.585,
+   "cpu_s": 2.584
+  }
+ ],
+ "columns": [
+  5,
+  14,
+  23,
+  32,
+  41,
+  50
+ ],
+ "lags": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15
+ ],
+ "n_perm": 999,
+ "master_seed": 20261011,
+ "seed_scheme": "np.random.SeedSequence(20261011).spawn(42) consumed in order: columns 5,14,23,32,41,50,pooled x measures width,darkness,width_rel_sensitivity x versions raw_lc,adj_lc; then 14 further single spawns (keys 42-55) for the ink/background diagnostic in order columns x (ink_mean_grey, background_median_grey)",
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1"
+ },
+ "cpu_count": 20,
+ "python": "3.12.9 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:56:27) [GCC 11.2.0]",
+ "platform": "Linux-6.8.0-55-generic-x86_64-with-glibc2.39",
+ "packages": {
+  "numpy": "2.4.6",
+  "pandas": "2.3.3",
+  "scipy": "1.15.2",
+  "opencv": "5.0.0",
+  "matplotlib": "3.11.2"
+ },
+ "code_sha256": {
+  "component_acf.py": "523d1066f5d1e2131b1d87dfa49b5079f824eb03622b7cdc413afe62db80a422"
+ },
+ "plan_sha256": "a91568f62ac4111e26b89d3e55df3ca30464bf2f2b1d2af2f2387d7bc00f6edd",
+ "all_checks_passed": true
+}

@@ -1,0 +1,16 @@
+[    24.2s] load_and_verify
+[    66.9s] pca_and_kmeans_grid
+[    68.5s] tables_and_agreement
+  subsample 10/100
+  subsample 20/100
+  subsample 30/100
+  subsample 40/100
+  subsample 50/100
+  subsample 60/100
+  subsample 70/100
+  subsample 80/100
+  subsample 90/100
+  subsample 100/100
+[   113.0s] subsampling
+[   116.7s] figures
+done 116.7

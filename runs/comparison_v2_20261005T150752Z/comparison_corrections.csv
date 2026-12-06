@@ -1,0 +1,31 @@
+item,old_value,new_value,changed,reason
+"wikimedia vs binet_cleaned, stroke_width_rel, pearson",0.8343491077802168,0.8343491077802168,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+"wikimedia vs binet_cleaned, stroke_width_rel, spearman",0.7711943993852984,0.7711943993852984,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+"wikimedia vs binet_cleaned, score_stroke_width, pearson",0.8271501742209907,0.8271501742209907,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+"wikimedia vs binet_cleaned, score_stroke_width, spearman",0.7705967728165285,0.7705967728165285,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+"wikimedia vs binet_cleaned, score_shape_raw, pearson",0.8543079462689931,0.8543079462689931,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+"wikimedia vs binet_cleaned, score_shape_raw, spearman",0.8437633398787671,0.8437633398787671,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+"wikimedia vs binet_cleaned, score_shape_stroke_normalized, pearson",0.796963162029998,0.796963162029998,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+"wikimedia vs binet_cleaned, score_shape_stroke_normalized, spearman",0.8011611030478955,0.8011611030478955,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+"wikimedia vs binet_direct, stroke_width_rel, pearson",0.7887515007261395,0.7887515007261395,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+"wikimedia vs binet_direct, stroke_width_rel, spearman",0.7267139076240076,0.7267139076240076,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+"wikimedia vs binet_direct, score_stroke_width, pearson",0.7805209712091077,0.7805209712091077,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+"wikimedia vs binet_direct, score_stroke_width, spearman",0.7246649022453684,0.7246649022453684,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+"wikimedia vs binet_direct, score_shape_raw, pearson",0.8344312065139875,0.8344312065139875,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+"wikimedia vs binet_direct, score_shape_raw, spearman",0.8062836164944933,0.8062836164944933,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+"wikimedia vs binet_direct, score_shape_stroke_normalized, pearson",0.8128709444301729,0.8128709444301729,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+"wikimedia vs binet_direct, score_shape_stroke_normalized, spearman",0.8121745069580808,0.8121745069580808,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+"binet_cleaned vs binet_direct, stroke_width_rel, pearson",0.943279836009704,0.9432798360097039,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+"binet_cleaned vs binet_direct, stroke_width_rel, spearman",0.9307606932468196,0.9307606932468196,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+"binet_cleaned vs binet_direct, score_stroke_width, pearson",0.9406811636582992,0.9406811636582993,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+"binet_cleaned vs binet_direct, score_stroke_width, spearman",0.9287970630922904,0.9287970630922905,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+"binet_cleaned vs binet_direct, score_shape_raw, pearson",0.9275013420247044,0.9275013420247044,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+"binet_cleaned vs binet_direct, score_shape_raw, spearman",0.9030991206351916,0.9030991206351916,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+"binet_cleaned vs binet_direct, score_shape_stroke_normalized, pearson",0.956390437629473,0.956390437629473,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+"binet_cleaned vs binet_direct, score_shape_stroke_normalized, spearman",0.9524460001707504,0.9524460001707504,False,"recomputed without imputation; no value was missing, so nothing was imputed in the first comparison"
+missing values imputed in the first comparison,"possible in code (fillna(0), mean imputation, tiny weights)",0 nonfinite values or invalid weights found in all line tables,True,audit in missing_value_audit.csv
+statement: cross-source bootstrap intervals do not overlap,asserted,withdrawn,True,line numbers are source-specific and unregistered; physical overlap is unassessed
+statement: the numbering matches,asserted,the available checks support consistent numbering,True,"global line-count check plus a visual check of named columns, not all 52"
+direct variant,tabulated alongside cleaned,descriptive appendix only,True,direct images contain neighbouring-column text; not an independent replication
+cut coordinates,"single ""after column:line"" label; fractional position used in a table","left and right line, gap columns and source convention exported",True,explicit two-sided coordinates
+boundary curves,all boundaries with values in every source at once,adjacent physical boundaries admissible in each pair; IDs exported,True,pairwise selection

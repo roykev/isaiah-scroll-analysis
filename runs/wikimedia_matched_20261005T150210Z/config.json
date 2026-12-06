@@ -1,0 +1,17 @@
+{
+ "experiment": "Supplemental Wikimedia analysis restricted to the physical columns available in the frozen Zenodo cleaned run",
+ "status": "post-freeze sensitivity analysis, designed after a disagreement between two runs was observed; exploratory, not a blind replication",
+ "frozen": "written before the matched run was executed",
+ "seed": 0,
+ "shared_columns_rule": "physical columns present in the Wikimedia run that are eligible in the Zenodo input manifest for variant binet_cleaned; derived from the manifests at run time and required to equal 1-54 without 16 and 46",
+ "measurement_reuse": "per-component measurements (position, line membership, raw HOG, stroke-normalized HOG, stroke widths) are reused from the Wikimedia run's own feature cache after its signature is verified against the crops, extraction code and package versions. No fitted quantity is reused.",
+ "refitted": ["k-means letter types", "residual PCA", "type-frequency and width standardisation", "full-data scan and part centroids", "every one of these inside each column-held-out and sheet-held-out fold"],
+ "inherited_from_v4": {"letter_model": {"n_types": 30, "pca_variance": 0.8, "whiten": true},
+   "scan": {"statistic": "F-like weighted separation", "unit_sizes_lines": [1, 2, 3, 5], "admissibility": "no cut closer to either end than round(N * 6 / number of fitted columns) units"},
+   "held_out": {"window_lines": [1, 2, 3, 5, 10]}},
+ "features": ["stroke_width", "shape_raw", "shape_stroke_normalized"],
+ "resampling": {"permutations": 10000, "bootstrap_resamples": 1000},
+ "multiple_testing": "Holm over the six permutation tests of this supplemental run (3 features x column and sheet blocks), a separate declared family",
+ "sheet_map": {"first_columns": [1, 4, 8, 12, 16, 20, 23, 26, 28, 31, 34, 37, 40, 44, 47, 50, 53],
+   "note": "unverified hand-made map, as in the earlier runs; sheets 5 (16-19) and 14 (44-46) are incomplete without columns 16 and 46"}
+}

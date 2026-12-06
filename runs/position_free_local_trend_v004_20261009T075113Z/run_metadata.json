@@ -1,0 +1,16 @@
+{
+ "run_id": "position_free_local_trend_v004_20261009T075113Z",
+ "parent": "position_free_units_v002_20261009T061328Z",
+ "n_perm": 9999,
+ "n_boot": 999,
+ "master_seed": 20261009,
+ "code_sha256": {
+  "pf_local_trend.py": "3b88ae0968f6aa21c1c2b9426acacdf7842aebce91970022c60be39ffcb2b8e1"
+ },
+ "plan_sha256": "36ceb71aebbfedf268d0c3db79a56909ba45ee9a31ccc07bca5d53d93258b04d",
+ "python": "3.12.9 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:56:27) [GCC 11.2.0]",
+ "numpy": "2.4.6",
+ "pandas": "2.3.3",
+ "seconds": 525.1,
+ "finished_utc": "2026-10-09T08:04:36Z"
+}

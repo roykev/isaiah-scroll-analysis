@@ -1,0 +1,50 @@
+{
+ "run": "followup_validation_20261008T062105Z",
+ "finished_utc": "2026-10-08T06:35:32Z",
+ "code_sha256": {
+  "b4_model_comparison.py": "13eff9e96d53ad6e6136b8187927ad8ac90e347e34d34e7ca03c7822444e892e",
+  "p1_shape_prediction.py": "6c3f3649d70a0a4655ae613eb8acb2dde45fbcac214f6c96279c5c77da11220c",
+  "p2_sensitivity.py": "a700f94cc918555c5ba56f96c880b686c05038a27b0a8895692153a6172d6e3a",
+  "p3_photography.py": "6b7055e0a239d86af7d96681f6398098ee278ffce732d6877cdbbf5d8aadeccf",
+  "scroll.py": "8f7f79b39fcb36a610f8c42d3277e200476901ce1df5e735f471c08034d4619e",
+  "scroll_lines.py": "4ceb1dfef87568662714b269eb48bb26ed98ed955fb1988a539d7812aaddb450",
+  "scroll_lines_v4.py": "1be8b507b3c683ce5ba19a9120576d3cc8b878ac7bcb8f0b6e7b408f6ccbb731",
+  "zenodo_isaiah.py": "e8fbd767035dde460e1a416b9b6bf0bd99592cd915bc9fbd583bca84e09b1c31"
+ },
+ "inputs_sha256": {
+  "../wikimedia_matched_20261005T150210Z/results/line_features.csv": "98f77fd7e51a3477f24a7517068494e47f2721eb416e5c6cd237550c7bf7b7df",
+  "../wikimedia_matched_20261005T150210Z/results/component_features.csv.gz": "622593c4172a4b3a47bfaf2edba3a7c741e566de4951f7e65c76f8de987f437d",
+  "../isaiah_run_20261005T112916Z/results/cache/letters_c12.npz": "a59b98353e47d039c424fcb089be01b62336d2251afd1ea98c073aab9463456a",
+  "../zenodo_isaiah_20261005T142538Z/results/line_features.csv": "77b137c7340c0f0fcb14ac308b2b652f6279ea9d50de37d30fa4437c8318bc83",
+  "../zenodo_isaiah_20261005T142538Z/results/component_features.csv.gz": "c90f24e20367318fc5763ca4c8a81cfebe7ad019ad4d4d8e6c48a3803ca3be42",
+  "../zenodo_isaiah_20261005T142538Z/results/component_shape_vectors_binet_cleaned.npz": "6184d72891b17eff6e599e40dbd2a5dbb96651a92d97ffcf808e770ed35f6a71",
+  "../zenodo_isaiah_20261005T142538Z/config.json": "1856be148216a7224c6f1051db2b77003de5283297546c462fded7fa2b454d6f",
+  "../zenodo_isaiah_20261005T142538Z/results/input_manifest.csv": "78528725e9e26e7429d283abbb0211eef22888f351ceca405415824cd4948c0d",
+  "../required_validation_b4_20261006T210729Z/model_comparison/b4_fold_losses.csv": "fdec338e9ed2b7c6d64f1b39f1a99696ceaefee84b604bd83fa97b73a87a5a31",
+  "../isaiah_run_20261005T112916Z/results/component_accounting.csv": "a73d0d4a80c75272e3ed96e82a7c89ce5f68812c6fe839f84d12961c6fca8901",
+  "../isaiah_run_20261005T112916Z/input/Great_Isaiah_Scroll.jpg": "093dee0b11bfff857edd495d7ba702ea168b81cc6d5de409dee614d01041d0a2"
+ },
+ "seeds": {
+  "letter_models": [
+   0,
+   1,
+   2
+  ],
+  "b4": 0
+ },
+ "environment": {
+  "python": "3.12.9 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:56:27) [GCC 11.2.0]",
+  "platform": "Linux-6.8.0-55-generic-x86_64-with-glibc2.39",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3",
+  "sklearn": "1.6.1",
+  "scipy": "1.15.2"
+ },
+ "runtimes_seconds": {
+  "p1": "~60",
+  "p2": 649,
+  "p3": "~30"
+ },
+ "warnings": "suppressed on the console with -W ignore; none observed in p2 log",
+ "threads": "not set"
+}

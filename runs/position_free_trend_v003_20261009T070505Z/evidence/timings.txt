@@ -1,0 +1,6 @@
+start 2026-10-09T07:05:05Z
+exit 1 2026-10-09T07:05:06Z
+restart after deviation 1 2026-10-09T07:05:20Z
+exit 0 2026-10-09T07:05:23Z
+repackage after report 2026-10-09T07:06:03Z
+exit 0 2026-10-09T07:06:04Z

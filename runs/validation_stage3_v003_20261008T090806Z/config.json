@@ -1,0 +1,5 @@
+{"analysis_version": "stage3 v003 (correction)", "parents": ["validation_stage3_v001_20261008T071144Z", "validation_stage3_v002_20261008T080424Z"], "output_schema_version": 2, "master_seed": 20261008,
+ "calibration": {"replicates": 500, "permutations": 199, "pilot_replicates": 2, "workers": 16,
+  "dependence": {"D1_independent_offsets_estimated_cov": {"offset_scale": 1.0, "rho_c": "0", "rho_l": "0"}, "D2lin_serial_linear_detrended": {"offset_scale": 1.0, "rho_c": "audit:linear", "rho_l": "audit"}, "D2spl_serial_spline_detrended": {"offset_scale": 1.0, "rho_c": "audit:spline", "rho_l": "audit"}, "D3_stress": {"offset_scale": 2.0, "rho_c": "0.5", "rho_l": "0.3"}},
+  "patterns": ["constant", "linear_drift", "nonlinear_drift", "step_after_12", "step_after_27", "step_after_42", "linear_drift_plus_step"], "amplitudes_sd": [0.5, 1.0], "determinism_check_replicates": 12},
+ "cut_interval": {"grid_fractions": [0.001, 0.1667, 0.3333, 0.5, 0.6667, 0.8333, 0.999], "models": ["step", "linear_plus_step"], "targets": ["full_vector", "projected_axis", "pca_1", "pca_3", "pca_5", "pca_10"]}}

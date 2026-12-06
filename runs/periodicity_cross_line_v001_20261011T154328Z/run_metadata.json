@@ -1,0 +1,79 @@
+{
+ "run_id": "periodicity_cross_line_v001_20261011T154328Z",
+ "script_start_utc": "2026-10-11T15:49:51Z",
+ "script_end_utc": "2026-10-11T15:51:17Z",
+ "wall_s": 85.8,
+ "cpu_process_s": 91.6,
+ "cpu_user_s": 90.629035,
+ "cpu_system_s": 0.9867929999999999,
+ "peak_rss_kb": 400668,
+ "stages": [
+  {
+   "stage": "hash inputs",
+   "wall_s": 0.07,
+   "cpu_s": 0.07
+  },
+  {
+   "stage": "Wikimedia darkness for all 54 columns (exact mask match)",
+   "wall_s": 2.48,
+   "cpu_s": 8.31
+  },
+  {
+   "stage": "wikimedia_width: observed + nulls",
+   "wall_s": 16.64,
+   "cpu_s": 16.63
+  },
+  {
+   "stage": "wikimedia_darkness: observed + nulls",
+   "wall_s": 16.65,
+   "cpu_s": 16.65
+  },
+  {
+   "stage": "wikimedia_ink_grey: observed + nulls",
+   "wall_s": 16.68,
+   "cpu_s": 16.68
+  },
+  {
+   "stage": "zenodo_width: observed + nulls",
+   "wall_s": 15.27,
+   "cpu_s": 15.27
+  },
+  {
+   "stage": "power check",
+   "wall_s": 15.79,
+   "cpu_s": 15.79
+  },
+  {
+   "stage": "figures",
+   "wall_s": 1.73,
+   "cpu_s": 1.73
+  }
+ ],
+ "darkness_nan": 4,
+ "n_null": {
+  "line": 999,
+  "component": 499
+ },
+ "n_sim": 100,
+ "seeds": "SeedSequence(20261012).spawn(13) consumed in order: per series (wikimedia width, darkness, ink_grey, zenodo width) N1-line, N2-AR1, N1-component; last child = planned power check. Then .spawn(5) (added after run 1): N3 per series in the same order, last child = power check v2",
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1"
+ },
+ "cpu_count": 20,
+ "python": "3.12.9 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:56:27) [GCC 11.2.0]",
+ "platform": "Linux-6.8.0-55-generic-x86_64-with-glibc2.39",
+ "packages": {
+  "numpy": "2.4.6",
+  "pandas": "2.3.3",
+  "scipy": "1.15.2",
+  "opencv": "5.0.0",
+  "matplotlib": "3.11.2"
+ },
+ "code_sha256": {
+  "periodicity.py": "56280e467d0a1882ee7bcc4f493cd7645e6ebc2c7ed6603268f83e6cb9cfa589"
+ },
+ "plan_sha256": "77167765c5ce46491371b24669b2558922a7c4cdbf93e1d7cbac7feef0426142",
+ "all_checks_passed": true
+}

@@ -1,0 +1,781 @@
+source,feature,fold,target,target_dimension,model,weighted_held_out_loss,representation,note,step_location,held_out_lines,held_out_components
+wikimedia_matched,stroke_width,1-9,full_vector,1,constant,0.07392850758716098,training_only,,,262,7012
+wikimedia_matched,stroke_width,1-9,full_vector,1,linear,0.06555086110446058,training_only,,,262,7012
+wikimedia_matched,stroke_width,1-9,full_vector,1,smooth,0.0747644808562681,training_only,,,262,7012
+wikimedia_matched,stroke_width,1-9,full_vector,1,step,0.05651451164780901,training_only,,29.03333333333333,262,7012
+wikimedia_matched,stroke_width,1-9,full_vector,1,linear_plus_step,0.07897059470866712,training_only,,39.516129032258064,262,7012
+wikimedia_matched,shape_raw,1-9,full_vector,72,constant,3.1536453047040727,training_only,,,262,7012
+wikimedia_matched,shape_raw,1-9,full_vector,72,linear,3.1743937342612814,training_only,,,262,7012
+wikimedia_matched,shape_raw,1-9,full_vector,72,smooth,3.3400080952494493,training_only,,,262,7012
+wikimedia_matched,shape_raw,1-9,full_vector,72,step,3.1169679827835997,training_only,,26.81818181818182,262,7012
+wikimedia_matched,shape_raw,1-9,full_vector,72,linear_plus_step,3.1499184832854943,training_only,,45.407407407407405,262,7012
+wikimedia_matched,shape_raw,1-9,projected_axis,1,constant,0.0993853619555137,training_only,training cut between positions 26.80 and 26.83,,262,7012
+wikimedia_matched,shape_raw,1-9,projected_axis,1,linear,0.07602695578229986,training_only,training cut between positions 26.80 and 26.83,,262,7012
+wikimedia_matched,shape_raw,1-9,projected_axis,1,smooth,0.0717115479787386,training_only,training cut between positions 26.80 and 26.83,,262,7012
+wikimedia_matched,shape_raw,1-9,projected_axis,1,step,0.06270804003504125,training_only,training cut between positions 26.80 and 26.83,26.81818181818182,262,7012
+wikimedia_matched,shape_raw,1-9,projected_axis,1,linear_plus_step,0.0980107577924086,training_only,training cut between positions 26.80 and 26.83,45.407407407407405,262,7012
+wikimedia_matched,shape_raw,1-9,pca_1,1,constant,0.14495572804500814,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_raw,1-9,pca_1,1,linear,0.09053383500794497,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_raw,1-9,pca_1,1,smooth,0.09237130525507221,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_raw,1-9,pca_1,1,step,0.09741795755508048,training_only,unwhitened PCA on training line means of the (whitened) fold representation,26.81818181818182,262,7012
+wikimedia_matched,shape_raw,1-9,pca_1,1,linear_plus_step,0.08828615820273135,training_only,unwhitened PCA on training line means of the (whitened) fold representation,45.407407407407405,262,7012
+wikimedia_matched,shape_raw,1-9,pca_3,3,constant,0.2894305732601384,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_raw,1-9,pca_3,3,linear,0.27717204188046746,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_raw,1-9,pca_3,3,smooth,0.3038421018722971,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_raw,1-9,pca_3,3,step,0.24912520997840493,training_only,unwhitened PCA on training line means of the (whitened) fold representation,26.81818181818182,262,7012
+wikimedia_matched,shape_raw,1-9,pca_3,3,linear_plus_step,0.2559507741961308,training_only,unwhitened PCA on training line means of the (whitened) fold representation,45.407407407407405,262,7012
+wikimedia_matched,shape_raw,1-9,pca_5,5,constant,0.4030432878049883,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_raw,1-9,pca_5,5,linear,0.3945644545187756,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_raw,1-9,pca_5,5,smooth,0.488201602256869,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_raw,1-9,pca_5,5,step,0.36288250663942917,training_only,unwhitened PCA on training line means of the (whitened) fold representation,26.81818181818182,262,7012
+wikimedia_matched,shape_raw,1-9,pca_5,5,linear_plus_step,0.37100747862760053,training_only,unwhitened PCA on training line means of the (whitened) fold representation,45.407407407407405,262,7012
+wikimedia_matched,shape_raw,1-9,pca_10,10,constant,0.616602461832579,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_raw,1-9,pca_10,10,linear,0.6264751855162427,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_raw,1-9,pca_10,10,smooth,0.7029856704279522,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_raw,1-9,pca_10,10,step,0.5794458425423736,training_only,unwhitened PCA on training line means of the (whitened) fold representation,26.81818181818182,262,7012
+wikimedia_matched,shape_raw,1-9,pca_10,10,linear_plus_step,0.5979741892549398,training_only,unwhitened PCA on training line means of the (whitened) fold representation,45.407407407407405,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,full_vector,37,constant,1.6477027483650921,training_only,,,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,full_vector,37,linear,1.6376296328448814,training_only,,,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,full_vector,37,smooth,1.7308254172881348,training_only,,,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,full_vector,37,step,1.6248606818115667,training_only,,25.999763257575758,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,full_vector,37,linear_plus_step,1.6538811928975063,training_only,,25.999763257575758,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,projected_axis,1,constant,0.08212429819578801,training_only,training cut between positions 25.98 and 26.02,,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,projected_axis,1,linear,0.058593070503087825,training_only,training cut between positions 25.98 and 26.02,,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,projected_axis,1,smooth,0.06158344671487146,training_only,training cut between positions 25.98 and 26.02,,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,projected_axis,1,step,0.05928223164226279,training_only,training cut between positions 25.98 and 26.02,25.999763257575758,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,projected_axis,1,linear_plus_step,0.0649789063552439,training_only,training cut between positions 25.98 and 26.02,25.999763257575758,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,pca_1,1,constant,0.09044420140329737,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,pca_1,1,linear,0.08090529781059524,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,pca_1,1,smooth,0.09891373856058802,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,pca_1,1,step,0.07946589535971246,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,pca_1,1,linear_plus_step,0.09017163471655594,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,pca_3,3,constant,0.21230065868652165,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,pca_3,3,linear,0.20024480105753065,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,pca_3,3,smooth,0.2270498874748869,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,pca_3,3,step,0.19408683490509399,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,pca_3,3,linear_plus_step,0.21226485826483307,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,pca_5,5,constant,0.3097348491720732,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,pca_5,5,linear,0.294287279047439,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,pca_5,5,smooth,0.35926624440475613,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,pca_5,5,step,0.28849355366928375,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,pca_5,5,linear_plus_step,0.30809762425446774,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,pca_10,10,constant,0.5374224054385557,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,pca_10,10,linear,0.5262073120356612,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,pca_10,10,smooth,0.5948781032772739,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,pca_10,10,step,0.5158210296327698,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,262,7012
+wikimedia_matched,shape_stroke_normalized,1-9,pca_10,10,linear_plus_step,0.5397320278050219,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,262,7012
+wikimedia_matched,stroke_width,10-18,full_vector,1,constant,0.07341142060117946,training_only,,,255,7854
+wikimedia_matched,stroke_width,10-18,full_vector,1,linear,0.04775176063007948,training_only,,,255,7854
+wikimedia_matched,stroke_width,10-18,full_vector,1,smooth,0.045129093474352386,training_only,,,255,7854
+wikimedia_matched,stroke_width,10-18,full_vector,1,step,0.04644646963653625,training_only,,29.03333333333333,255,7854
+wikimedia_matched,stroke_width,10-18,full_vector,1,linear_plus_step,0.04568086587781444,training_only,,29.03333333333333,255,7854
+wikimedia_matched,shape_raw,10-18,full_vector,71,constant,2.65992528773695,training_only,,,255,7854
+wikimedia_matched,shape_raw,10-18,full_vector,71,linear,2.6392062369588745,training_only,,,255,7854
+wikimedia_matched,shape_raw,10-18,full_vector,71,smooth,2.643827665420259,training_only,,,255,7854
+wikimedia_matched,shape_raw,10-18,full_vector,71,step,2.6381912301844483,training_only,,25.999763257575758,255,7854
+wikimedia_matched,shape_raw,10-18,full_vector,71,linear_plus_step,2.6421424252096317,training_only,,45.81481481481482,255,7854
+wikimedia_matched,shape_raw,10-18,projected_axis,1,constant,0.08276602490355471,training_only,training cut between positions 25.98 and 26.02,,255,7854
+wikimedia_matched,shape_raw,10-18,projected_axis,1,linear,0.05755280773149494,training_only,training cut between positions 25.98 and 26.02,,255,7854
+wikimedia_matched,shape_raw,10-18,projected_axis,1,smooth,0.06393812704366147,training_only,training cut between positions 25.98 and 26.02,,255,7854
+wikimedia_matched,shape_raw,10-18,projected_axis,1,step,0.061031967351052915,training_only,training cut between positions 25.98 and 26.02,25.999763257575758,255,7854
+wikimedia_matched,shape_raw,10-18,projected_axis,1,linear_plus_step,0.05961149866555823,training_only,training cut between positions 25.98 and 26.02,45.81481481481482,255,7854
+wikimedia_matched,shape_raw,10-18,pca_1,1,constant,0.09128499486748676,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_raw,10-18,pca_1,1,linear,0.07209920732236993,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_raw,10-18,pca_1,1,smooth,0.07714097320544258,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_raw,10-18,pca_1,1,step,0.06999340657527593,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,255,7854
+wikimedia_matched,shape_raw,10-18,pca_1,1,linear_plus_step,0.07470548279314065,training_only,unwhitened PCA on training line means of the (whitened) fold representation,45.81481481481482,255,7854
+wikimedia_matched,shape_raw,10-18,pca_3,3,constant,0.21993758869604552,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_raw,10-18,pca_3,3,linear,0.19653052310375113,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_raw,10-18,pca_3,3,smooth,0.20290678952041785,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_raw,10-18,pca_3,3,step,0.19818697121622908,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,255,7854
+wikimedia_matched,shape_raw,10-18,pca_3,3,linear_plus_step,0.1978515762423321,training_only,unwhitened PCA on training line means of the (whitened) fold representation,45.81481481481482,255,7854
+wikimedia_matched,shape_raw,10-18,pca_5,5,constant,0.31862593065782957,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_raw,10-18,pca_5,5,linear,0.2960878478036931,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_raw,10-18,pca_5,5,smooth,0.30665555697783753,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_raw,10-18,pca_5,5,step,0.2969778077286979,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,255,7854
+wikimedia_matched,shape_raw,10-18,pca_5,5,linear_plus_step,0.29676433419126735,training_only,unwhitened PCA on training line means of the (whitened) fold representation,45.81481481481482,255,7854
+wikimedia_matched,shape_raw,10-18,pca_10,10,constant,0.5170246255465752,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_raw,10-18,pca_10,10,linear,0.4939901657869376,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_raw,10-18,pca_10,10,smooth,0.502370294760912,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_raw,10-18,pca_10,10,step,0.4952345241444858,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,255,7854
+wikimedia_matched,shape_raw,10-18,pca_10,10,linear_plus_step,0.49714087858335204,training_only,unwhitened PCA on training line means of the (whitened) fold representation,45.81481481481482,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,full_vector,37,constant,1.3698956501728592,training_only,,,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,full_vector,37,linear,1.3727914096954454,training_only,,,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,full_vector,37,smooth,1.3816585566332775,training_only,,,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,full_vector,37,step,1.3748750156993772,training_only,,25.999763257575758,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,full_vector,37,linear_plus_step,1.3913000714782302,training_only,,20.066666666666666,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,projected_axis,1,constant,0.044662443513681614,training_only,training cut between positions 25.98 and 26.02,,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,projected_axis,1,linear,0.04452865917795702,training_only,training cut between positions 25.98 and 26.02,,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,projected_axis,1,smooth,0.05000260369647033,training_only,training cut between positions 25.98 and 26.02,,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,projected_axis,1,step,0.049641809040199755,training_only,training cut between positions 25.98 and 26.02,25.999763257575758,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,projected_axis,1,linear_plus_step,0.049194458530123275,training_only,training cut between positions 25.98 and 26.02,20.066666666666666,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,pca_1,1,constant,0.05860572567101104,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,pca_1,1,linear,0.06408099145763362,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,pca_1,1,smooth,0.06884637961017175,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,pca_1,1,step,0.06721628569360287,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,pca_1,1,linear_plus_step,0.0654014967808193,training_only,unwhitened PCA on training line means of the (whitened) fold representation,20.066666666666666,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,pca_3,3,constant,0.1669773065698339,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,pca_3,3,linear,0.16955697591761854,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,pca_3,3,smooth,0.17713709454316462,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,pca_3,3,step,0.17122572904619404,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,pca_3,3,linear_plus_step,0.17862614968266308,training_only,unwhitened PCA on training line means of the (whitened) fold representation,20.066666666666666,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,pca_5,5,constant,0.2493886803030277,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,pca_5,5,linear,0.24822850001912844,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,pca_5,5,smooth,0.2549132882015794,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,pca_5,5,step,0.24854469926057418,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,pca_5,5,linear_plus_step,0.25902611089030464,training_only,unwhitened PCA on training line means of the (whitened) fold representation,20.066666666666666,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,pca_10,10,constant,0.43456631864385226,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,pca_10,10,linear,0.4356761170502547,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,pca_10,10,smooth,0.4437634924997504,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,pca_10,10,step,0.4355573244302236,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,255,7854
+wikimedia_matched,shape_stroke_normalized,10-18,pca_10,10,linear_plus_step,0.4490515611104378,training_only,unwhitened PCA on training line means of the (whitened) fold representation,20.066666666666666,255,7854
+wikimedia_matched,stroke_width,19-27,full_vector,1,constant,0.053999204992315,training_only,,,283,7714
+wikimedia_matched,stroke_width,19-27,full_vector,1,linear,0.04873031164991459,training_only,,,283,7714
+wikimedia_matched,stroke_width,19-27,full_vector,1,smooth,0.04656136610618018,training_only,,,283,7714
+wikimedia_matched,stroke_width,19-27,full_vector,1,step,0.050395469114050975,training_only,,29.03333333333333,283,7714
+wikimedia_matched,stroke_width,19-27,full_vector,1,linear_plus_step,0.0478179325448381,training_only,,29.03333333333333,283,7714
+wikimedia_matched,shape_raw,19-27,full_vector,71,constant,2.8575006006347583,training_only,,,283,7714
+wikimedia_matched,shape_raw,19-27,full_vector,71,linear,2.842771889181115,training_only,,,283,7714
+wikimedia_matched,shape_raw,19-27,full_vector,71,smooth,2.865548726678616,training_only,,,283,7714
+wikimedia_matched,shape_raw,19-27,full_vector,71,step,2.917162882753907,training_only,,17.96969696969697,283,7714
+wikimedia_matched,shape_raw,19-27,full_vector,71,linear_plus_step,2.837402014004292,training_only,,45.407407407407405,283,7714
+wikimedia_matched,shape_raw,19-27,projected_axis,1,constant,0.06847605968303366,training_only,training cut between positions 17.95 and 17.98,,283,7714
+wikimedia_matched,shape_raw,19-27,projected_axis,1,linear,0.05527263833213902,training_only,training cut between positions 17.95 and 17.98,,283,7714
+wikimedia_matched,shape_raw,19-27,projected_axis,1,smooth,0.06587920344788566,training_only,training cut between positions 17.95 and 17.98,,283,7714
+wikimedia_matched,shape_raw,19-27,projected_axis,1,step,0.12813834180218286,training_only,training cut between positions 17.95 and 17.98,17.96969696969697,283,7714
+wikimedia_matched,shape_raw,19-27,projected_axis,1,linear_plus_step,0.059332405411768936,training_only,training cut between positions 17.95 and 17.98,45.407407407407405,283,7714
+wikimedia_matched,shape_raw,19-27,pca_1,1,constant,0.07073046738262323,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_raw,19-27,pca_1,1,linear,0.06445967784721862,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_raw,19-27,pca_1,1,smooth,0.07955138717750866,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_raw,19-27,pca_1,1,step,0.10609701844229727,training_only,unwhitened PCA on training line means of the (whitened) fold representation,17.96969696969697,283,7714
+wikimedia_matched,shape_raw,19-27,pca_1,1,linear_plus_step,0.06768198463001732,training_only,unwhitened PCA on training line means of the (whitened) fold representation,45.407407407407405,283,7714
+wikimedia_matched,shape_raw,19-27,pca_3,3,constant,0.2071007680507256,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_raw,19-27,pca_3,3,linear,0.19367428790157987,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_raw,19-27,pca_3,3,smooth,0.19759000712029148,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_raw,19-27,pca_3,3,step,0.26285362010660307,training_only,unwhitened PCA on training line means of the (whitened) fold representation,17.96969696969697,283,7714
+wikimedia_matched,shape_raw,19-27,pca_3,3,linear_plus_step,0.1899695981559208,training_only,unwhitened PCA on training line means of the (whitened) fold representation,45.407407407407405,283,7714
+wikimedia_matched,shape_raw,19-27,pca_5,5,constant,0.29666278282751696,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_raw,19-27,pca_5,5,linear,0.28267125746623717,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_raw,19-27,pca_5,5,smooth,0.30420023220783926,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_raw,19-27,pca_5,5,step,0.3538547045951888,training_only,unwhitened PCA on training line means of the (whitened) fold representation,17.96969696969697,283,7714
+wikimedia_matched,shape_raw,19-27,pca_5,5,linear_plus_step,0.27927957886678273,training_only,unwhitened PCA on training line means of the (whitened) fold representation,45.407407407407405,283,7714
+wikimedia_matched,shape_raw,19-27,pca_10,10,constant,0.5161269283851918,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_raw,19-27,pca_10,10,linear,0.501163148376094,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_raw,19-27,pca_10,10,smooth,0.5193221534998049,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_raw,19-27,pca_10,10,step,0.5750807914626895,training_only,unwhitened PCA on training line means of the (whitened) fold representation,17.96969696969697,283,7714
+wikimedia_matched,shape_raw,19-27,pca_10,10,linear_plus_step,0.4966056843763262,training_only,unwhitened PCA on training line means of the (whitened) fold representation,45.407407407407405,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,full_vector,37,constant,1.502543206723454,training_only,,,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,full_vector,37,linear,1.499010310913648,training_only,,,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,full_vector,37,smooth,1.526891254025337,training_only,,,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,full_vector,37,step,1.5058287316745391,training_only,,29.066666666666666,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,full_vector,37,linear_plus_step,1.5448516337845015,training_only,,29.066666666666666,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,projected_axis,1,constant,0.052484783380571214,training_only,training cut between positions 29.05 and 29.08,,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,projected_axis,1,linear,0.04914910849108808,training_only,training cut between positions 29.05 and 29.08,,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,projected_axis,1,smooth,0.05554047296934523,training_only,training cut between positions 29.05 and 29.08,,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,projected_axis,1,step,0.05577030833165608,training_only,training cut between positions 29.05 and 29.08,29.066666666666666,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,projected_axis,1,linear_plus_step,0.06995401531434862,training_only,training cut between positions 29.05 and 29.08,29.066666666666666,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,pca_1,1,constant,0.05725276582912921,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,pca_1,1,linear,0.056204581507345676,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,pca_1,1,smooth,0.06659387273453876,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,pca_1,1,step,0.05618129010985753,training_only,unwhitened PCA on training line means of the (whitened) fold representation,29.066666666666666,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,pca_1,1,linear_plus_step,0.05580559520517356,training_only,unwhitened PCA on training line means of the (whitened) fold representation,29.066666666666666,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,pca_3,3,constant,0.14893347037273022,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,pca_3,3,linear,0.1488810089313207,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,pca_3,3,smooth,0.15799458997246993,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,pca_3,3,step,0.16248436315953718,training_only,unwhitened PCA on training line means of the (whitened) fold representation,29.066666666666666,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,pca_3,3,linear_plus_step,0.19301268779787747,training_only,unwhitened PCA on training line means of the (whitened) fold representation,29.066666666666666,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,pca_5,5,constant,0.2357750936866359,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,pca_5,5,linear,0.23457075103072283,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,pca_5,5,smooth,0.2497883899522154,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,pca_5,5,step,0.2438403567838969,training_only,unwhitened PCA on training line means of the (whitened) fold representation,29.066666666666666,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,pca_5,5,linear_plus_step,0.27325793819158156,training_only,unwhitened PCA on training line means of the (whitened) fold representation,29.066666666666666,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,pca_10,10,constant,0.44239488072261784,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,pca_10,10,linear,0.4391735086137121,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,pca_10,10,smooth,0.45774280033468256,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,pca_10,10,step,0.44548941375907597,training_only,unwhitened PCA on training line means of the (whitened) fold representation,29.066666666666666,283,7714
+wikimedia_matched,shape_stroke_normalized,19-27,pca_10,10,linear_plus_step,0.4890454228337013,training_only,unwhitened PCA on training line means of the (whitened) fold representation,29.066666666666666,283,7714
+wikimedia_matched,stroke_width,28-36,full_vector,1,constant,0.06443626904725566,training_only,,,265,8323
+wikimedia_matched,stroke_width,28-36,full_vector,1,linear,0.057308867157481916,training_only,,,265,8323
+wikimedia_matched,stroke_width,28-36,full_vector,1,smooth,0.05817195282602384,training_only,,,265,8323
+wikimedia_matched,stroke_width,28-36,full_vector,1,step,0.05670986516501512,training_only,,26.727272727272727,265,8323
+wikimedia_matched,stroke_width,28-36,full_vector,1,linear_plus_step,0.05854220551532563,training_only,,8.466666666666665,265,8323
+wikimedia_matched,shape_raw,28-36,full_vector,71,constant,2.50145099196053,training_only,,,265,8323
+wikimedia_matched,shape_raw,28-36,full_vector,71,linear,2.479627510803436,training_only,,,265,8323
+wikimedia_matched,shape_raw,28-36,full_vector,71,smooth,2.4949555175737945,training_only,,,265,8323
+wikimedia_matched,shape_raw,28-36,full_vector,71,step,2.46239382078754,training_only,,26.81818181818182,265,8323
+wikimedia_matched,shape_raw,28-36,full_vector,71,linear_plus_step,2.480988896585025,training_only,,45.44444444444444,265,8323
+wikimedia_matched,shape_raw,28-36,projected_axis,1,constant,0.08818228180575298,training_only,training cut between positions 26.80 and 26.83,,265,8323
+wikimedia_matched,shape_raw,28-36,projected_axis,1,linear,0.06644604024715532,training_only,training cut between positions 26.80 and 26.83,,265,8323
+wikimedia_matched,shape_raw,28-36,projected_axis,1,smooth,0.055665391436011305,training_only,training cut between positions 26.80 and 26.83,,265,8323
+wikimedia_matched,shape_raw,28-36,projected_axis,1,step,0.04912511063276338,training_only,training cut between positions 26.80 and 26.83,26.81818181818182,265,8323
+wikimedia_matched,shape_raw,28-36,projected_axis,1,linear_plus_step,0.06504476636622732,training_only,training cut between positions 26.80 and 26.83,45.44444444444444,265,8323
+wikimedia_matched,shape_raw,28-36,pca_1,1,constant,0.09499797225199519,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_raw,28-36,pca_1,1,linear,0.08084164107793797,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_raw,28-36,pca_1,1,smooth,0.06290732391288575,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_raw,28-36,pca_1,1,step,0.06515460983614516,training_only,unwhitened PCA on training line means of the (whitened) fold representation,26.81818181818182,265,8323
+wikimedia_matched,shape_raw,28-36,pca_1,1,linear_plus_step,0.06700926658845917,training_only,unwhitened PCA on training line means of the (whitened) fold representation,45.44444444444444,265,8323
+wikimedia_matched,shape_raw,28-36,pca_3,3,constant,0.22062911567582125,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_raw,28-36,pca_3,3,linear,0.20088157295363732,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_raw,28-36,pca_3,3,smooth,0.21834922553798672,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_raw,28-36,pca_3,3,step,0.18659333985682736,training_only,unwhitened PCA on training line means of the (whitened) fold representation,26.81818181818182,265,8323
+wikimedia_matched,shape_raw,28-36,pca_3,3,linear_plus_step,0.2076374571097175,training_only,unwhitened PCA on training line means of the (whitened) fold representation,45.44444444444444,265,8323
+wikimedia_matched,shape_raw,28-36,pca_5,5,constant,0.30934881556398236,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_raw,28-36,pca_5,5,linear,0.28939320157396664,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_raw,28-36,pca_5,5,smooth,0.3048580893724477,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_raw,28-36,pca_5,5,step,0.27445564436339037,training_only,unwhitened PCA on training line means of the (whitened) fold representation,26.81818181818182,265,8323
+wikimedia_matched,shape_raw,28-36,pca_5,5,linear_plus_step,0.2945368250828863,training_only,unwhitened PCA on training line means of the (whitened) fold representation,45.44444444444444,265,8323
+wikimedia_matched,shape_raw,28-36,pca_10,10,constant,0.4974510468801635,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_raw,28-36,pca_10,10,linear,0.476038063892875,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_raw,28-36,pca_10,10,smooth,0.49142931953910785,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_raw,28-36,pca_10,10,step,0.4609700248777866,training_only,unwhitened PCA on training line means of the (whitened) fold representation,26.81818181818182,265,8323
+wikimedia_matched,shape_raw,28-36,pca_10,10,linear_plus_step,0.4799314945347353,training_only,unwhitened PCA on training line means of the (whitened) fold representation,45.44444444444444,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,full_vector,37,constant,1.3255500629629302,training_only,,,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,full_vector,37,linear,1.3185405831786132,training_only,,,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,full_vector,37,smooth,1.3177344027603273,training_only,,,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,full_vector,37,step,1.3084275759331097,training_only,,25.999763257575758,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,full_vector,37,linear_plus_step,1.3253682739303114,training_only,,17.303030303030305,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,projected_axis,1,constant,0.05345158326317372,training_only,training cut between positions 25.98 and 26.02,,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,projected_axis,1,linear,0.045874776582878814,training_only,training cut between positions 25.98 and 26.02,,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,projected_axis,1,smooth,0.039331970683834816,training_only,training cut between positions 25.98 and 26.02,,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,projected_axis,1,step,0.036329096233353515,training_only,training cut between positions 25.98 and 26.02,25.999763257575758,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,projected_axis,1,linear_plus_step,0.050473287270111654,training_only,training cut between positions 25.98 and 26.02,17.303030303030305,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,pca_1,1,constant,0.05376085219448843,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,pca_1,1,linear,0.05160759115375446,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,pca_1,1,smooth,0.0502063457040835,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,pca_1,1,step,0.049882608271783334,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,pca_1,1,linear_plus_step,0.05150654800820403,training_only,unwhitened PCA on training line means of the (whitened) fold representation,17.303030303030305,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,pca_3,3,constant,0.14911265775719654,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,pca_3,3,linear,0.14541682019658433,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,pca_3,3,smooth,0.14236498196073694,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,pca_3,3,step,0.14134430712585824,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,pca_3,3,linear_plus_step,0.14353337988289533,training_only,unwhitened PCA on training line means of the (whitened) fold representation,17.303030303030305,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,pca_5,5,constant,0.22593156182277346,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,pca_5,5,linear,0.21961575592747,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,pca_5,5,smooth,0.21833148326049015,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,pca_5,5,step,0.21053207192514847,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,pca_5,5,linear_plus_step,0.22219992938183658,training_only,unwhitened PCA on training line means of the (whitened) fold representation,17.303030303030305,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,pca_10,10,constant,0.4150119277863397,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,pca_10,10,linear,0.40790580946180444,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,pca_10,10,smooth,0.4062352340687256,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,pca_10,10,step,0.3985310669244217,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,265,8323
+wikimedia_matched,shape_stroke_normalized,28-36,pca_10,10,linear_plus_step,0.41047492062338076,training_only,unwhitened PCA on training line means of the (whitened) fold representation,17.303030303030305,265,8323
+wikimedia_matched,stroke_width,37-45,full_vector,1,constant,0.05554941681327918,training_only,,,263,7823
+wikimedia_matched,stroke_width,37-45,full_vector,1,linear,0.04411398409085283,training_only,,,263,7823
+wikimedia_matched,stroke_width,37-45,full_vector,1,smooth,0.04570079815902803,training_only,,,263,7823
+wikimedia_matched,stroke_width,37-45,full_vector,1,step,0.045681096096285644,training_only,,29.03333333333333,263,7823
+wikimedia_matched,stroke_width,37-45,full_vector,1,linear_plus_step,0.045389220253448374,training_only,,29.03333333333333,263,7823
+wikimedia_matched,shape_raw,37-45,full_vector,71,constant,2.5276699701647902,training_only,,,263,7823
+wikimedia_matched,shape_raw,37-45,full_vector,71,linear,2.504587949099045,training_only,,,263,7823
+wikimedia_matched,shape_raw,37-45,full_vector,71,smooth,2.516505493984652,training_only,,,263,7823
+wikimedia_matched,shape_raw,37-45,full_vector,71,step,2.5161107445260957,training_only,,29.0002688172043,263,7823
+wikimedia_matched,shape_raw,37-45,full_vector,71,linear_plus_step,2.627336027366196,training_only,,35.96428571428571,263,7823
+wikimedia_matched,shape_raw,37-45,projected_axis,1,constant,0.06683423736632556,training_only,training cut between positions 28.98 and 29.02,,263,7823
+wikimedia_matched,shape_raw,37-45,projected_axis,1,linear,0.04942705685162174,training_only,training cut between positions 28.98 and 29.02,,263,7823
+wikimedia_matched,shape_raw,37-45,projected_axis,1,smooth,0.05503805597812257,training_only,training cut between positions 28.98 and 29.02,,263,7823
+wikimedia_matched,shape_raw,37-45,projected_axis,1,step,0.05527501172763129,training_only,training cut between positions 28.98 and 29.02,29.0002688172043,263,7823
+wikimedia_matched,shape_raw,37-45,projected_axis,1,linear_plus_step,0.04971401132770575,training_only,training cut between positions 28.98 and 29.02,35.96428571428571,263,7823
+wikimedia_matched,shape_raw,37-45,pca_1,1,constant,0.0864539146994339,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_raw,37-45,pca_1,1,linear,0.052417006007101564,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_raw,37-45,pca_1,1,smooth,0.04397960746455946,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_raw,37-45,pca_1,1,step,0.04498085436284031,training_only,unwhitened PCA on training line means of the (whitened) fold representation,29.0002688172043,263,7823
+wikimedia_matched,shape_raw,37-45,pca_1,1,linear_plus_step,0.08392942924387539,training_only,unwhitened PCA on training line means of the (whitened) fold representation,35.96428571428571,263,7823
+wikimedia_matched,shape_raw,37-45,pca_3,3,constant,0.19504830219545005,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_raw,37-45,pca_3,3,linear,0.17851354812526646,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_raw,37-45,pca_3,3,smooth,0.18364988607683708,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_raw,37-45,pca_3,3,step,0.19164701206935852,training_only,unwhitened PCA on training line means of the (whitened) fold representation,29.0002688172043,263,7823
+wikimedia_matched,shape_raw,37-45,pca_3,3,linear_plus_step,0.2772132796905212,training_only,unwhitened PCA on training line means of the (whitened) fold representation,35.96428571428571,263,7823
+wikimedia_matched,shape_raw,37-45,pca_5,5,constant,0.2831649326174016,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_raw,37-45,pca_5,5,linear,0.262300300523037,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_raw,37-45,pca_5,5,smooth,0.2719289659250821,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_raw,37-45,pca_5,5,step,0.2751497085520633,training_only,unwhitened PCA on training line means of the (whitened) fold representation,29.0002688172043,263,7823
+wikimedia_matched,shape_raw,37-45,pca_5,5,linear_plus_step,0.3654080314005641,training_only,unwhitened PCA on training line means of the (whitened) fold representation,35.96428571428571,263,7823
+wikimedia_matched,shape_raw,37-45,pca_10,10,constant,0.4631652871087679,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_raw,37-45,pca_10,10,linear,0.44379507693197384,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_raw,37-45,pca_10,10,smooth,0.4524237109118129,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_raw,37-45,pca_10,10,step,0.454856649208075,training_only,unwhitened PCA on training line means of the (whitened) fold representation,29.0002688172043,263,7823
+wikimedia_matched,shape_raw,37-45,pca_10,10,linear_plus_step,0.5494853947167646,training_only,unwhitened PCA on training line means of the (whitened) fold representation,35.96428571428571,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,full_vector,37,constant,1.2301597119901835,training_only,,,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,full_vector,37,linear,1.219783754040455,training_only,,,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,full_vector,37,smooth,1.2241382887303187,training_only,,,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,full_vector,37,step,1.2189733361282142,training_only,,26.151515151515152,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,full_vector,37,linear_plus_step,1.2203416737124637,training_only,,20.066666666666666,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,projected_axis,1,constant,0.04504757332746355,training_only,training cut between positions 26.14 and 26.17,,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,projected_axis,1,linear,0.03549208422553973,training_only,training cut between positions 26.14 and 26.17,,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,projected_axis,1,smooth,0.0338270940795917,training_only,training cut between positions 26.14 and 26.17,,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,projected_axis,1,step,0.03386119746549427,training_only,training cut between positions 26.14 and 26.17,26.151515151515152,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,projected_axis,1,linear_plus_step,0.03494143573843937,training_only,training cut between positions 26.14 and 26.17,20.066666666666666,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,pca_1,1,constant,0.04078369590126189,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,pca_1,1,linear,0.03865370217236786,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,pca_1,1,smooth,0.03907217290256779,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,pca_1,1,step,0.038097342623109785,training_only,unwhitened PCA on training line means of the (whitened) fold representation,26.151515151515152,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,pca_1,1,linear_plus_step,0.03866153880425805,training_only,unwhitened PCA on training line means of the (whitened) fold representation,20.066666666666666,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,pca_3,3,constant,0.1151259377920006,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,pca_3,3,linear,0.11036946237258276,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,pca_3,3,smooth,0.11431641516695874,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,pca_3,3,step,0.11079616877092703,training_only,unwhitened PCA on training line means of the (whitened) fold representation,26.151515151515152,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,pca_3,3,linear_plus_step,0.11103367953714394,training_only,unwhitened PCA on training line means of the (whitened) fold representation,20.066666666666666,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,pca_5,5,constant,0.18363688882287338,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,pca_5,5,linear,0.1772144642145304,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,pca_5,5,smooth,0.18095759340201176,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,pca_5,5,step,0.17696149355274318,training_only,unwhitened PCA on training line means of the (whitened) fold representation,26.151515151515152,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,pca_5,5,linear_plus_step,0.17755734498981965,training_only,unwhitened PCA on training line means of the (whitened) fold representation,20.066666666666666,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,pca_10,10,constant,0.34963010549913065,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,pca_10,10,linear,0.33952537217568823,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,pca_10,10,smooth,0.3440205988065878,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,pca_10,10,step,0.3395101018438843,training_only,unwhitened PCA on training line means of the (whitened) fold representation,26.151515151515152,263,7823
+wikimedia_matched,shape_stroke_normalized,37-45,pca_10,10,linear_plus_step,0.33985890929019597,training_only,unwhitened PCA on training line means of the (whitened) fold representation,20.066666666666666,263,7823
+wikimedia_matched,stroke_width,47-54,full_vector,1,constant,0.08109940486540149,training_only,,,220,6931
+wikimedia_matched,stroke_width,47-54,full_vector,1,linear,0.047510264314733174,training_only,,,220,6931
+wikimedia_matched,stroke_width,47-54,full_vector,1,smooth,0.051721062340892736,training_only,,,220,6931
+wikimedia_matched,stroke_width,47-54,full_vector,1,step,0.05339161820966881,training_only,,26.727272727272727,220,6931
+wikimedia_matched,stroke_width,47-54,full_vector,1,linear_plus_step,0.04882149963454584,training_only,,29.03333333333333,220,6931
+wikimedia_matched,shape_raw,47-54,full_vector,71,constant,2.460435547317053,training_only,,,220,6931
+wikimedia_matched,shape_raw,47-54,full_vector,71,linear,2.584874726893911,training_only,,,220,6931
+wikimedia_matched,shape_raw,47-54,full_vector,71,smooth,2.7215111671368533,training_only,,,220,6931
+wikimedia_matched,shape_raw,47-54,full_vector,71,step,2.468091162552618,training_only,,25.999763257575758,220,6931
+wikimedia_matched,shape_raw,47-54,full_vector,71,linear_plus_step,2.6060328954100913,training_only,,29.0002688172043,220,6931
+wikimedia_matched,shape_raw,47-54,projected_axis,1,constant,0.057326874339087015,training_only,training cut between positions 25.98 and 26.02,,220,6931
+wikimedia_matched,shape_raw,47-54,projected_axis,1,linear,0.14884132264434993,training_only,training cut between positions 25.98 and 26.02,,220,6931
+wikimedia_matched,shape_raw,47-54,projected_axis,1,smooth,0.08273916485766696,training_only,training cut between positions 25.98 and 26.02,,220,6931
+wikimedia_matched,shape_raw,47-54,projected_axis,1,step,0.06498248957465158,training_only,training cut between positions 25.98 and 26.02,25.999763257575758,220,6931
+wikimedia_matched,shape_raw,47-54,projected_axis,1,linear_plus_step,0.11500987025276009,training_only,training cut between positions 25.98 and 26.02,29.0002688172043,220,6931
+wikimedia_matched,shape_raw,47-54,pca_1,1,constant,0.06967768513561956,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_raw,47-54,pca_1,1,linear,0.1677817641805218,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_raw,47-54,pca_1,1,smooth,0.12559835777254083,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_raw,47-54,pca_1,1,step,0.08236450855640665,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,220,6931
+wikimedia_matched,shape_raw,47-54,pca_1,1,linear_plus_step,0.13762329368110268,training_only,unwhitened PCA on training line means of the (whitened) fold representation,29.0002688172043,220,6931
+wikimedia_matched,shape_raw,47-54,pca_3,3,constant,0.19025777586363585,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_raw,47-54,pca_3,3,linear,0.30930128014421054,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_raw,47-54,pca_3,3,smooth,0.3666835187633559,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_raw,47-54,pca_3,3,step,0.20209511540058195,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,220,6931
+wikimedia_matched,shape_raw,47-54,pca_3,3,linear_plus_step,0.3151825925726379,training_only,unwhitened PCA on training line means of the (whitened) fold representation,29.0002688172043,220,6931
+wikimedia_matched,shape_raw,47-54,pca_5,5,constant,0.26655405804430116,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_raw,47-54,pca_5,5,linear,0.3883352965425462,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_raw,47-54,pca_5,5,smooth,0.5030312291025303,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_raw,47-54,pca_5,5,step,0.2790196464560381,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,220,6931
+wikimedia_matched,shape_raw,47-54,pca_5,5,linear_plus_step,0.3936039266071372,training_only,unwhitened PCA on training line means of the (whitened) fold representation,29.0002688172043,220,6931
+wikimedia_matched,shape_raw,47-54,pca_10,10,constant,0.4519472999789595,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_raw,47-54,pca_10,10,linear,0.5700905505802326,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_raw,47-54,pca_10,10,smooth,0.6690663191724205,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_raw,47-54,pca_10,10,step,0.4566276559704482,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,220,6931
+wikimedia_matched,shape_raw,47-54,pca_10,10,linear_plus_step,0.5879293011507121,training_only,unwhitened PCA on training line means of the (whitened) fold representation,29.0002688172043,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,full_vector,37,constant,1.2507794399682026,training_only,,,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,full_vector,37,linear,1.29916648660046,training_only,,,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,full_vector,37,smooth,1.3017749407710966,training_only,,,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,full_vector,37,step,1.2613176811388178,training_only,,25.999763257575758,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,full_vector,37,linear_plus_step,1.2962302216121808,training_only,,28.935483870967744,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,projected_axis,1,constant,0.03336827822317,training_only,training cut between positions 25.98 and 26.02,,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,projected_axis,1,linear,0.07762382162857047,training_only,training cut between positions 25.98 and 26.02,,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,projected_axis,1,smooth,0.03589197858828168,training_only,training cut between positions 25.98 and 26.02,,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,projected_axis,1,step,0.04390651939378535,training_only,training cut between positions 25.98 and 26.02,25.999763257575758,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,projected_axis,1,linear_plus_step,0.06086791456865661,training_only,training cut between positions 25.98 and 26.02,28.935483870967744,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,pca_1,1,constant,0.04344083088315042,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,pca_1,1,linear,0.08559158850378235,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,pca_1,1,smooth,0.05802197758967476,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,pca_1,1,step,0.053364191421699056,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,pca_1,1,linear_plus_step,0.0785541296433696,training_only,unwhitened PCA on training line means of the (whitened) fold representation,28.935483870967744,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,pca_3,3,constant,0.12862945161625203,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,pca_3,3,linear,0.1786594561474068,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,pca_3,3,smooth,0.15232911050636214,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,pca_3,3,step,0.14033861837404865,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,pca_3,3,linear_plus_step,0.17456481648330002,training_only,unwhitened PCA on training line means of the (whitened) fold representation,28.935483870967744,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,pca_5,5,constant,0.19739443611225435,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,pca_5,5,linear,0.2466372812405631,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,pca_5,5,smooth,0.2232693474382214,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,pca_5,5,step,0.20841501470925278,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,pca_5,5,linear_plus_step,0.2431078209109126,training_only,unwhitened PCA on training line means of the (whitened) fold representation,28.935483870967744,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,pca_10,10,constant,0.3754162003250327,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,pca_10,10,linear,0.42173546742607876,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,pca_10,10,smooth,0.4110756449689547,training_only,unwhitened PCA on training line means of the (whitened) fold representation,,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,pca_10,10,step,0.3849540309860862,training_only,unwhitened PCA on training line means of the (whitened) fold representation,25.999763257575758,220,6931
+wikimedia_matched,shape_stroke_normalized,47-54,pca_10,10,linear_plus_step,0.4183651797005905,training_only,unwhitened PCA on training line means of the (whitened) fold representation,28.935483870967744,220,6931
+zenodo_cleaned,stroke_width,1-9,full_vector,1,constant,0.08695567123408686,training_only,,,254,6259
+zenodo_cleaned,stroke_width,1-9,full_vector,1,linear,0.08594109546172093,training_only,,,254,6259
+zenodo_cleaned,stroke_width,1-9,full_vector,1,smooth,0.06693934438630146,training_only,,,254,6259
+zenodo_cleaned,stroke_width,1-9,full_vector,1,step,0.06840635398694406,training_only,,29.6,254,6259
+zenodo_cleaned,stroke_width,1-9,full_vector,1,linear_plus_step,0.06658872585508133,training_only,,29.6,254,6259
+zenodo_cleaned,shape_raw,1-9,full_vector,75,constant,3.478507038902048,global_representation_leakage,,,254,6259
+zenodo_cleaned,shape_raw,1-9,full_vector,75,linear,3.511683602779881,global_representation_leakage,,,254,6259
+zenodo_cleaned,shape_raw,1-9,full_vector,75,smooth,3.731949501891157,global_representation_leakage,,,254,6259
+zenodo_cleaned,shape_raw,1-9,full_vector,75,step,3.4547443453899267,global_representation_leakage,,29.46666666666667,254,6259
+zenodo_cleaned,shape_raw,1-9,full_vector,75,linear_plus_step,3.519236790752359,global_representation_leakage,,29.46666666666667,254,6259
+zenodo_cleaned,shape_raw,1-9,projected_axis,1,constant,0.0887863162331739,global_representation_leakage,training cut between positions 29.45 and 29.48,,254,6259
+zenodo_cleaned,shape_raw,1-9,projected_axis,1,linear,0.0992390020231802,global_representation_leakage,training cut between positions 29.45 and 29.48,,254,6259
+zenodo_cleaned,shape_raw,1-9,projected_axis,1,smooth,0.060512433955708496,global_representation_leakage,training cut between positions 29.45 and 29.48,,254,6259
+zenodo_cleaned,shape_raw,1-9,projected_axis,1,step,0.06502362272105229,global_representation_leakage,training cut between positions 29.45 and 29.48,29.46666666666667,254,6259
+zenodo_cleaned,shape_raw,1-9,projected_axis,1,linear_plus_step,0.06004128110517801,global_representation_leakage,training cut between positions 29.45 and 29.48,29.46666666666667,254,6259
+zenodo_cleaned,shape_raw,1-9,pca_1,1,constant,0.10115512264548021,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_raw,1-9,pca_1,1,linear,0.08789612429550234,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_raw,1-9,pca_1,1,smooth,0.10793791250367099,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_raw,1-9,pca_1,1,step,0.08734296497433708,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,254,6259
+zenodo_cleaned,shape_raw,1-9,pca_1,1,linear_plus_step,0.09374840773403728,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,254,6259
+zenodo_cleaned,shape_raw,1-9,pca_3,3,constant,0.26165188567872566,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_raw,1-9,pca_3,3,linear,0.27673622768973966,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_raw,1-9,pca_3,3,smooth,0.38032944616205566,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_raw,1-9,pca_3,3,step,0.23635905906805685,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,254,6259
+zenodo_cleaned,shape_raw,1-9,pca_3,3,linear_plus_step,0.26433988916944084,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,254,6259
+zenodo_cleaned,shape_raw,1-9,pca_5,5,constant,0.3806641914502798,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_raw,1-9,pca_5,5,linear,0.41261176555704565,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_raw,1-9,pca_5,5,smooth,0.5063893844042016,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_raw,1-9,pca_5,5,step,0.3574284353701894,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,254,6259
+zenodo_cleaned,shape_raw,1-9,pca_5,5,linear_plus_step,0.41590109610095205,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,254,6259
+zenodo_cleaned,shape_raw,1-9,pca_10,10,constant,0.6145134161077985,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_raw,1-9,pca_10,10,linear,0.6399807214015346,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_raw,1-9,pca_10,10,smooth,0.8100462565675768,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_raw,1-9,pca_10,10,step,0.5896972029728954,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,254,6259
+zenodo_cleaned,shape_raw,1-9,pca_10,10,linear_plus_step,0.6402530009658749,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,full_vector,36,constant,1.6737335307241674,global_representation_leakage,,,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,full_vector,36,linear,1.6680385632028991,global_representation_leakage,,,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,full_vector,36,smooth,1.762081458561352,global_representation_leakage,,,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,full_vector,36,step,1.6544369537702321,global_representation_leakage,,29.566666666666666,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,full_vector,36,linear_plus_step,1.6763071612054947,global_representation_leakage,,29.0002688172043,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,projected_axis,1,constant,0.06450630567574807,global_representation_leakage,training cut between positions 29.55 and 29.58,,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,projected_axis,1,linear,0.05063550836759993,global_representation_leakage,training cut between positions 29.55 and 29.58,,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,projected_axis,1,smooth,0.049277039249915645,global_representation_leakage,training cut between positions 29.55 and 29.58,,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,projected_axis,1,step,0.04520972872181294,global_representation_leakage,training cut between positions 29.55 and 29.58,29.566666666666666,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,projected_axis,1,linear_plus_step,0.04596311415081979,global_representation_leakage,training cut between positions 29.55 and 29.58,29.0002688172043,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,pca_1,1,constant,0.09407763376123791,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,pca_1,1,linear,0.09131929541885371,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,pca_1,1,smooth,0.11960057847428533,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,pca_1,1,step,0.0920406006357707,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.566666666666666,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,pca_1,1,linear_plus_step,0.0947961328532632,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.0002688172043,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,pca_3,3,constant,0.21612222499086395,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,pca_3,3,linear,0.2070036648204688,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,pca_3,3,smooth,0.24741927974909825,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,pca_3,3,step,0.198672201637386,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.566666666666666,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,pca_3,3,linear_plus_step,0.2115157529397312,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.0002688172043,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,pca_5,5,constant,0.3090131662578918,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,pca_5,5,linear,0.30469398379575097,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,pca_5,5,smooth,0.36952288343033374,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,pca_5,5,step,0.29245522737935326,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.566666666666666,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,pca_5,5,linear_plus_step,0.31200527645122006,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.0002688172043,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,pca_10,10,constant,0.5343491275555405,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,pca_10,10,linear,0.5276169146464331,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,pca_10,10,smooth,0.598136485643822,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,pca_10,10,step,0.5153284970174575,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.566666666666666,254,6259
+zenodo_cleaned,shape_stroke_normalized,1-9,pca_10,10,linear_plus_step,0.5367980705917225,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.0002688172043,254,6259
+zenodo_cleaned,stroke_width,10-18,full_vector,1,constant,0.08979165301290122,training_only,,,246,6906
+zenodo_cleaned,stroke_width,10-18,full_vector,1,linear,0.057071959813242326,training_only,,,246,6906
+zenodo_cleaned,stroke_width,10-18,full_vector,1,smooth,0.050420093966695806,training_only,,,246,6906
+zenodo_cleaned,stroke_width,10-18,full_vector,1,step,0.05105272079895032,training_only,,29.6,246,6906
+zenodo_cleaned,stroke_width,10-18,full_vector,1,linear_plus_step,0.051274468467297905,training_only,,29.6,246,6906
+zenodo_cleaned,shape_raw,10-18,full_vector,75,constant,2.99607165067305,global_representation_leakage,,,246,6906
+zenodo_cleaned,shape_raw,10-18,full_vector,75,linear,2.9870518611348933,global_representation_leakage,,,246,6906
+zenodo_cleaned,shape_raw,10-18,full_vector,75,smooth,2.9882483592437334,global_representation_leakage,,,246,6906
+zenodo_cleaned,shape_raw,10-18,full_vector,75,step,2.964875140871755,global_representation_leakage,,29.46666666666667,246,6906
+zenodo_cleaned,shape_raw,10-18,full_vector,75,linear_plus_step,2.9726077440729055,global_representation_leakage,,29.46666666666667,246,6906
+zenodo_cleaned,shape_raw,10-18,projected_axis,1,constant,0.0872436893790151,global_representation_leakage,training cut between positions 29.45 and 29.48,,246,6906
+zenodo_cleaned,shape_raw,10-18,projected_axis,1,linear,0.05797952626193881,global_representation_leakage,training cut between positions 29.45 and 29.48,,246,6906
+zenodo_cleaned,shape_raw,10-18,projected_axis,1,smooth,0.06312820874533731,global_representation_leakage,training cut between positions 29.45 and 29.48,,246,6906
+zenodo_cleaned,shape_raw,10-18,projected_axis,1,step,0.05604717957772006,global_representation_leakage,training cut between positions 29.45 and 29.48,29.46666666666667,246,6906
+zenodo_cleaned,shape_raw,10-18,projected_axis,1,linear_plus_step,0.05553044530968713,global_representation_leakage,training cut between positions 29.45 and 29.48,29.46666666666667,246,6906
+zenodo_cleaned,shape_raw,10-18,pca_1,1,constant,0.0869131749414041,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_raw,10-18,pca_1,1,linear,0.09229776229294913,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_raw,10-18,pca_1,1,smooth,0.10102086468122898,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_raw,10-18,pca_1,1,step,0.09359923998979504,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,246,6906
+zenodo_cleaned,shape_raw,10-18,pca_1,1,linear_plus_step,0.09313625528469648,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,246,6906
+zenodo_cleaned,shape_raw,10-18,pca_3,3,constant,0.25413897910954325,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_raw,10-18,pca_3,3,linear,0.2192560114959207,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_raw,10-18,pca_3,3,smooth,0.22841734888695195,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_raw,10-18,pca_3,3,step,0.2135521089186236,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,246,6906
+zenodo_cleaned,shape_raw,10-18,pca_3,3,linear_plus_step,0.21286712642888603,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,246,6906
+zenodo_cleaned,shape_raw,10-18,pca_5,5,constant,0.3612557392805582,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_raw,10-18,pca_5,5,linear,0.3387478369795115,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_raw,10-18,pca_5,5,smooth,0.3502962358709128,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_raw,10-18,pca_5,5,step,0.33045231422752236,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,246,6906
+zenodo_cleaned,shape_raw,10-18,pca_5,5,linear_plus_step,0.3322900014279463,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,246,6906
+zenodo_cleaned,shape_raw,10-18,pca_10,10,constant,0.5663994903371262,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_raw,10-18,pca_10,10,linear,0.5527042472411012,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_raw,10-18,pca_10,10,smooth,0.5562210165247047,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_raw,10-18,pca_10,10,step,0.5352264175091356,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,246,6906
+zenodo_cleaned,shape_raw,10-18,pca_10,10,linear_plus_step,0.5409619932733182,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,full_vector,36,constant,1.4873758002956203,global_representation_leakage,,,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,full_vector,36,linear,1.4849053054070456,global_representation_leakage,,,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,full_vector,36,smooth,1.4956958929420587,global_representation_leakage,,,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,full_vector,36,step,1.4815435870436282,global_representation_leakage,,29.566666666666666,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,full_vector,36,linear_plus_step,1.4834130401958476,global_representation_leakage,,29.0002688172043,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,projected_axis,1,constant,0.06291429870905807,global_representation_leakage,training cut between positions 29.55 and 29.58,,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,projected_axis,1,linear,0.056027078118706095,global_representation_leakage,training cut between positions 29.55 and 29.58,,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,projected_axis,1,smooth,0.06388814811375434,global_representation_leakage,training cut between positions 29.55 and 29.58,,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,projected_axis,1,step,0.057082085457065924,global_representation_leakage,training cut between positions 29.55 and 29.58,29.566666666666666,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,projected_axis,1,linear_plus_step,0.0574311209430172,global_representation_leakage,training cut between positions 29.55 and 29.58,29.0002688172043,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,pca_1,1,constant,0.08307543051467983,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,pca_1,1,linear,0.08600727590945333,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,pca_1,1,smooth,0.08801004950097768,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,pca_1,1,step,0.08545902175409234,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.566666666666666,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,pca_1,1,linear_plus_step,0.08593620913656459,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.0002688172043,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,pca_3,3,constant,0.19400930588447995,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,pca_3,3,linear,0.18631109541421229,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,pca_3,3,smooth,0.19488500916579501,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,pca_3,3,step,0.18712915633871832,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.566666666666666,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,pca_3,3,linear_plus_step,0.18686553178351353,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.0002688172043,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,pca_5,5,constant,0.26981793036624785,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,pca_5,5,linear,0.2634295869557103,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,pca_5,5,smooth,0.27313751868640945,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,pca_5,5,step,0.262877677978287,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.566666666666666,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,pca_5,5,linear_plus_step,0.2630769798914626,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.0002688172043,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,pca_10,10,constant,0.4620943136357998,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,pca_10,10,linear,0.45697103668851746,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,pca_10,10,smooth,0.4681531194753676,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,pca_10,10,step,0.45641903818269625,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.566666666666666,246,6906
+zenodo_cleaned,shape_stroke_normalized,10-18,pca_10,10,linear_plus_step,0.4569516749112277,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.0002688172043,246,6906
+zenodo_cleaned,stroke_width,19-27,full_vector,1,constant,0.07667541420555163,training_only,,,269,7188
+zenodo_cleaned,stroke_width,19-27,full_vector,1,linear,0.06380793549511243,training_only,,,269,7188
+zenodo_cleaned,stroke_width,19-27,full_vector,1,smooth,0.05629120774125582,training_only,,,269,7188
+zenodo_cleaned,stroke_width,19-27,full_vector,1,step,0.04282687919617301,training_only,,29.6,269,7188
+zenodo_cleaned,stroke_width,19-27,full_vector,1,linear_plus_step,0.042910426566248834,training_only,,29.6,269,7188
+zenodo_cleaned,shape_raw,19-27,full_vector,75,constant,3.2147593883773515,global_representation_leakage,,,269,7188
+zenodo_cleaned,shape_raw,19-27,full_vector,75,linear,3.1997593453928417,global_representation_leakage,,,269,7188
+zenodo_cleaned,shape_raw,19-27,full_vector,75,smooth,3.2160065925854946,global_representation_leakage,,,269,7188
+zenodo_cleaned,shape_raw,19-27,full_vector,75,step,3.1893401259610092,global_representation_leakage,,29.46666666666667,269,7188
+zenodo_cleaned,shape_raw,19-27,full_vector,75,linear_plus_step,3.244712790626957,global_representation_leakage,,29.46666666666667,269,7188
+zenodo_cleaned,shape_raw,19-27,projected_axis,1,constant,0.08555407236829686,global_representation_leakage,training cut between positions 29.45 and 29.48,,269,7188
+zenodo_cleaned,shape_raw,19-27,projected_axis,1,linear,0.06956865125909932,global_representation_leakage,training cut between positions 29.45 and 29.48,,269,7188
+zenodo_cleaned,shape_raw,19-27,projected_axis,1,smooth,0.07424988846955337,global_representation_leakage,training cut between positions 29.45 and 29.48,,269,7188
+zenodo_cleaned,shape_raw,19-27,projected_axis,1,step,0.06013480995195449,global_representation_leakage,training cut between positions 29.45 and 29.48,29.46666666666667,269,7188
+zenodo_cleaned,shape_raw,19-27,projected_axis,1,linear_plus_step,0.06771455803499597,global_representation_leakage,training cut between positions 29.45 and 29.48,29.46666666666667,269,7188
+zenodo_cleaned,shape_raw,19-27,pca_1,1,constant,0.07745075370609074,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_raw,19-27,pca_1,1,linear,0.07573823549912673,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_raw,19-27,pca_1,1,smooth,0.08478039839616594,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_raw,19-27,pca_1,1,step,0.075415420811149,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,269,7188
+zenodo_cleaned,shape_raw,19-27,pca_1,1,linear_plus_step,0.079456196993285,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,269,7188
+zenodo_cleaned,shape_raw,19-27,pca_3,3,constant,0.26378320976390657,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_raw,19-27,pca_3,3,linear,0.2494610307325734,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_raw,19-27,pca_3,3,smooth,0.27269686820250866,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_raw,19-27,pca_3,3,step,0.23683747583432146,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,269,7188
+zenodo_cleaned,shape_raw,19-27,pca_3,3,linear_plus_step,0.2483094912945382,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,269,7188
+zenodo_cleaned,shape_raw,19-27,pca_5,5,constant,0.38319650400458105,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_raw,19-27,pca_5,5,linear,0.3652280663873119,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_raw,19-27,pca_5,5,smooth,0.3881551333925273,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_raw,19-27,pca_5,5,step,0.35245890226316423,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,269,7188
+zenodo_cleaned,shape_raw,19-27,pca_5,5,linear_plus_step,0.4051872374286504,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,269,7188
+zenodo_cleaned,shape_raw,19-27,pca_10,10,constant,0.5985123901756606,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_raw,19-27,pca_10,10,linear,0.5827201966809383,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_raw,19-27,pca_10,10,smooth,0.6014694570905805,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_raw,19-27,pca_10,10,step,0.571016089535111,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,269,7188
+zenodo_cleaned,shape_raw,19-27,pca_10,10,linear_plus_step,0.6250758796606839,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,full_vector,36,constant,1.5437138545143954,global_representation_leakage,,,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,full_vector,36,linear,1.5350498671901696,global_representation_leakage,,,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,full_vector,36,smooth,1.5487311339469685,global_representation_leakage,,,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,full_vector,36,step,1.5355683583212483,global_representation_leakage,,29.066666666666666,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,full_vector,36,linear_plus_step,1.588835512738829,global_representation_leakage,,23.5002688172043,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,projected_axis,1,constant,0.05530947383953254,global_representation_leakage,training cut between positions 29.05 and 29.08,,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,projected_axis,1,linear,0.04756699636293008,global_representation_leakage,training cut between positions 29.05 and 29.08,,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,projected_axis,1,smooth,0.05546752199683105,global_representation_leakage,training cut between positions 29.05 and 29.08,,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,projected_axis,1,step,0.04716397764638569,global_representation_leakage,training cut between positions 29.05 and 29.08,29.066666666666666,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,projected_axis,1,linear_plus_step,0.07774199542679813,global_representation_leakage,training cut between positions 29.05 and 29.08,23.5002688172043,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,pca_1,1,constant,0.07078345017559864,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,pca_1,1,linear,0.0706717171763389,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,pca_1,1,smooth,0.07336544123868238,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,pca_1,1,step,0.07092077771143128,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.066666666666666,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,pca_1,1,linear_plus_step,0.07046740162109688,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,23.5002688172043,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,pca_3,3,constant,0.18152220519939338,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,pca_3,3,linear,0.17464574054476242,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,pca_3,3,smooth,0.17481973076246543,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,pca_3,3,step,0.1763169571411821,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.066666666666666,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,pca_3,3,linear_plus_step,0.21048744844190115,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,23.5002688172043,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,pca_5,5,constant,0.2727345745977047,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,pca_5,5,linear,0.2639836980577401,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,pca_5,5,smooth,0.2724106737685588,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,pca_5,5,step,0.2644266449325187,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.066666666666666,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,pca_5,5,linear_plus_step,0.3036119415461566,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,23.5002688172043,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,pca_10,10,constant,0.48023302944290047,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,pca_10,10,linear,0.4718184216117725,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,pca_10,10,smooth,0.4801496260075131,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,pca_10,10,step,0.47302126972458847,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.066666666666666,269,7188
+zenodo_cleaned,shape_stroke_normalized,19-27,pca_10,10,linear_plus_step,0.513667207588696,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,23.5002688172043,269,7188
+zenodo_cleaned,stroke_width,28-36,full_vector,1,constant,0.11331531766646112,training_only,,,259,7563
+zenodo_cleaned,stroke_width,28-36,full_vector,1,linear,0.09962241363935595,training_only,,,259,7563
+zenodo_cleaned,stroke_width,28-36,full_vector,1,smooth,0.09412387224659731,training_only,,,259,7563
+zenodo_cleaned,stroke_width,28-36,full_vector,1,step,0.09907487522706708,training_only,,26.866666666666667,259,7563
+zenodo_cleaned,stroke_width,28-36,full_vector,1,linear_plus_step,0.10700320208111964,training_only,,26.866666666666667,259,7563
+zenodo_cleaned,shape_raw,28-36,full_vector,75,constant,2.929825027717019,global_representation_leakage,,,259,7563
+zenodo_cleaned,shape_raw,28-36,full_vector,75,linear,2.907121972200903,global_representation_leakage,,,259,7563
+zenodo_cleaned,shape_raw,28-36,full_vector,75,smooth,2.92520997693387,global_representation_leakage,,,259,7563
+zenodo_cleaned,shape_raw,28-36,full_vector,75,step,2.8974665261898664,global_representation_leakage,,26.8,259,7563
+zenodo_cleaned,shape_raw,28-36,full_vector,75,linear_plus_step,2.9140854779277845,global_representation_leakage,,9.0,259,7563
+zenodo_cleaned,shape_raw,28-36,projected_axis,1,constant,0.11794632002753407,global_representation_leakage,training cut between positions 26.78 and 26.82,,259,7563
+zenodo_cleaned,shape_raw,28-36,projected_axis,1,linear,0.09413812998486365,global_representation_leakage,training cut between positions 26.78 and 26.82,,259,7563
+zenodo_cleaned,shape_raw,28-36,projected_axis,1,smooth,0.09670296173406212,global_representation_leakage,training cut between positions 26.78 and 26.82,,259,7563
+zenodo_cleaned,shape_raw,28-36,projected_axis,1,step,0.08558781850038125,global_representation_leakage,training cut between positions 26.78 and 26.82,26.8,259,7563
+zenodo_cleaned,shape_raw,28-36,projected_axis,1,linear_plus_step,0.09678387965122338,global_representation_leakage,training cut between positions 26.78 and 26.82,9.0,259,7563
+zenodo_cleaned,shape_raw,28-36,pca_1,1,constant,0.08349418890145316,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_raw,28-36,pca_1,1,linear,0.08346332788917175,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_raw,28-36,pca_1,1,smooth,0.0929095892676915,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_raw,28-36,pca_1,1,step,0.0836024730978486,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,26.8,259,7563
+zenodo_cleaned,shape_raw,28-36,pca_1,1,linear_plus_step,0.08507794586267635,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,9.0,259,7563
+zenodo_cleaned,shape_raw,28-36,pca_3,3,constant,0.2694961066508647,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_raw,28-36,pca_3,3,linear,0.24829604872323238,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_raw,28-36,pca_3,3,smooth,0.26366612418265917,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_raw,28-36,pca_3,3,step,0.23368252167824857,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,26.8,259,7563
+zenodo_cleaned,shape_raw,28-36,pca_3,3,linear_plus_step,0.2539189959001755,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,9.0,259,7563
+zenodo_cleaned,shape_raw,28-36,pca_5,5,constant,0.38498095348581374,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_raw,28-36,pca_5,5,linear,0.3604010379846238,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_raw,28-36,pca_5,5,smooth,0.3835463256063054,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_raw,28-36,pca_5,5,step,0.34711280784482157,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,26.8,259,7563
+zenodo_cleaned,shape_raw,28-36,pca_5,5,linear_plus_step,0.3657158836130027,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,9.0,259,7563
+zenodo_cleaned,shape_raw,28-36,pca_10,10,constant,0.573773025636954,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_raw,28-36,pca_10,10,linear,0.550227287506196,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_raw,28-36,pca_10,10,smooth,0.5723111711458946,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_raw,28-36,pca_10,10,step,0.5405983958748987,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,26.8,259,7563
+zenodo_cleaned,shape_raw,28-36,pca_10,10,linear_plus_step,0.5559813764120639,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,9.0,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,full_vector,36,constant,1.3883033807189797,global_representation_leakage,,,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,full_vector,36,linear,1.377643161956938,global_representation_leakage,,,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,full_vector,36,smooth,1.3723419725892916,global_representation_leakage,,,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,full_vector,36,step,1.3700136571751702,global_representation_leakage,,26.7,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,full_vector,36,linear_plus_step,1.3852163059764784,global_representation_leakage,,17.419354838709676,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,projected_axis,1,constant,0.06703732619658433,global_representation_leakage,training cut between positions 26.68 and 26.72,,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,projected_axis,1,linear,0.05630614096386486,global_representation_leakage,training cut between positions 26.68 and 26.72,,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,projected_axis,1,smooth,0.051532798969359216,global_representation_leakage,training cut between positions 26.68 and 26.72,,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,projected_axis,1,step,0.048747602652774814,global_representation_leakage,training cut between positions 26.68 and 26.72,26.7,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,projected_axis,1,linear_plus_step,0.06372361007524227,global_representation_leakage,training cut between positions 26.68 and 26.72,17.419354838709676,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,pca_1,1,constant,0.07793277921668527,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,pca_1,1,linear,0.0776474334645753,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,pca_1,1,smooth,0.07927004047592985,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,pca_1,1,step,0.07864829733534348,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,26.7,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,pca_1,1,linear_plus_step,0.07716395792480017,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,17.419354838709676,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,pca_3,3,constant,0.19257735286791305,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,pca_3,3,linear,0.18136661799310488,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,pca_3,3,smooth,0.17426107299020202,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,pca_3,3,step,0.1708609822432199,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,26.7,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,pca_3,3,linear_plus_step,0.18481074776981718,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,17.419354838709676,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,pca_5,5,constant,0.25582268361991994,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,pca_5,5,linear,0.24441400680564185,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,pca_5,5,smooth,0.23736583265247257,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,pca_5,5,step,0.23386695158957943,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,26.7,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,pca_5,5,linear_plus_step,0.2483169740693807,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,17.419354838709676,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,pca_10,10,constant,0.4379933929373339,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,pca_10,10,linear,0.42711305934128974,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,pca_10,10,smooth,0.41831378567394933,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,pca_10,10,step,0.41749070488352896,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,26.7,259,7563
+zenodo_cleaned,shape_stroke_normalized,28-36,pca_10,10,linear_plus_step,0.4316210634320921,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,17.419354838709676,259,7563
+zenodo_cleaned,stroke_width,37-45,full_vector,1,constant,0.10165951273927497,training_only,,,261,7550
+zenodo_cleaned,stroke_width,37-45,full_vector,1,linear,0.07280164045019046,training_only,,,261,7550
+zenodo_cleaned,stroke_width,37-45,full_vector,1,smooth,0.068073114736815,training_only,,,261,7550
+zenodo_cleaned,stroke_width,37-45,full_vector,1,step,0.06618722283456331,training_only,,29.6,261,7550
+zenodo_cleaned,stroke_width,37-45,full_vector,1,linear_plus_step,0.06595155829017023,training_only,,29.6,261,7550
+zenodo_cleaned,shape_raw,37-45,full_vector,75,constant,2.8029881427286614,global_representation_leakage,,,261,7550
+zenodo_cleaned,shape_raw,37-45,full_vector,75,linear,2.784773588851409,global_representation_leakage,,,261,7550
+zenodo_cleaned,shape_raw,37-45,full_vector,75,smooth,2.7855110565401344,global_representation_leakage,,,261,7550
+zenodo_cleaned,shape_raw,37-45,full_vector,75,step,2.7888883578794768,global_representation_leakage,,29.46666666666667,261,7550
+zenodo_cleaned,shape_raw,37-45,full_vector,75,linear_plus_step,2.7877074238058137,global_representation_leakage,,29.3,261,7550
+zenodo_cleaned,shape_raw,37-45,projected_axis,1,constant,0.07084076252449184,global_representation_leakage,training cut between positions 29.45 and 29.48,,261,7550
+zenodo_cleaned,shape_raw,37-45,projected_axis,1,linear,0.04770211917009682,global_representation_leakage,training cut between positions 29.45 and 29.48,,261,7550
+zenodo_cleaned,shape_raw,37-45,projected_axis,1,smooth,0.05172310963024025,global_representation_leakage,training cut between positions 29.45 and 29.48,,261,7550
+zenodo_cleaned,shape_raw,37-45,projected_axis,1,step,0.05674097767530738,global_representation_leakage,training cut between positions 29.45 and 29.48,29.46666666666667,261,7550
+zenodo_cleaned,shape_raw,37-45,projected_axis,1,linear_plus_step,0.05594639238372359,global_representation_leakage,training cut between positions 29.45 and 29.48,29.3,261,7550
+zenodo_cleaned,shape_raw,37-45,pca_1,1,constant,0.05689785805671587,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_raw,37-45,pca_1,1,linear,0.057272445649546005,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_raw,37-45,pca_1,1,smooth,0.05819334645028079,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_raw,37-45,pca_1,1,step,0.0623304487488108,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,261,7550
+zenodo_cleaned,shape_raw,37-45,pca_1,1,linear_plus_step,0.061276993241951794,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.3,261,7550
+zenodo_cleaned,shape_raw,37-45,pca_3,3,constant,0.19607200792963714,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_raw,37-45,pca_3,3,linear,0.17434269694887708,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_raw,37-45,pca_3,3,smooth,0.17117309166056965,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_raw,37-45,pca_3,3,step,0.17963534059268846,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,261,7550
+zenodo_cleaned,shape_raw,37-45,pca_3,3,linear_plus_step,0.17824363481422262,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.3,261,7550
+zenodo_cleaned,shape_raw,37-45,pca_5,5,constant,0.2750813678303525,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_raw,37-45,pca_5,5,linear,0.25325929594397867,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_raw,37-45,pca_5,5,smooth,0.24813376536482823,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_raw,37-45,pca_5,5,step,0.26014943662265244,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,261,7550
+zenodo_cleaned,shape_raw,37-45,pca_5,5,linear_plus_step,0.2590935501820933,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.3,261,7550
+zenodo_cleaned,shape_raw,37-45,pca_10,10,constant,0.4707782427559128,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_raw,37-45,pca_10,10,linear,0.4472431310778659,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_raw,37-45,pca_10,10,smooth,0.44914021489703515,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_raw,37-45,pca_10,10,step,0.45421606700398703,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,261,7550
+zenodo_cleaned,shape_raw,37-45,pca_10,10,linear_plus_step,0.45404580465008676,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.3,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,full_vector,36,constant,1.3222658121955964,global_representation_leakage,,,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,full_vector,36,linear,1.3081912575666366,global_representation_leakage,,,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,full_vector,36,smooth,1.3102087170486731,global_representation_leakage,,,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,full_vector,36,step,1.3076319657092845,global_representation_leakage,,29.566666666666666,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,full_vector,36,linear_plus_step,1.3106201956592696,global_representation_leakage,,14.0,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,projected_axis,1,constant,0.05998792718601578,global_representation_leakage,training cut between positions 29.55 and 29.58,,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,projected_axis,1,linear,0.046197882645319814,global_representation_leakage,training cut between positions 29.55 and 29.58,,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,projected_axis,1,smooth,0.044552907328983954,global_representation_leakage,training cut between positions 29.55 and 29.58,,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,projected_axis,1,step,0.04535408069970391,global_representation_leakage,training cut between positions 29.55 and 29.58,29.566666666666666,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,projected_axis,1,linear_plus_step,0.046957321019170314,global_representation_leakage,training cut between positions 29.55 and 29.58,14.0,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,pca_1,1,constant,0.04384540432166179,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,pca_1,1,linear,0.048313343390783234,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,pca_1,1,smooth,0.047781700394954614,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,pca_1,1,step,0.05167901719069596,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.566666666666666,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,pca_1,1,linear_plus_step,0.049822198294916006,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,14.0,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,pca_3,3,constant,0.14732603266144695,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,pca_3,3,linear,0.13585708791305282,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,pca_3,3,smooth,0.13399727574191828,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,pca_3,3,step,0.1352978498176706,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.566666666666666,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,pca_3,3,linear_plus_step,0.13832327034257555,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,14.0,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,pca_5,5,constant,0.21858522292331722,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,pca_5,5,linear,0.2065043053148105,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,pca_5,5,smooth,0.20533220930390525,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,pca_5,5,step,0.2066226404158167,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.566666666666666,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,pca_5,5,linear_plus_step,0.20918673613803102,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,14.0,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,pca_10,10,constant,0.39224520583813083,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,pca_10,10,linear,0.37968440737275316,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,pca_10,10,smooth,0.37905848309119433,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,pca_10,10,step,0.38009084716430563,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.566666666666666,261,7550
+zenodo_cleaned,shape_stroke_normalized,37-45,pca_10,10,linear_plus_step,0.3822207801749041,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,14.0,261,7550
+zenodo_cleaned,stroke_width,47-54,full_vector,1,constant,0.08813703023747196,training_only,,,213,6550
+zenodo_cleaned,stroke_width,47-54,full_vector,1,linear,0.05655187215840183,training_only,,,213,6550
+zenodo_cleaned,stroke_width,47-54,full_vector,1,smooth,0.05736515039289691,training_only,,,213,6550
+zenodo_cleaned,stroke_width,47-54,full_vector,1,step,0.05423172429666696,training_only,,29.6,213,6550
+zenodo_cleaned,stroke_width,47-54,full_vector,1,linear_plus_step,0.05556914112480002,training_only,,29.6,213,6550
+zenodo_cleaned,shape_raw,47-54,full_vector,75,constant,2.9157003541194952,global_representation_leakage,,,213,6550
+zenodo_cleaned,shape_raw,47-54,full_vector,75,linear,2.9481412163744776,global_representation_leakage,,,213,6550
+zenodo_cleaned,shape_raw,47-54,full_vector,75,smooth,3.0360053949648584,global_representation_leakage,,,213,6550
+zenodo_cleaned,shape_raw,47-54,full_vector,75,step,2.8985379363613886,global_representation_leakage,,29.46666666666667,213,6550
+zenodo_cleaned,shape_raw,47-54,full_vector,75,linear_plus_step,2.9574971627065794,global_representation_leakage,,29.3,213,6550
+zenodo_cleaned,shape_raw,47-54,projected_axis,1,constant,0.07289720498410528,global_representation_leakage,training cut between positions 29.45 and 29.48,,213,6550
+zenodo_cleaned,shape_raw,47-54,projected_axis,1,linear,0.07711243964848724,global_representation_leakage,training cut between positions 29.45 and 29.48,,213,6550
+zenodo_cleaned,shape_raw,47-54,projected_axis,1,smooth,0.05018231265855196,global_representation_leakage,training cut between positions 29.45 and 29.48,,213,6550
+zenodo_cleaned,shape_raw,47-54,projected_axis,1,step,0.05573478722599873,global_representation_leakage,training cut between positions 29.45 and 29.48,29.46666666666667,213,6550
+zenodo_cleaned,shape_raw,47-54,projected_axis,1,linear_plus_step,0.05047384899289916,global_representation_leakage,training cut between positions 29.45 and 29.48,29.3,213,6550
+zenodo_cleaned,shape_raw,47-54,pca_1,1,constant,0.09505382708063333,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_raw,47-54,pca_1,1,linear,0.07547903613287493,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_raw,47-54,pca_1,1,smooth,0.06453003129222362,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_raw,47-54,pca_1,1,step,0.06474830045718732,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,213,6550
+zenodo_cleaned,shape_raw,47-54,pca_1,1,linear_plus_step,0.06208093111249283,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.3,213,6550
+zenodo_cleaned,shape_raw,47-54,pca_3,3,constant,0.27829309546902625,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_raw,47-54,pca_3,3,linear,0.2830333529169696,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_raw,47-54,pca_3,3,smooth,0.2719038926292062,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_raw,47-54,pca_3,3,step,0.26324701545486723,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,213,6550
+zenodo_cleaned,shape_raw,47-54,pca_3,3,linear_plus_step,0.26137094823336454,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.3,213,6550
+zenodo_cleaned,shape_raw,47-54,pca_5,5,constant,0.3845768864222828,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_raw,47-54,pca_5,5,linear,0.42176850940311617,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_raw,47-54,pca_5,5,smooth,0.38891644277412873,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_raw,47-54,pca_5,5,step,0.37172251255944516,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,213,6550
+zenodo_cleaned,shape_raw,47-54,pca_5,5,linear_plus_step,0.42880281411395876,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.3,213,6550
+zenodo_cleaned,shape_raw,47-54,pca_10,10,constant,0.5788619062302646,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_raw,47-54,pca_10,10,linear,0.6130345202081221,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_raw,47-54,pca_10,10,smooth,0.6355710666266051,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_raw,47-54,pca_10,10,step,0.5651512259234195,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.46666666666667,213,6550
+zenodo_cleaned,shape_raw,47-54,pca_10,10,linear_plus_step,0.6187625683499631,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.3,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,full_vector,36,constant,1.3157591104103303,global_representation_leakage,,,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,full_vector,36,linear,1.3508966632654849,global_representation_leakage,,,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,full_vector,36,smooth,1.377001767121693,global_representation_leakage,,,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,full_vector,36,step,1.3164433280885437,global_representation_leakage,,29.0002688172043,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,full_vector,36,linear_plus_step,1.3565268179710204,global_representation_leakage,,28.35483870967742,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,projected_axis,1,constant,0.03872389017183306,global_representation_leakage,training cut between positions 28.98 and 29.02,,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,projected_axis,1,linear,0.0573363244037333,global_representation_leakage,training cut between positions 28.98 and 29.02,,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,projected_axis,1,smooth,0.03461716654517053,global_representation_leakage,training cut between positions 28.98 and 29.02,,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,projected_axis,1,step,0.03940810785004667,global_representation_leakage,training cut between positions 28.98 and 29.02,29.0002688172043,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,projected_axis,1,linear_plus_step,0.03884740076550765,global_representation_leakage,training cut between positions 28.98 and 29.02,28.35483870967742,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,pca_1,1,constant,0.09793847081493395,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,pca_1,1,linear,0.09709073648854906,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,pca_1,1,smooth,0.10672635884060097,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,pca_1,1,step,0.09604639091192613,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.0002688172043,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,pca_1,1,linear_plus_step,0.09717520308927789,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,28.35483870967742,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,pca_3,3,constant,0.17740956056018944,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,pca_3,3,linear,0.20672976194331041,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,pca_3,3,smooth,0.18044979026089533,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,pca_3,3,step,0.18168177977213085,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.0002688172043,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,pca_3,3,linear_plus_step,0.19619453669922995,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,28.35483870967742,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,pca_5,5,constant,0.2414420818046795,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,pca_5,5,linear,0.2744019157113561,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,pca_5,5,smooth,0.2614628579739372,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,pca_5,5,step,0.24495561388012646,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.0002688172043,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,pca_5,5,linear_plus_step,0.2714596369233459,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,28.35483870967742,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,pca_10,10,constant,0.42180719526918625,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,pca_10,10,linear,0.4552556544976218,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,pca_10,10,smooth,0.4551253887677596,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,pca_10,10,step,0.42340966487786513,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,29.0002688172043,213,6550
+zenodo_cleaned,shape_stroke_normalized,47-54,pca_10,10,linear_plus_step,0.45428962238663945,global_representation_leakage,unwhitened PCA on training line means of the (whitened) fold representation,28.35483870967742,213,6550

@@ -1,0 +1,14 @@
+{
+ "stroke_width": {
+  "observed_separation_sd_units": 0.8963855760352555,
+  "sigma_along_simulated_direction": 0.22734569112062136
+ },
+ "shape_raw": {
+  "observed_separation_sd_units": 1.7594893867699468,
+  "sigma_along_simulated_direction": 0.19684099717843784
+ },
+ "shape_stroke_normalized": {
+  "observed_separation_sd_units": 1.03940274902447,
+  "sigma_along_simulated_direction": 0.1963538688487954
+ }
+}

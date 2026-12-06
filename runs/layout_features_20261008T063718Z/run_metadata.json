@@ -1,0 +1,22 @@
+{
+ "run": "layout_features_20261008T063718Z",
+ "finished_utc": "2026-10-08T06:38:20Z",
+ "code_sha256": {
+  "scroll_lines.py": "4ceb1dfef87568662714b269eb48bb26ed98ed955fb1988a539d7812aaddb450",
+  "layout_features.py": "dc3bfd45fb915d4dc3a5d45d964df6452af63b8f080642cb55c1a52f565661fe",
+  "scroll.py": "8f7f79b39fcb36a610f8c42d3277e200476901ce1df5e735f471c08034d4619e"
+ },
+ "inputs_sha256": {
+  "../wikimedia_matched_20261005T150210Z/results/component_features.csv.gz": "622593c4172a4b3a47bfaf2edba3a7c741e566de4951f7e65c76f8de987f437d",
+  "../zenodo_isaiah_20261005T142538Z/results/component_features.csv.gz": "c90f24e20367318fc5763ca4c8a81cfebe7ad019ad4d4d8e6c48a3803ca3be42",
+  "../wikimedia_matched_20261005T150210Z/results/line_features.csv": "98f77fd7e51a3477f24a7517068494e47f2721eb416e5c6cd237550c7bf7b7df"
+ },
+ "plan_sha256": "d4939f429c0ee622fb296f81c4c8f300c13c859f1db8db946a3e2573b71e7e52",
+ "environment": {
+  "python": "3.12.9 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:56:27) [GCC 11.2.0]",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3"
+ },
+ "runtime_seconds": "~40",
+ "seeds": "none (deterministic)"
+}

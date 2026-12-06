@@ -1,0 +1,8 @@
+table,rows,rows_from_excluded_columns
+component_features,45657,0
+line_features,1548,0
+cut_curves (left),4641,0
+cut_curves (right),4641,0
+held_out_snippet_metrics_by_column,1560,0
+fold fits (held_out_audit): held-out components used,414,0
+components fitted in the full-data model,45657,0

@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.DS_Store
+._*
+# source data is never committed (see data/README.md)
+data/*
+!data/README.md
+*.pbm
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.npz
+*.zip
+*.gz
+# local caches and private review material
+cache/
+*private*/

@@ -1,0 +1,68 @@
+{
+ "run_id": "line_measurement_profiles_v001_20261011T151224Z",
+ "script_start_utc": "2026-10-11T15:19:10Z",
+ "script_end_utc": "2026-10-11T15:19:15Z",
+ "wall_s": 5.49,
+ "cpu_process_s": 20.73,
+ "cpu_user_s": 18.606292,
+ "cpu_system_s": 2.138092,
+ "peak_rss_kb": 535784,
+ "stages": [
+  {
+   "stage": "hash inputs, environment checks",
+   "wall_s": 0.046,
+   "cpu_s": 0.046
+  },
+  {
+   "stage": "A: Wikimedia matched re-execution (MiniBatchKMeans+PCA, seed 0) and verification",
+   "wall_s": 0.933,
+   "cpu_s": 9.062
+  },
+  {
+   "stage": "B: Zenodo cleaned from frozen vectors",
+   "wall_s": 0.244,
+   "cpu_s": 0.244
+  },
+  {
+   "stage": "C: Wikimedia full 54 from frozen vectors",
+   "wall_s": 0.145,
+   "cpu_s": 0.145
+  },
+  {
+   "stage": "moving means, structural checks, column summaries, exports",
+   "wall_s": 0.105,
+   "cpu_s": 0.105
+  },
+  {
+   "stage": "figures (PNG 200 dpi + SVG), 6 figures",
+   "wall_s": 3.178,
+   "cpu_s": 3.174
+  }
+ ],
+ "seed": 0,
+ "seed_use": "MiniBatchKMeans(random_state=0, n_init=3, batch_size=4096) and PCA(random_state=0) in the Wikimedia-matched re-execution only (frozen config seed)",
+ "threads": {
+  "OMP_NUM_THREADS": "unset",
+  "OPENBLAS_NUM_THREADS": "unset",
+  "MKL_NUM_THREADS": "unset"
+ },
+ "cpu_count": 20,
+ "python": "3.12.9 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:56:27) [GCC 11.2.0]",
+ "platform": "Linux-6.8.0-55-generic-x86_64-with-glibc2.39",
+ "packages": {
+  "numpy": "2.4.6",
+  "pandas": "2.3.3",
+  "scipy": "1.15.2",
+  "scikit_learn": "1.6.1",
+  "matplotlib": "3.11.2"
+ },
+ "code_sha256": {
+  "build_html.py": "e196c85ab56a6a7ce6633a1950fffa934d0b93a41a66dd6b319b044c9e7671a2",
+  "plotting.py": "14aa24f0ee10362d4e7fcec2e954be61fdc8163528a82b10c410d9477c42817e",
+  "line_profiles.py": "a34cf627c6c073668cd31f1fd9eea637b4bfc90c6b08d9104cea4d381c841b2c",
+  "redraw_from_csv.py": "fd536119b39af00f8edb12bbf2f4f3133eb817a12b1a60507d4a7605ac48fac0"
+ },
+ "plan_sha256": "713aa343c46c0f5d6be6d0fdb5dffd9a482b219aac773d7851e4d76ccbd017b8",
+ "n_checks": 58,
+ "all_checks_passed": true
+}

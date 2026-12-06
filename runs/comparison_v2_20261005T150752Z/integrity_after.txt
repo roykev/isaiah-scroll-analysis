@@ -1,0 +1,5 @@
+# Integrity after all work, 2026-10-05T15:09:59Z
+isaiah_run_20261005T112916Z: SHA256SUMS.txt verifies
+zenodo_isaiah_20261005T142538Z: SHA256SUMS.txt verifies
+wikimedia_matched_20261005T150210Z: SHA256SUMS.txt verifies
+comparison_20261005T144748Z (no manifest) and the Wikimedia feature cache: every hash equals the one taken before

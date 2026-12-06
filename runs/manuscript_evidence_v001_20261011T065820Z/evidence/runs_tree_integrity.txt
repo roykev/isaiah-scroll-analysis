@@ -1,0 +1,4 @@
+Whole-tree integrity of runs/ (excluding this package): snapshot at session start (before plan) vs after packaging
+before: 1551 files; after: 1551 files
+RESULT: identical (every path and SHA-256 unchanged)
+checked_utc: 2026-10-11T07:06:11Z

@@ -1,0 +1,18 @@
+/media/roy/hdd/git/PythonProject/runs/validation_stage3_v003_20261008T090806Z/code/v3_calibration.py:101: DtypeWarning: Columns (17,18) have mixed types. Specify dtype option on import or set low_memory=False.
+  done = pd.read_csv(path) if os.path.exists(path) else pd.DataFrame(columns=['feature', 'scenario_id', 'replicate']); have = set(zip(done['feature'], done['scenario_id'], done['replicate'])) if len(done) else set()
+28000 replicates to run (44000 done), workers 16
+2000/28000 213s
+4000/28000 416s
+6000/28000 483s
+8000/28000 561s
+10000/28000 636s
+12000/28000 714s
+14000/28000 788s
+16000/28000 863s
+18000/28000 929s
+20000/28000 996s
+22000/28000 1062s
+24000/28000 1128s
+26000/28000 1194s
+28000/28000 1269s
+done 1270.1624732017517

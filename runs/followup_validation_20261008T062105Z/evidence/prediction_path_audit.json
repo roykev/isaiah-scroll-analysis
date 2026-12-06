@@ -1,0 +1,34 @@
+{
+ "prediction_path": {
+  "learned_on_training_only (Wikimedia)": [
+   "letter types (MiniBatchKMeans) and residual PCA with whitening (fit_letter_model on training components)",
+   "stroke-width standardisation (training mean and sd)",
+   "natural spline knots (training positions)",
+   "step location (training scan)",
+   "all regression coefficients"
+  ],
+  "computed_on_all_data": [
+   "component extraction, line segmentation and raw HOG (deterministic measurements, cached)",
+   "physical positions of lines"
+  ],
+  "Zenodo_shape": [
+   "letter types and PCA fitted on all columns in the frozen run (global_representation_leakage); models and knots training-only"
+  ],
+  "Zenodo_width": [
+   "standardisation training-only"
+  ]
+ },
+ "pca_dimension_discrepancy": {
+  "full_wikimedia_54_columns": {
+   "shape_raw": 72,
+   "shape_stroke_normalized": 37,
+   "stroke_width": 1
+  },
+  "matched_52_columns": {
+   "stroke_width": 1,
+   "shape_raw": 71,
+   "shape_stroke_normalized": 37
+  },
+  "explanation": "PCA keeps as many components as needed for 80% of the residual variance (fit_letter_model, n_components=0.8). The count depends on the set of components fitted: 72 for raw shape on 54 columns, 71 on the 52 shared columns; 37 for stroke-normalized in both. Resolvable from the available files; not an error."
+ }
+}

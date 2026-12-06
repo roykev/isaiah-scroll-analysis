@@ -1,0 +1,63 @@
+{
+ "package": "manuscript_evidence_v001_20261011T065820Z",
+ "kind": "post-review consolidation of existing outputs",
+ "script_start_utc": "2026-10-11T07:00:59Z",
+ "script_end_utc": "2026-10-11T07:01:00Z",
+ "script_wall_s": 0.973,
+ "script_cpu_s": 0.973,
+ "stages": [
+  {
+   "stage": "hash inputs (before)",
+   "wall_s": 0.0082,
+   "cpu_s": 0.0082
+  },
+  {
+   "stage": "v004 S4 step correction (reproduce frozen + corrected closed-form fits)",
+   "wall_s": 0.0594,
+   "cpu_s": 0.0594
+  },
+  {
+   "stage": "Fig 6 / supplementary tables from stage-3 v001 fold losses",
+   "wall_s": 0.0653,
+   "cpu_s": 0.0653
+  },
+  {
+   "stage": "Fig 6 rendering (PNG 300 dpi, SVG, PDF)",
+   "wall_s": 0.8229,
+   "cpu_s": 0.8228
+  },
+  {
+   "stage": "appearance audit arithmetic on existing fold rows",
+   "wall_s": 0.0103,
+   "cpu_s": 0.0103
+  },
+  {
+   "stage": "hash inputs (after)",
+   "wall_s": 0.0064,
+   "cpu_s": 0.0064
+  }
+ ],
+ "what_was_timed": "this script only: input hashing before/after, v004 S4 step reproduction and corrected closed-form fits, Fig 6 tables and rendering, appearance-audit arithmetic, checks. Not timed: manual reading of runs and writing of the markdown reports.",
+ "seeds": "none: no random numbers are drawn",
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1"
+ },
+ "python": "3.12.9 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:56:27) [GCC 11.2.0]",
+ "platform": "Linux-6.8.0-55-generic-x86_64-with-glibc2.39",
+ "processor": "x86_64",
+ "cpu_count": 20,
+ "packages": {
+  "numpy": "2.4.6",
+  "pandas": "2.3.3",
+  "scipy": "1.15.2",
+  "matplotlib": "3.11.2"
+ },
+ "code_sha256": {
+  "consolidate.py": "a46311c0595e6062dc3067324dc59f90caa943c9492b1044a4ddbe9b8cf4ec7e"
+ },
+ "plan_sha256": "a947c4969b84c20354340ff0d8893a77738d127c261db45417c81b1809182e9c",
+ "all_checks_passed": true,
+ "n_checks": 31
+}

@@ -1,0 +1,50 @@
+{
+ "crops_equal_hashes_in_frozen_cache_signature": {
+  "passed": true,
+  "detail": ""
+ },
+ "frozen_threshold_settings_as_assumed": {
+  "passed": true,
+  "detail": ""
+ },
+ "col05_every_frozen_component_matched_exactly": {
+  "passed": true,
+  "detail": "778 components, 0 unmatched"
+ },
+ "col14_every_frozen_component_matched_exactly": {
+  "passed": true,
+  "detail": "950 components, 0 unmatched"
+ },
+ "col23_every_frozen_component_matched_exactly": {
+  "passed": true,
+  "detail": "1031 components, 0 unmatched"
+ },
+ "col32_every_frozen_component_matched_exactly": {
+  "passed": true,
+  "detail": "864 components, 0 unmatched"
+ },
+ "col41_every_frozen_component_matched_exactly": {
+  "passed": true,
+  "detail": "933 components, 0 unmatched"
+ },
+ "col50_every_frozen_component_matched_exactly": {
+  "passed": true,
+  "detail": "881 components, 0 unmatched"
+ },
+ "stroke_px_recomputed_equals_frozen": {
+  "passed": true,
+  "detail": "max abs diff 2.35e-07 (frozen CSV stores float32 precision)"
+ },
+ "order_strictly_right_to_left_within_lines": {
+  "passed": true,
+  "detail": ""
+ },
+ "pairs_never_cross_lines_and_counts_positive": {
+  "passed": true,
+  "detail": ""
+ },
+ "frozen_inputs_unchanged": {
+  "passed": true,
+  "detail": "9 files"
+ }
+}

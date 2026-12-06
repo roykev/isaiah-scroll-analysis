@@ -1,0 +1,38 @@
+{
+ "5": {
+  "line_0based": 0,
+  "line_1based": 1,
+  "n_components": 28,
+  "column_median": 28.0
+ },
+ "14": {
+  "line_0based": 3,
+  "line_1based": 4,
+  "n_components": 28,
+  "column_median": 28.5
+ },
+ "23": {
+  "line_0based": 1,
+  "line_1based": 2,
+  "n_components": 36,
+  "column_median": 36.0
+ },
+ "32": {
+  "line_0based": 0,
+  "line_1based": 1,
+  "n_components": 31,
+  "column_median": 31.0
+ },
+ "41": {
+  "line_0based": 23,
+  "line_1based": 24,
+  "n_components": 34,
+  "column_median": 34.0
+ },
+ "50": {
+  "line_0based": 11,
+  "line_1based": 12,
+  "n_components": 34,
+  "column_median": 33.5
+ }
+}

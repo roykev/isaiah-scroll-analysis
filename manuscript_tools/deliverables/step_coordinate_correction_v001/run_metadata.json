@@ -1,0 +1,16 @@
+{
+  "version": "step_coordinate_correction_v001",
+  "started_utc": "2026-10-11T06:36:57.426136+00:00",
+  "finished_utc": "2026-10-11T06:36:57.595217+00:00",
+  "wall_seconds": 0.16907867000008991,
+  "cpu_seconds": 0.16896724699999988,
+  "peak_rss_kib": 68380,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.39",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "execution_scope": "analysis body; package/import startup excluded",
+  "code_sha256": "293d038f6b3be01ca3472eea16af7c53cf914004fc47d805fa315ad1a9f7de47",
+  "plan_sha256": "30bc19a67c4757807a9544e9e231a6a68fc3eebf1a5d5053003b7ac8f849b31a"
+}

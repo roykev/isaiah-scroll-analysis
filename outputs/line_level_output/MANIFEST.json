@@ -1,0 +1,327 @@
+{
+ "summary.json": {
+  "description": "Headline numbers of the line-level analysis, one entry per feature set plus controls."
+ },
+ "baseline_check.json": {
+  "description": "Column-level results recomputed by this script, compared with the values recorded from scroll.py."
+ },
+ "cut_scan_results.json": {
+  "description": "Full nested results: per feature the cut by window, permutation tests, bootstrap summaries, change models, further cuts, window accuracy; plus dropout, snippets and the scan curves."
+ },
+ "controls.json": {
+  "description": "Seam comparison and thickness-only simulation, nested."
+ },
+ "line_segmentation_metadata.json": {
+  "description": "Per column: size, line count, line pitch, line centres and slant; every line with its global index; components left outside text lines."
+ },
+ "letter_features.csv.gz": {
+  "description": "One row per letter used: position, size, column, line, global line, stroke width (relative and in pixels), letter type (raw and thinned).",
+  "rows": 47405,
+  "columns": [
+   "x",
+   "y",
+   "w",
+   "h",
+   "area",
+   "touches_border",
+   "stroke_px",
+   "stroke_px_median",
+   "line",
+   "column",
+   "stroke_rel",
+   "global_line",
+   "type_raw",
+   "type_thin"
+  ]
+ },
+ "letter_vectors.npz": {
+  "description": "Frequency-free shape vector of every letter used (raw and thinned), with its global line index."
+ },
+ "line_features.csv": {
+  "description": "One row per text line: column, line, letters, relative stroke width, and score on the cross-fitted axis (raw and thinned shape).",
+  "rows": 1608,
+  "columns": [
+   "column",
+   "line",
+   "global_line",
+   "letters",
+   "stroke_width_rel",
+   "axis_score_shape_raw",
+   "axis_score_shape_thin"
+  ]
+ },
+ "column_summary.csv": {
+  "description": "One row per column: sheet, lines, letters, stroke width, mean axis scores, side given by the cut found without the column, and accuracy of windows and held-out snippets by length.",
+  "rows": 54,
+  "columns": [
+   "column",
+   "sheet",
+   "n_lines",
+   "letters_used",
+   "stroke_width_rel",
+   "stroke_width_px",
+   "axis_score_shape_raw",
+   "axis_score_shape_thin",
+   "side_from_cut_without_column",
+   "window_accuracy_1_lines",
+   "window_accuracy_2_lines",
+   "window_accuracy_3_lines",
+   "window_accuracy_5_lines",
+   "window_accuracy_10_lines",
+   "held_out_snippet_accuracy_1_lines",
+   "held_out_snippet_accuracy_2_lines",
+   "held_out_snippet_accuracy_3_lines",
+   "held_out_snippet_accuracy_5_lines",
+   "held_out_snippet_accuracy_10_lines"
+  ]
+ },
+ "cut_scan_curves.csv": {
+  "description": "Scan value F for a cut after every line, for each feature set (single-line units).",
+  "rows": 1607,
+  "columns": [
+   "cut_after_global_line",
+   "column",
+   "line",
+   "F_stroke_width",
+   "F_shape_raw",
+   "F_shape_thin",
+   "F_shape_plus_frequency_raw"
+  ]
+ },
+ "cut_by_window.csv": {
+  "description": "Strongest cut for each feature set and unit size (1, 2, 3, 5 lines).",
+  "rows": 16,
+  "columns": [
+   "feature",
+   "window_lines",
+   "F",
+   "n_units",
+   "units_before",
+   "after_global_line",
+   "after_column",
+   "after_line",
+   "lines_in_column",
+   "on_column_boundary"
+  ]
+ },
+ "permutation_tests.csv": {
+  "description": "Block permutation tests (columns and sheets as blocks): observed maximum, p, and percentiles of the null maximum.",
+  "rows": 8,
+  "columns": [
+   "feature",
+   "blocks",
+   "p",
+   "n_perm",
+   "observed",
+   "null_95",
+   "null_99",
+   "null_max"
+  ]
+ },
+ "permutation_null.csv": {
+  "description": "Maximum scan value in every permutation, for each feature set and block type.",
+  "rows": 80000,
+  "columns": [
+   "feature",
+   "blocks",
+   "permutation",
+   "max_F"
+  ]
+ },
+ "bootstrap_cuts.csv": {
+  "description": "Location of the strongest cut in every bootstrap resample, for each feature set and resampling scheme.",
+  "rows": 8000,
+  "columns": [
+   "feature",
+   "scheme",
+   "resample",
+   "after_global_line",
+   "column",
+   "line"
+  ]
+ },
+ "bootstrap_summary.csv": {
+  "description": "95% interval of the strongest cut and how concentrated the resamples are.",
+  "rows": 8,
+  "columns": [
+   "feature",
+   "scheme",
+   "from_position",
+   "to_position",
+   "from_global_line",
+   "to_global_line",
+   "share_on_a_column_boundary",
+   "most_frequent_column",
+   "share_in_that_column"
+  ]
+ },
+ "window_accuracy.csv": {
+  "description": "Share of contiguous windows of n lines falling on the side of their column (cut and axis estimated without the column; letter types from all letters).",
+  "rows": 20,
+  "columns": [
+   "feature",
+   "window_lines",
+   "accuracy"
+  ]
+ },
+ "change_models.csv": {
+  "description": "Constant, trend, step, ramp and step-plus-ramp fits to the line-by-line series, with BIC and fitted positions.",
+  "rows": 25,
+  "columns": [
+   "series",
+   "model",
+   "bic",
+   "slope_per_line",
+   "at_line",
+   "jump",
+   "from_line",
+   "to_line",
+   "rise",
+   "ramp_from_line",
+   "ramp_to_line",
+   "step_at_line",
+   "at_column",
+   "from_column",
+   "to_column",
+   "ramp_from_column",
+   "ramp_to_column",
+   "step_at_column"
+  ]
+ },
+ "further_cuts.csv": {
+  "description": "Binary segmentation: cuts found when scanning again inside each part, with their permutation p.",
+  "rows": 17,
+  "columns": [
+   "feature",
+   "depth_order",
+   "segment_from_column",
+   "segment_to_column",
+   "F",
+   "p",
+   "units_before",
+   "after_global_line",
+   "after_column",
+   "after_line",
+   "lines_in_column",
+   "on_column_boundary"
+  ]
+ },
+ "sensitivity_table.csv": {
+  "description": "Strongest cut under every configuration (letter types, seed, whitening, unit size, binarisation, without the last column).",
+  "rows": 120,
+  "columns": [
+   "setting",
+   "feature",
+   "n_types",
+   "seed",
+   "whiten",
+   "window",
+   "after_column",
+   "after_line",
+   "lines_in_column",
+   "F"
+  ]
+ },
+ "dropout.csv": {
+  "description": "Column of the strongest cut when letter types are removed (each one in turn, and random halves).",
+  "rows": 14,
+  "columns": [
+   "feature",
+   "test",
+   "cut_in_column",
+   "runs"
+  ]
+ },
+ "seam_distances.csv": {
+  "description": "Distance between each column and the next (raw and thinned shape), with seam flag and rank.",
+  "rows": 53,
+  "columns": [
+   "pair",
+   "first_column",
+   "across_seam",
+   "around_strongest_cut",
+   "distance_shape_raw",
+   "rank_shape_raw",
+   "distance_shape_thin",
+   "rank_shape_thin"
+  ]
+ },
+ "seam_tests.csv": {
+  "description": "Mann-Whitney comparison of neighbour distances across seams against within sheets.",
+  "rows": 2,
+  "columns": [
+   "feature",
+   "median_across_seams",
+   "n_across",
+   "median_within_sheet",
+   "n_within",
+   "mann_whitney_p",
+   "n_pairs",
+   "n_seams"
+  ]
+ },
+ "thickness_simulation.csv": {
+  "description": "Artificial thickening: scan value at the artificial boundary before and after, strongest cut and permutation p, per stretch, method and feature set; plus the real transition on a comparable stretch.",
+  "rows": 15,
+  "columns": [
+   "stretch",
+   "method",
+   "feature",
+   "from_column",
+   "to_column",
+   "modified_from_column",
+   "modified_to_column",
+   "artificial_boundary_after_column",
+   "setting",
+   "stroke_width_ratio_achieved",
+   "stroke_width_ratio_target",
+   "F_at_boundary_before",
+   "F_at_boundary_after",
+   "strongest_cut_before",
+   "strongest_cut_after",
+   "F_max_before",
+   "F_max_after",
+   "p_columns_before",
+   "p_columns_after",
+   "null_95_after",
+   "F_at_boundary",
+   "F_max",
+   "strongest_cut",
+   "p_columns"
+  ]
+ },
+ "snippet_accuracy.csv": {
+  "description": "Held-out snippets (sheet left out): accuracy by snippet length, feature and vector type.",
+  "rows": 20,
+  "columns": [
+   "letters",
+   "vectors",
+   "snippet_lines",
+   "accuracy"
+  ]
+ },
+ "snippet_accuracy_by_column.csv": {
+  "description": "Held-out snippet accuracy by column and snippet length (shape vectors).",
+  "rows": 540,
+  "columns": [
+   "letters",
+   "column",
+   "snippet_lines",
+   "accuracy"
+  ]
+ },
+ "position_in_column.csv": {
+  "description": "Mean stroke width and axis scores by third of the column (top, middle, bottom).",
+  "rows": 3,
+  "columns": [
+   "third",
+   "lines",
+   "stroke_width_rel",
+   "axis_score_shape_raw",
+   "axis_score_shape_thin"
+  ]
+ },
+ "plots/": {
+  "description": "All figures, and one line-segmentation overlay per column in plots/line_overlays/."
+ }
+}

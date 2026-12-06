@@ -1,0 +1,9 @@
+feature,scheme,n_resamples,from_position,to_position,from_global_line,to_global_line,share_on_a_column_boundary,most_frequent_column,share_in_that_column
+stroke_width,components_within_lines,1000,"column 26, line 22","column 29, line 18",791,880,0.034,29,0.432
+stroke_width,lines_within_columns,1000,"column 26, line 21","column 29, line 5",790,867,0.068,28,0.407
+shape_raw,components_within_lines,1000,"column 25, line 32","column 29, line 2",769,864,0.188,26,0.652
+shape_raw,lines_within_columns,1000,"column 25, line 31","column 29, line 2",768,864,0.151,26,0.664
+shape_stroke_normalized,components_within_lines,1000,"column 25, line 27","column 29, line 2",764,864,0.573,25,0.697
+shape_stroke_normalized,lines_within_columns,1000,"column 25, line 27","column 29, line 2",764,864,0.419,25,0.604
+shape_plus_frequency_raw,components_within_lines,1000,"column 25, line 32","column 28, line 31",769,862,0.081,26,0.668
+shape_plus_frequency_raw,lines_within_columns,1000,"column 26, line 1","column 28, line 31",770,862,0.048,26,0.678

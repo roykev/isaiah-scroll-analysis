@@ -1,0 +1,20 @@
+PASS v004_S1_spearman_w10 [0.5055, 0.2881, 0.534, 0.5275] quoted [0.51, 0.29, 0.53, 0.53]
+PASS v004_S1_p_sheet_w10 [0.016, 0.1879, 0.0025, 0.0022] quoted [0.016, 0.19, 0.0025, 0.0022]
+PASS v004_S1_p_column_w10 [0.0001, 0.0243, 0.0001, 0.0001] quoted [0.0001, 0.024, 0.0001, 0.0001]
+PASS v004_S1_p_sheet_w5 [0.0283, 0.1559, 0.0015, 0.0015] quoted [0.028, 0.16, 0.0015, 0.0015]
+PASS v004_S2_k3_p_range_both_nulls_w10 [0.6197, 0.9685] quoted [0.62, 0.97]
+PASS v004_S3_slope_p_wm_raw [0.005, 0.1303] quoted [0.005, 0.13]
+PASS clust_sil_pc3_seedmean_range [0.2277, 0.2502] quoted [0.23, 0.25]
+PASS clust_sil_baseline_seedmean_range [0.0214, 0.0419] quoted [0.02, 0.04]
+PASS clust_sil_pc10_seedmean_range [0.092, 0.1221] quoted [0.09, 0.12]
+PASS clust_ari_max_overall 0.1608 quoted 0.16
+PASS clust_jaccard_max_overall 0.5398 quoted 0.54
+PASS v002_spearman_w10_axes [0.5055, 0.2881, 0.534, 0.5275] quoted [0.5055, 0.2881, 0.534, 0.5275]
+PASS v002_wm_raw_pc1_spearman_by_window_1_5_10 [0.2893, 0.4331, 0.5055] quoted [0.29, 0.43, 0.51]
+PASS cmpv2_pearson_matched_vs_zenodo_scores [0.827, 0.8681, 0.8112] quoted [0.83, 0.87, 0.81]
+PASS partition_column_ari_width_raw_norm [1.0, 0.7741, 0.7741] quoted [1.0, 0.774, 0.774]
+PASS partition_line_ari_width_raw_norm [0.9217, 0.5709, 0.5602] quoted [0.922, 0.571, 0.56]
+PASS p2_patch24_zenodo_norm_profile_r_and_cross [0.4736, 0.5427] quoted [0.47, 0.54]
+PASS p2_patch24_norm_dimension_wm_zen [22.0, 23.0] quoted [22, 23]
+PASS p2_patch24_zenodo_norm_cut_column 8.0 quoted 8
+all passed: True

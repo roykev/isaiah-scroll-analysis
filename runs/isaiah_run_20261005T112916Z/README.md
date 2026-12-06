@@ -1,0 +1,81 @@
+# isaiah_run_20261005T112916Z
+
+**Purpose.** One traceable run of the current Great Isaiah Scroll pipeline, with the exact code, input, configuration, environment, timings and outputs kept together.
+
+**Scope.** Clean image-to-results run. `columns/` and `results/` did not exist at launch. The 54 column crops were regenerated from the original JPEG by this run, and no feature cache was reused (six caches, all written fresh).
+
+**Completion status.** Complete. The Python process exited with status 0. All 14 checks in `evidence/consistency_checks.json` passed.
+
+## What ran
+
+| Item | Value |
+|---|---|
+| Command and working directory | `evidence/command.txt` |
+| Code | `code/scroll.py`, `code/scroll_lines.py`, `code/scroll_lines_v4.py`; not edited during or after the run |
+| Script hashes | Identical before the run, after the run, and in `results/run_metadata.json` (`evidence/script_hashes_*.sha256`) |
+| Source control | None; the snapshot and hashes stand in for a commit |
+| Input | `input/Great_Isaiah_Scroll.jpg`, 22,424,449 bytes, 12,540 × 3,960 pixels |
+| Input SHA-256 | 093dee0b11bfff857edd495d7ba702ea168b81cc6d5de409dee614d01041d0a2 (equals the verified Wikimedia hash) |
+| Input source | https://upload.wikimedia.org/wikipedia/commons/3/31/Great_Isaiah_Scroll.jpg ; description and attribution at https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg |
+| Input acquisition | Original download date not recorded. The local file has modification time 2026-10-04T18:37:01Z. It was not downloaded again for this run. |
+| Settings | Full configuration, no `--fast`. Seed 0. 10,000 permutations for the eight main-scan tests; 2,000 for the further-cut and simulation scans; 1,000 bootstrap resamples per feature and scheme. Not every test uses 10,000 permutations. |
+| Baseline folder | `/home/roy/FS/git/PythonProject/line_level_output`, read only to build `results/before_after_comparison.csv`; not a source of results. It is not included in this archive. |
+
+## Timing
+
+| Measure | Value |
+|---|---|
+| UTC start and end | 2026-10-05T11:29:40Z to 2026-10-05T11:35:08Z |
+| Wall clock, process launch to exit (monotonic) | 327.5 s |
+| Script's internal timer | 326 s (see `stage_timings` in `results/run_metadata.json`) |
+| CPU time (GNU time) | 1,353.6 s user, 16.9 s system |
+| Peak resident memory (GNU time) | 1,081,300 kB |
+
+The wall-clock figure includes splitting the image into columns, the analysis, the figures and all exports. Obtaining the image is excluded.
+
+## Environment
+
+Recorded before the run with the same Python executable, in `evidence/environment.json` and `evidence/pip_freeze.txt`.
+
+- Ubuntu 24.04.5 LTS, kernel 6.8.0-55, x86_64, native machine (no VM or container).
+- Intel Core i7-12700F, 12 physical cores, 20 logical CPUs; 32,695,964 kB RAM.
+- Python 3.12.9 at `/home/roy/FS/miniconda3/bin/python`.
+- Thread settings: `OMP_NUM_THREADS`, `OPENBLAS_NUM_THREADS`, `MKL_NUM_THREADS` and `NUMEXPR_NUM_THREADS` all unset. OpenBLAS pools reported 20 threads and OpenCV 20 threads. This is a multi-threaded run; user CPU time is about four times the wall clock.
+- CPU only: the scripts use NumPy, OpenCV, pandas, SciPy, scikit-image, scikit-learn, matplotlib and seaborn, and pass NumPy arrays to OpenCV, so no call takes a GPU path. OpenCV reports no CUDA devices. This is a statement about the code path, not an inventory of the machine.
+- Other workloads were present (an IDE and a web browser); load average before the run was 1.6.
+
+## Deviations from the procedure
+
+- The interpreter was started with `-W ignore`, which hides Python warnings on the console. It does not change computations. A reviewer who wants to see warnings can rerun without it.
+- `MPLBACKEND=Agg` was set so that figures are written without a display.
+- Paths in the outputs begin with `/media/roy/hdd/git/…`, the resolved form of `/home/roy/FS/git/…`; they are the same folder.
+
+## Relation to the previous v4 run
+
+The previous v4 outputs (`line_level_output_v4`, finished 2026-10-05 12:31:29 local time) were produced by scripts with the same three hashes as this run. All 27 result tables are identical between the two runs, as are all 54 crop hashes. Only timings and paths differ.
+
+On the reported mismatch between "the supplied v4 script" and the hash in those outputs: on this machine the recorded hash of `scroll_lines_v4.py` (1be8b507…) equals both the project file and the copy placed in `scrolls/code/`. The one copy that does differ from a recorded hash is the older `scroll_lines.py` in `scrolls/code/` (132f6492…, against 4ceb1dfe… recorded), which predates a one-line fix to an export column. If the script that was compared was `scroll_lines_v4.py`, the cause is not established here. The snapshot in `code/` is the implementation that produced these results.
+
+## Contents
+
+| Path | Contents |
+|---|---|
+| `code/` | The three scripts, exactly as run |
+| `input/` | The source JPEG |
+| `columns/` | The 54 crops generated by this run |
+| `results/` | All outputs: tables, null distributions, bootstrap samples, figures, overlays, `run_metadata.json`, `MANIFEST.json` |
+| `evidence/` | Command, console log, exit status and timing, GNU time report, environment, package list, script hashes before and after, the consistency checks and the helper scripts that produced these records |
+| `OMITTED_FROM_ARCHIVE.txt` | The feature caches left out of the ZIP, with their hashes |
+| `SHA256SUMS.txt` | SHA-256 of every file in the archive, relative paths; excludes itself and the ZIP |
+
+## What this establishes, and unresolved issues
+
+This package links the result tables to specific code, input, settings and execution conditions, and supports a CPU runtime statement for this machine and thread configuration. The checksum list records the package contents; it does not prove the computations are correct.
+
+It does not establish a second writer, a cause for the visual differences, the validity of the block-permutation null under spatial dependence, the accuracy of the line segmentation, or transfer to other photographs or manuscripts. Also open:
+
+- Sheet-seam positions are a hand-made list read from the image.
+- Line segmentation was inspected by eye on nine columns only.
+- Thresholds and dictionary sizes were chosen on this image.
+- The held-out audit counts component IDs passed to each fit; it supplements reading the code.
+- Bit-for-bit reproduction on another machine or with other package versions has not been tested.

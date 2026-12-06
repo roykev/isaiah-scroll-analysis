@@ -1,0 +1,7 @@
+Task session: start 2026-10-11T15:33:01Z (first command), end 2026-10-11T15:39:48Z (before ZIP); wall 6.8 min, including inspection, writing and packaging. CPU not reported for this phase.
+Whole runs/ tree SHA-256 snapshots before and after: I/O bound, about 2 min each, not separately timed.
+Final run of code/component_acf.py (timed: input hashing; mask re-derivation and darkness for 5,437 components; adjustment; ACF of 42 planned + 14 diagnostic series with 999 within-line permutations each; exports; 3 figures in PNG+SVG; re-hashing)
+  script_start_utc 2026-10-11T15:37:40Z, script_end_utc 2026-10-11T15:38:16Z; in-script wall 35.36 s, process CPU 36.01 s; peak RSS 298,396 kB
+  GNU time: elapsed 35.49 s, user 35.89 s, sys 0.24 s, max RSS 298,396 kB (evidence/gnu_time.txt); single thread (OMP/OPENBLAS/MKL = 1)
+  Three full runs in total: run 1 (planned series only; log evidence/console_log_run1.txt), run 2 (diagnostic + peak criterion), run 3 (trace labels). Planned ACF tables are identical across all three.
+Hardware: 12th Gen Intel Core i7-12700F, 20 logical CPUs; Linux 6.8.0-55-generic. Seeds: SeedSequence(20261011); scheme in run_metadata.json.

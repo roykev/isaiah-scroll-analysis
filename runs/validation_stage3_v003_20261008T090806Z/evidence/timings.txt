@@ -1,0 +1,17 @@
+tests exit 1 2026-10-08T09:09:59Z 2026-10-08T09:10:07Z
+tests exit 1 2026-10-08T09:10:23Z 2026-10-08T09:10:40Z
+tests exit 1 2026-10-08T09:10:54Z 2026-10-08T09:11:10Z
+tests exit 0 2026-10-08T09:11:22Z 2026-10-08T09:11:41Z
+pilot exit 0 2026-10-08T09:12:14Z 2026-10-08T09:12:33Z
+full start 2026-10-08T09:12:33Z
+cut_interval exit 0 2026-10-08T09:12:33Z 2026-10-08T09:44:17Z
+full interrupted at 38000 saved replicates 2026-10-08T09:44:58Z: load average ~90 from BLAS thread oversubscription (16 workers x default OpenBLAS threads); resumed with OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+resumed run killed by mistake during orphan cleanup 2026-10-08T09:52:02Z; relaunched from 40000 saved replicates with single-threaded BLAS
+part3 killed at 44000 saved replicates 2026-10-08T10:04:00Z (shell cleanup error, not a code failure); relaunched part4 from 44000 saved replicates, 16 workers, single-threaded BLAS
+full end 2026-10-08T10:25:53Z
+summarise start 2026-10-08T10:26:00Z
+summarise exit 0 2026-10-08T10:26:03Z
+summarise rerun (dtype handling fix after DtypeWarning) start 2026-10-08T10:26:22Z
+summarise exit 0 2026-10-08T10:26:24Z
+provenance/packaging start 2026-10-08T10:30:13Z
+provenance/packaging end 2026-10-08T10:30:30Z

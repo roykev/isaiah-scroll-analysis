@@ -1,0 +1,13 @@
+run_id,variant,seed,feature,unit_lines,n_units,margin_units,n_eligible_cuts,F_like_max,left_column,left_line,right_column,right_line,cut_on_column_boundary,missing_columns_in_bracket,n_components_before,n_components_after,feature_dimensions
+wikimedia_matched_20261005T150210Z,wikimedia_matched,0,stroke_width,1,1548,179,1191,358.143514238338,29,1,29,2,False,[],23631,22026,1
+wikimedia_matched_20261005T150210Z,wikimedia_matched,0,stroke_width,2,785,91,604,283.796248013923,28,31,29,1,True,[],23598,22059,1
+wikimedia_matched_20261005T150210Z,wikimedia_matched,0,stroke_width,3,533,62,410,239.52775942523527,29,3,29,4,False,[],23691,21966,1
+wikimedia_matched_20261005T150210Z,wikimedia_matched,0,stroke_width,5,328,38,253,185.44615889914002,28,31,29,1,True,[],23598,22059,1
+wikimedia_matched_20261005T150210Z,wikimedia_matched,0,shape_raw,1,1548,179,1191,19.72276883893714,25,32,26,1,True,[],20988,24669,71
+wikimedia_matched_20261005T150210Z,wikimedia_matched,0,shape_raw,2,785,91,604,18.508999661669577,25,32,26,1,True,[],20988,24669,71
+wikimedia_matched_20261005T150210Z,wikimedia_matched,0,shape_raw,3,533,62,410,17.754549337400576,25,32,26,1,True,[],20988,24669,71
+wikimedia_matched_20261005T150210Z,wikimedia_matched,0,shape_raw,5,328,38,253,16.252100137478383,25,32,26,1,True,[],20988,24669,71
+wikimedia_matched_20261005T150210Z,wikimedia_matched,0,shape_stroke_normalized,1,1548,179,1191,11.473741594745237,25,32,26,1,True,[],20988,24669,37
+wikimedia_matched_20261005T150210Z,wikimedia_matched,0,shape_stroke_normalized,2,785,91,604,10.683911153670618,25,32,26,1,True,[],20988,24669,37
+wikimedia_matched_20261005T150210Z,wikimedia_matched,0,shape_stroke_normalized,3,533,62,410,10.160513092273327,25,32,26,1,True,[],20988,24669,37
+wikimedia_matched_20261005T150210Z,wikimedia_matched,0,shape_stroke_normalized,5,328,38,253,9.363713618844843,25,32,26,1,True,[],20988,24669,37

@@ -1,0 +1,41 @@
+[  23.6s] loaded and verified
+[  24.1s] units and PCA
+               source                   family  window  pc  n_units  spearman_with_column  pearson_with_column  eta2_between_column  explained_variance_ratio
+0   wikimedia_matched                shape_raw       1   1     1548                 0.289                0.253                0.292                     0.050
+1   wikimedia_matched                shape_raw       1   2     1548                 0.038                0.041                0.178                     0.041
+2   wikimedia_matched                shape_raw       1   3     1548                 0.251                0.246                0.257                     0.033
+3   wikimedia_matched                shape_raw       5   1      328                 0.408                0.304                0.464                     0.110
+4   wikimedia_matched                shape_raw       5   2      328                 0.028                0.038                0.386                     0.065
+5   wikimedia_matched                shape_raw       5   3      328                 0.468                0.418                0.491                     0.062
+6   wikimedia_matched                shape_raw      10   1      172                 0.370                0.169                0.435                     0.164
+7   wikimedia_matched                shape_raw      10   2      172                 0.634                0.410                0.445                     0.091
+8   wikimedia_matched                shape_raw      10   3      172                 0.067                0.094                0.456                     0.072
+9   wikimedia_matched  shape_stroke_normalized       1   1     1548                 0.120                0.121                0.136                     0.055
+10  wikimedia_matched  shape_stroke_normalized       1   2     1548                 0.063                0.065                0.184                     0.054
+11  wikimedia_matched  shape_stroke_normalized       1   3     1548                 0.096                0.081                0.106                     0.042
+12  wikimedia_matched  shape_stroke_normalized       5   1      328                 0.239                0.143                0.287                     0.098
+13  wikimedia_matched  shape_stroke_normalized       5   2      328                 0.174                0.191                0.434                     0.090
+14  wikimedia_matched  shape_stroke_normalized       5   3      328                 0.089                0.026                0.271                     0.069
+15  wikimedia_matched  shape_stroke_normalized      10   1      172                 0.268                0.094                0.327                     0.154
+16  wikimedia_matched  shape_stroke_normalized      10   2      172                 0.111                0.128                0.339                     0.133
+17  wikimedia_matched  shape_stroke_normalized      10   3      172                 0.148                0.137                0.502                     0.086
+18     zenodo_cleaned                shape_raw       1   1     1502                 0.057                0.058                0.319                     0.045
+19     zenodo_cleaned                shape_raw       1   2     1502                 0.342                0.332                0.350                     0.038
+20     zenodo_cleaned                shape_raw       1   3     1502                 0.285                0.283                0.342                     0.032
+21     zenodo_cleaned                shape_raw       5   1      320                 0.136                0.154                0.584                     0.090
+22     zenodo_cleaned                shape_raw       5   2      320                 0.446                0.416                0.628                     0.075
+23     zenodo_cleaned                shape_raw       5   3      320                 0.387                0.386                0.664                     0.065
+24     zenodo_cleaned                shape_raw      10   1      165                 0.190                0.202                0.670                     0.111
+25     zenodo_cleaned                shape_raw      10   2      165                 0.507                0.427                0.701                     0.097
+26     zenodo_cleaned                shape_raw      10   3      165                 0.353                0.318                0.714                     0.082
+27     zenodo_cleaned  shape_stroke_normalized       1   1     1502                 0.081                0.094                0.291                     0.072
+28     zenodo_cleaned  shape_stroke_normalized       1   2     1502                 0.072                0.073                0.134                     0.051
+29     zenodo_cleaned  shape_stroke_normalized       1   3     1502                 0.066                0.062                0.100                     0.043
+30     zenodo_cleaned  shape_stroke_normalized       5   1      320                 0.113                0.157                0.564                     0.137
+31     zenodo_cleaned  shape_stroke_normalized       5   2      320                 0.343                0.334                0.485                     0.073
+32     zenodo_cleaned  shape_stroke_normalized       5   3      320                 0.057                0.015                0.288                     0.059
+33     zenodo_cleaned  shape_stroke_normalized      10   1      165                 0.115                0.169                0.621                     0.174
+34     zenodo_cleaned  shape_stroke_normalized      10   2      165                 0.389                0.349                0.582                     0.094
+35     zenodo_cleaned  shape_stroke_normalized      10   3      165                 0.377                0.317                0.537                     0.066
+[  27.6s] figures
+done 27.6

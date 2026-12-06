@@ -1,0 +1,36 @@
+[check] PASS v004_axis_reproduced[wikimedia_matched|shape_raw] pc1 vs frozen pc1
+[check] PASS v004_rss_constant_reproduced[wikimedia_matched|shape_raw] 0.4562813922218534 vs 0.4562813922218533
+[check] PASS v004_rss_linear_reproduced[wikimedia_matched|shape_raw] 0.3398175810838795 vs 0.3398175810838795
+[check] PASS v004_rss_step_reproduced[wikimedia_matched|shape_raw] 0.29077397590765425 vs 0.2907739759076542
+[check] PASS v004_step_cut_reproduced[wikimedia_matched|shape_raw] 20.5 vs 20.5
+[step] wikimedia_matched shape_raw: v004 midpoint 20.5 -> corrected boundary 19|20, RSS 0.290774 -> 0.290087
+[check] PASS v004_axis_reproduced[wikimedia_matched|shape_stroke_normalized] pc2 vs frozen pc2
+[check] PASS v004_rss_constant_reproduced[wikimedia_matched|shape_stroke_normalized] 0.2017462689930426 vs 0.2017462689930426
+[check] PASS v004_rss_linear_reproduced[wikimedia_matched|shape_stroke_normalized] 0.1858680063818436 vs 0.1858680063818436
+[check] PASS v004_rss_step_reproduced[wikimedia_matched|shape_stroke_normalized] 0.15136429596967352 vs 0.1513642959696735
+[check] PASS v004_step_cut_reproduced[wikimedia_matched|shape_stroke_normalized] 19.5 vs 19.5
+[step] wikimedia_matched shape_stroke_normalized: v004 midpoint 19.5 -> corrected boundary 19|20, RSS 0.151364 -> 0.148938
+[check] PASS v004_axis_reproduced[zenodo_cleaned|shape_raw] pc2 vs frozen pc2
+[check] PASS v004_rss_constant_reproduced[zenodo_cleaned|shape_raw] 0.4511087622663268 vs 0.4511087622663268
+[check] PASS v004_rss_linear_reproduced[zenodo_cleaned|shape_raw] 0.3364119487524089 vs 0.3364119487524089
+[check] PASS v004_rss_step_reproduced[zenodo_cleaned|shape_raw] 0.279371273477 vs 0.279371273477
+[check] PASS v004_step_cut_reproduced[zenodo_cleaned|shape_raw] 26.5 vs 26.5
+[step] zenodo_cleaned shape_raw: v004 midpoint 26.5 -> corrected boundary 26|27, RSS 0.279371 -> 0.282521
+[check] PASS v004_axis_reproduced[zenodo_cleaned|shape_stroke_normalized] pc2 vs frozen pc2
+[check] PASS v004_rss_constant_reproduced[zenodo_cleaned|shape_stroke_normalized] 0.2571890929880588 vs 0.2571890929880588
+[check] PASS v004_rss_linear_reproduced[zenodo_cleaned|shape_stroke_normalized] 0.1890044098427762 vs 0.1890044098427762
+[check] PASS v004_rss_step_reproduced[zenodo_cleaned|shape_stroke_normalized] 0.15450883369534596 vs 0.1545088336953459
+[check] PASS v004_step_cut_reproduced[zenodo_cleaned|shape_stroke_normalized] 26.5 vs 26.5
+[step] zenodo_cleaned shape_stroke_normalized: v004 midpoint 26.5 -> corrected boundary 26|27, RSS 0.154509 -> 0.157607
+[check] PASS v004_all_frozen_midpoint_cuts_split_a_column [True, True, True, True]
+[check] PASS stage3_identical_denominators_and_dimension_across_models_within_fold 156 (source,feature,target,fold) cells
+[check] PASS stage3_all_six_folds_every_cell 
+[check] PASS stage3_representation_training_only 
+[check] PASS stage3_loss_convention_is_component_weighted_mean data dictionary: weighted_held_out_loss = component-weighted mean; n_f = held_out_components gives total weighted squared error ratio
+[check] PASS pooled_R_reproduces_s3_summary max abs diff 9.99e-16 over 104 rows
+[check] PASS mean_fold_ratio_and_folds_better_reproduce_s3_summary 
+[check] PASS fig6_every_fold_inside_axis range 0.557-2.596
+[check] PASS p3_identical_held_out_columns_across_models_within_fold 
+[check] PASS p3_summary_mean_ratio_reproduced 
+[check] PASS inputs_unchanged_after_execution 91 files
+all checks passed: True | n checks 31 | wall 0.973

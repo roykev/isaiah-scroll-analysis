@@ -1,0 +1,25 @@
+{
+ "started_utc": "2026-10-06T11:38:08Z",
+ "finished_utc": "2026-10-06T11:38:10Z",
+ "elapsed_seconds": 1.4,
+ "exit_status": 0,
+ "command": "compare_partitions.py --wikimedia-run ../wikimedia_matched_20261005T150210Z --wikimedia-full ../isaiah_run_20261005T112916Z --zenodo-run ../zenodo_isaiah_20261005T142538Z --comparison-v2 ../comparison_v2_20261005T150752Z --config partition_agreement_config.json --output . --runs-dir .. --line-review line_review.csv",
+ "code_sha256": "c32d352b8c0f01e86b22e4e02bae39d788a64726934888f2c2fa8b2f3bac35eb",
+ "config_sha256": "68da09353e2aeaa3760f24ec58fda466c606addc45634e09d7d5e28cff71596f",
+ "line_review_sha256": "c3e0b5bae6cf139ffbc37dfb248e04607cdbdd315253805cbbef00021eaa5e08",
+ "line_level_status": "computed",
+ "clustering_comparisons": "not_available: no independently fitted column-clustering assignment exists for the Zenodo images; the only exported clustering is the Wikimedia column-level two-group solution (column_level_output/columns.csv), which has no counterpart",
+ "source_runs": {
+  "wikimedia_full": "../isaiah_run_20261005T112916Z",
+  "wikimedia_matched": "../wikimedia_matched_20261005T150210Z",
+  "zenodo": "../zenodo_isaiah_20261005T142538Z",
+  "zenodo_variant": "binet_cleaned"
+ },
+ "environment": {
+  "python": "3.12.9 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:56:27) [GCC 11.2.0]",
+  "platform": "Linux-6.8.0-55-generic-x86_64-with-glibc2.39",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3",
+  "sklearn": "1.6.1"
+ }
+}

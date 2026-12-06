@@ -1,0 +1,130 @@
+{
+ "run_id": "position_free_clustering_v001_20261008T185132Z",
+ "analysis_version": "position_free_clustering v001",
+ "git": "not a git repository; code snapshot hashes",
+ "code_sha256": {
+  "b4_model_comparison.py": "13eff9e96d53ad6e6136b8187927ad8ac90e347e34d34e7ca03c7822444e892e",
+  "p1_shape_prediction.py": "6c3f3649d70a0a4655ae613eb8acb2dde45fbcac214f6c96279c5c77da11220c",
+  "pf_clustering.py": "3a566e1ce8368b44398d5035945f23c0df727d4e6d793d58f5b3ca636037f324",
+  "pf_package.py": "0f36867f461674be934c9d12742cd711bc53f7f4bd637bf281e926f4174d9dcb",
+  "pf_postfit_diagnostics.py": "62945ba3421ad2e06aa947ffb88d92af208737823bb573efc5ae65504bdbb211",
+  "s3_shape_prediction.py": "bac23c400fe1e7cbd92868c610d3fde536efdd690e809eec949de66084b8c0f9",
+  "scroll.py": "8f7f79b39fcb36a610f8c42d3277e200476901ce1df5e735f471c08034d4619e",
+  "scroll_lines.py": "4ceb1dfef87568662714b269eb48bb26ed98ed955fb1988a539d7812aaddb450",
+  "scroll_lines_v4.py": "1be8b507b3c683ce5ba19a9120576d3cc8b878ac7bcb8f0b6e7b408f6ccbb731",
+  "zenodo_isaiah.py": "e8fbd767035dde460e1a416b9b6bf0bd99592cd915bc9fbd583bca84e09b1c31"
+ },
+ "config_sha256": "9c87ec834dc61ca07a7442c889e331997807d32d882bfe2f418726954d41386f",
+ "seeds": {
+  "kmeans": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "subsampling_master": 20261008,
+  "rule": "entropy = SHA-256('pfc_v001|subsample|<replicate>')[:32 hex] -> SeedSequence; child 0 draws the column subset (shared by both sources, both families, all representations), child 1 -> generate_state(1)[0] is the KMeans random_state",
+  "dictionary_and_baseline": 0
+ },
+ "environment": {
+  "python": "3.12.9 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:56:27) [GCC 11.2.0]",
+  "platform": "Linux-6.8.0-55-generic-x86_64-with-glibc2.39",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3",
+  "scipy": "1.15.2",
+  "sklearn": "1.6.1",
+  "matplotlib": "3.11.2"
+ },
+ "threads": {
+  "env": {
+   "OMP_NUM_THREADS": "1",
+   "OPENBLAS_NUM_THREADS": "1",
+   "MKL_NUM_THREADS": "1"
+  },
+  "observed_pools": [
+   {
+    "user_api": "blas",
+    "internal_api": "openblas",
+    "num_threads": 1,
+    "prefix": "libscipy_openblas",
+    "filepath": "/media/roy/hdd/miniconda3/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-32a4b2a6.so",
+    "version": "0.3.31.188.0",
+    "threading_layer": "pthreads",
+    "architecture": "Haswell"
+   },
+   {
+    "user_api": "blas",
+    "internal_api": "openblas",
+    "num_threads": 1,
+    "prefix": "libscipy_openblas",
+    "filepath": "/media/roy/hdd/miniconda3/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-68440149.so",
+    "version": "0.3.28",
+    "threading_layer": "pthreads",
+    "architecture": "Haswell"
+   },
+   {
+    "user_api": "openmp",
+    "internal_api": "openmp",
+    "num_threads": 1,
+    "prefix": "libgomp",
+    "filepath": "/media/roy/hdd/miniconda3/lib/python3.12/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+    "version": null
+   },
+   {
+    "user_api": "blas",
+    "internal_api": "openblas",
+    "num_threads": 1,
+    "prefix": "libopenblas",
+    "filepath": "/media/roy/hdd/miniconda3/lib/python3.12/site-packages/opencv_python.libs/libopenblasp-r0-59ffcd50.3.15.so",
+    "version": "0.3.15",
+    "threading_layer": "pthreads",
+    "architecture": "Haswell"
+   }
+  ]
+ },
+ "stage_end_seconds": {
+  "load_and_verify": 24.23,
+  "pca_and_kmeans_grid": 66.88,
+  "tables_and_agreement": 68.51,
+  "subsampling": 113.02,
+  "figures": 116.67
+ },
+ "total_seconds": 116.68,
+ "warnings_caught_in_kmeans": 0,
+ "finished_utc": "2026-10-08T18:57:00Z",
+ "plan_sha256_at_execution": "7b743e49a7ddd7c468d0fd37570f09bcc6765eaf95df77081327b05ac0988b4b",
+ "plan_sha256_final_with_deviations": "71c78d5a6fe5e5844bb78994a2ffd1eec3692591e4fbc0b024f0b95b2880425a",
+ "runtime": {
+  "timings_utc": [
+   "start 2026-10-08T18:54:25Z",
+   "exit 1 2026-10-08T18:54:50Z",
+   "restart after fix (cut_summary variant filter) 2026-10-08T18:55:02Z",
+   "exit 0 2026-10-08T18:57:00Z"
+  ],
+  "gnu_time_user_s": 120.15,
+  "gnu_time_system_s": 2.11,
+  "gnu_time_elapsed": "1:57.52",
+  "peak_rss_kb": 507972,
+  "peak_rss_method": "GNU time ru_maxrss of the single analysis process (no multiprocessing used)",
+  "cpu": "Intel Core i7-12700F, 12 cores / 20 threads, 32 GB RAM",
+  "os": "Ubuntu 24.04.5 LTS",
+  "gpu": "not used"
+ },
+ "postfit_diagnostics": "code/pf_postfit_diagnostics.py run after the main script on tables/line_assignments.csv (plan deviation 2)"
+}

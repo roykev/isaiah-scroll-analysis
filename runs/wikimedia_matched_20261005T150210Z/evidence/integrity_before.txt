@@ -1,0 +1,22 @@
+# Integrity of the three existing folders before any work, 2026-10-05T15:02:10Z
+isaiah_run_20261005T112916Z: SHA256SUMS.txt verifies (168 files; results/cache/ is not listed in it by design)
+zenodo_isaiah_20261005T142538Z: SHA256SUMS.txt verifies (43 files; acquisition/, overlays and precheck/ are not listed in it by design)
+comparison_20261005T144748Z: has no manifest (omission). Hashes taken now:
+    57bb791fc15b6b1a951e4259321fc9cd1d4a21696b8bc831b6db633305b4bda2  column_alignment_check.csv
+    dd52aa604ef379ccebce6a571b9cf2a055bd4e9a26c94850d2e9935236b8fa33  column_boundary_curve_agreement.csv
+    e7376504b90a3aa7ad2bf77851ab543b371aa71490cd4c7d2b1a516cff8bac42  column_boundary_relative_F.csv
+    681ab96a394c6a093e72b911d6c0dc6740b44577c0f21342d19c784ffb76ac05  compare.py
+    ac234221230d2cd81ea3e64029bd43552ffc89d9268aefe41c0981f5cc0c7623  comparison_metadata.json
+    e2d9dc0fb6abaf7411158df8c75e12193342e5f528662eb3989f4f075b7eaa15  comparison_report.md
+    16d0b3dcfb5440e176252a4ecc980f7057cb13fbc4e6f76c35e97422598653f4  cut_comparison.csv
+    ca7abdf0d19502479df3c06be086653f81eb1e4263897a0a26c8960b58823529  held_out_agreement_comparison.csv
+    c11e19a6378113e147b1f4e8585f5a12ff8fec91c4eb47f08d0f38b0c88a4fa6  per_column_agreement.csv
+    5d41b0c4aa382209623b2eae6709fe7367305c88d82544239cdf354557fc9aef  per_column_comparison.png
+    b2062a8b5d580b9a2402e79ef81bed3261e17bf6fb03d3133bc1aef60a5901cf  per_column_side_by_side.csv
+isaiah_run_20261005T112916Z/results/cache (not in its manifest). Hashes taken now:
+    a59b98353e47d039c424fcb089be01b62336d2251afd1ea98c073aab9463456a  results/cache/letters_c12.npz
+    9d1376e48d692adf60c3a4cdf6eee04a4eda44912f0af8ab1c52e72928ac01be  results/cache/letters_c9.npz
+    fab1669092f963633720b3d2ef7528f542aa9cd50c063e6eb9f4f595c61fff54  results/cache/sim_first_part_ink_spread0.3.npz
+    dcfe3b8858c70af6e4925ed3b1452547e1ba869c0fee119778e643b04c2309fa  results/cache/sim_first_part_threshold_c9.npz
+    aa14bbce238f72c4310535643a68229c5051f2835ccb4acd6e3741fcfbf28a2c  results/cache/sim_second_part_ink_spread0.4.npz
+    279ffbfa040b4d234166fa63d0d48c5f9168eb665c320862e3b25cee8a8ed6f5  results/cache/sim_second_part_threshold_c8.npz

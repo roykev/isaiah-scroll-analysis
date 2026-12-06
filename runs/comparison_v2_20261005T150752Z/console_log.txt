@@ -1,0 +1,129 @@
+nonfinite or invalid inputs: 0
+               source                  feature  left_column  left_line  right_column  right_line gap_columns  F_like_max      bootstrap_95_components_within_lines  bootstrap_modal_column  share_in_modal_column  exceedances_columns  exceedances_sheets
+0      wikimedia_full             stroke_width           29          1            29           2          []      371.23  column 26, line 22 to column 29, line 18                      29                   0.43                    0                   0
+1      wikimedia_full                shape_raw           26         27            26          28          []       19.49   column 25, line 32 to column 29, line 2                      26                   0.65                    0                   0
+2      wikimedia_full  shape_stroke_normalized           25         32            26           1          []       12.39   column 25, line 27 to column 29, line 2                      25                   0.70                    0                 107
+3   wikimedia_matched             stroke_width           29          1            29           2          []      358.14  column 26, line 21 to column 29, line 18                      29                   0.40                    0                   0
+4   wikimedia_matched                shape_raw           25         32            26           1          []       19.72  column 25, line 32 to column 28, line 31                      26                   0.58                    0                   2
+5   wikimedia_matched  shape_stroke_normalized           25         32            26           1          []       11.47  column 25, line 30 to column 27, line 19                      25                   0.62                    0                  56
+6      zenodo_cleaned             stroke_width           29         18            29          19          []      584.71  column 29, line 15 to column 29, line 30                      29                   1.00                    0                   0
+7      zenodo_cleaned                shape_raw           29         14            29          15          []       20.04   column 29, line 9 to column 29, line 28                      29                   0.99                    0                   0
+8      zenodo_cleaned  shape_stroke_normalized           29         17            29          18          []       18.37  column 28, line 22 to column 29, line 21                      29                   0.69                    0                   0
+9       zenodo_direct             stroke_width           29         30            30           1          []      830.72  column 29, line 26 to column 29, line 30                      29                   1.00                    0                   0
+10      zenodo_direct                shape_raw           29         30            30           1          []       33.96  column 29, line 28 to column 29, line 30                      29                   1.00                    0                   0
+11      zenodo_direct  shape_stroke_normalized           26         24            26          25          []       26.86  column 26, line 24 to column 29, line 30                      26                   0.48                    0                   0
+             source_a           source_b                        measure              subset  n_columns  pearson  spearman  same_sign_columns                   columns_with_different_sign
+0      wikimedia_full  wikimedia_matched               stroke_width_rel  all shared columns         52    1.000     1.000                NaN                                           NaN
+1      wikimedia_full  wikimedia_matched               stroke_width_rel   columns 1-24 only         23    1.000     1.000                NaN                                           NaN
+2      wikimedia_full  wikimedia_matched               stroke_width_rel  columns 31-54 only         23    1.000     1.000                NaN                                           NaN
+3      wikimedia_full  wikimedia_matched             score_stroke_width  all shared columns         52    1.000     1.000               52.0                                            []
+4      wikimedia_full  wikimedia_matched             score_stroke_width   columns 1-24 only         23    1.000     1.000                NaN                                           NaN
+5      wikimedia_full  wikimedia_matched             score_stroke_width  columns 31-54 only         23    1.000     1.000                NaN                                           NaN
+6      wikimedia_full  wikimedia_matched                score_shape_raw  all shared columns         52    0.992     0.990               51.0                                          [26]
+7      wikimedia_full  wikimedia_matched                score_shape_raw   columns 1-24 only         23    0.944     0.927                NaN                                           NaN
+8      wikimedia_full  wikimedia_matched                score_shape_raw  columns 31-54 only         23    0.990     0.981                NaN                                           NaN
+9      wikimedia_full  wikimedia_matched  score_shape_stroke_normalized  all shared columns         52    0.978     0.976               48.0                              [13, 14, 15, 21]
+10     wikimedia_full  wikimedia_matched  score_shape_stroke_normalized   columns 1-24 only         23    0.940     0.910                NaN                                           NaN
+11     wikimedia_full  wikimedia_matched  score_shape_stroke_normalized  columns 31-54 only         23    0.963     0.946                NaN                                           NaN
+12     wikimedia_full     zenodo_cleaned               stroke_width_rel  all shared columns         52    0.834     0.771                NaN                                           NaN
+13     wikimedia_full     zenodo_cleaned               stroke_width_rel   columns 1-24 only         23    0.394     0.207                NaN                                           NaN
+14     wikimedia_full     zenodo_cleaned               stroke_width_rel  columns 31-54 only         23    0.551     0.521                NaN                                           NaN
+15     wikimedia_full     zenodo_cleaned             score_stroke_width  all shared columns         52    0.827     0.771               46.0                      [27, 29, 32, 37, 42, 45]
+16     wikimedia_full     zenodo_cleaned             score_stroke_width   columns 1-24 only         23    0.402     0.207                NaN                                           NaN
+17     wikimedia_full     zenodo_cleaned             score_stroke_width  columns 31-54 only         23    0.549     0.533                NaN                                           NaN
+18     wikimedia_full     zenodo_cleaned                score_shape_raw  all shared columns         52    0.854     0.844               47.0                          [26, 27, 29, 42, 53]
+19     wikimedia_full     zenodo_cleaned                score_shape_raw   columns 1-24 only         23    0.429     0.559                NaN                                           NaN
+20     wikimedia_full     zenodo_cleaned                score_shape_raw  columns 31-54 only         23    0.655     0.457                NaN                                           NaN
+21     wikimedia_full     zenodo_cleaned  score_shape_stroke_normalized  all shared columns         52    0.797     0.801               43.0          [10, 21, 26, 27, 28, 50, 52, 53, 54]
+22     wikimedia_full     zenodo_cleaned  score_shape_stroke_normalized   columns 1-24 only         23    0.472     0.534                NaN                                           NaN
+23     wikimedia_full     zenodo_cleaned  score_shape_stroke_normalized  columns 31-54 only         23    0.531     0.510                NaN                                           NaN
+24  wikimedia_matched     zenodo_cleaned               stroke_width_rel  all shared columns         52    0.834     0.771                NaN                                           NaN
+25  wikimedia_matched     zenodo_cleaned               stroke_width_rel   columns 1-24 only         23    0.394     0.207                NaN                                           NaN
+26  wikimedia_matched     zenodo_cleaned               stroke_width_rel  columns 31-54 only         23    0.551     0.521                NaN                                           NaN
+27  wikimedia_matched     zenodo_cleaned             score_stroke_width  all shared columns         52    0.827     0.771               46.0                      [27, 29, 32, 37, 42, 45]
+28  wikimedia_matched     zenodo_cleaned             score_stroke_width   columns 1-24 only         23    0.402     0.207                NaN                                           NaN
+29  wikimedia_matched     zenodo_cleaned             score_stroke_width  columns 31-54 only         23    0.549     0.533                NaN                                           NaN
+30  wikimedia_matched     zenodo_cleaned                score_shape_raw  all shared columns         52    0.868     0.865               48.0                              [27, 29, 42, 53]
+31  wikimedia_matched     zenodo_cleaned                score_shape_raw   columns 1-24 only         23    0.499     0.644                NaN                                           NaN
+32  wikimedia_matched     zenodo_cleaned                score_shape_raw  columns 31-54 only         23    0.667     0.468                NaN                                           NaN
+33  wikimedia_matched     zenodo_cleaned  score_shape_stroke_normalized  all shared columns         52    0.811     0.815               41.0  [10, 13, 14, 15, 26, 27, 28, 50, 52, 53, 54]
+34  wikimedia_matched     zenodo_cleaned  score_shape_stroke_normalized   columns 1-24 only         23    0.514     0.526                NaN                                           NaN
+35  wikimedia_matched     zenodo_cleaned  score_shape_stroke_normalized  columns 31-54 only         23    0.588     0.556                NaN                                           NaN
+                                     group           source_a           source_b                  feature  n_boundaries  pearson_relative_curves  best_boundary_a  best_boundary_b
+0                                     main     wikimedia_full  wikimedia_matched             stroke_width            37                    0.999               28               28
+1                                     main     wikimedia_full  wikimedia_matched                shape_raw            37                    0.997               25               25
+2                                     main     wikimedia_full  wikimedia_matched  shape_stroke_normalized            37                    0.981               25               25
+3                                     main     wikimedia_full     zenodo_cleaned             stroke_width            37                    0.895               28               29
+4                                     main     wikimedia_full     zenodo_cleaned                shape_raw            37                    0.902               25               29
+5                                     main     wikimedia_full     zenodo_cleaned  shape_stroke_normalized            37                    0.906               25               28
+6                                     main  wikimedia_matched     zenodo_cleaned             stroke_width            37                    0.892               28               29
+7                                     main  wikimedia_matched     zenodo_cleaned                shape_raw            37                    0.871               25               29
+8                                     main  wikimedia_matched     zenodo_cleaned  shape_stroke_normalized            37                    0.842               25               28
+9   appendix (direct variant, descriptive)     wikimedia_full      zenodo_direct             stroke_width            37                    0.911               28               29
+10  appendix (direct variant, descriptive)     wikimedia_full      zenodo_direct                shape_raw            37                    0.930               25               29
+11  appendix (direct variant, descriptive)     wikimedia_full      zenodo_direct  shape_stroke_normalized            37                    0.935               25               26
+12  appendix (direct variant, descriptive)     zenodo_cleaned      zenodo_direct             stroke_width            37                    0.992               29               29
+13  appendix (direct variant, descriptive)     zenodo_cleaned      zenodo_direct                shape_raw            37                    0.985               29               29
+14  appendix (direct variant, descriptive)     zenodo_cleaned      zenodo_direct  shape_stroke_normalized            37                    0.992               28               26
+source                                               wikimedia_full  wikimedia_matched  zenodo_cleaned  zenodo_direct
+held_out_unit feature                 snippet_lines                                                                  
+column        shape_raw               1                       0.748              0.747           0.781          0.806
+                                      5                       0.855              0.859           0.884          0.918
+                                      10                      0.886              0.897           0.929          0.941
+              shape_stroke_normalized 1                       0.659              0.656           0.710          0.741
+                                      5                       0.758              0.745           0.830          0.871
+                                      10                      0.811              0.806           0.900          0.934
+              stroke_width            1                       0.670              0.668           0.730          0.767
+                                      5                       0.761              0.762           0.845          0.866
+                                      10                      0.815              0.817           0.910          0.919
+sheet         shape_raw               1                       0.731              0.687           0.726          0.791
+                                      5                       0.828              0.778           0.842          0.888
+                                      10                      0.871              0.811           0.888          0.924
+              shape_stroke_normalized 1                       0.627              0.625           0.660          0.730
+                                      5                       0.718              0.697           0.774          0.865
+                                      10                      0.763              0.730           0.836          0.927
+              stroke_width            1                         NaN              0.670           0.709          0.739
+                                      5                         NaN              0.763           0.815          0.834
+                                      10                        NaN              0.823           0.879          0.885
+physical_column                                     24    25    26    27    28    29    30    31
+wikimedia_full__score_stroke_width               -0.90 -0.59 -0.52  0.26 -0.51  0.93  1.41  0.19
+wikimedia_full__score_shape_raw                  -0.53 -1.50  0.14  0.30 -0.10  1.25  1.24  0.72
+wikimedia_full__score_shape_stroke_normalized    -0.26 -1.82  0.81  0.21  0.10  1.66  1.12  1.74
+wikimedia_matched__score_stroke_width            -0.89 -0.58 -0.51  0.27 -0.50  0.94  1.42  0.19
+wikimedia_matched__score_shape_raw               -0.38 -1.39 -0.15  0.33 -0.17  1.09  1.33  0.61
+wikimedia_matched__score_shape_stroke_normalized -0.53 -2.03  0.73  0.59  0.04  1.48  1.23  1.85
+zenodo_cleaned__score_stroke_width               -0.75 -1.73 -1.66 -0.76 -1.41 -0.79  1.74  0.27
+zenodo_cleaned__score_shape_raw                  -0.68 -1.84 -0.91 -0.64 -0.86 -0.44  1.35  1.15
+zenodo_cleaned__score_shape_stroke_normalized    -0.33 -1.87 -0.32 -0.27 -0.78  0.21  1.59  1.29
+                     feature boundary  wikimedia_full_relative_to_own_maximum  wikimedia_matched_relative_to_own_maximum  zenodo_cleaned_relative_to_own_maximum
+23              stroke_width    24|25                                    0.88                                       0.88                                    0.49
+24              stroke_width    25|26                                    0.93                                       0.93                                    0.61
+25              stroke_width    26|27                                    0.96                                       0.96                                    0.71
+26              stroke_width    27|28                                    0.94                                       0.94                                    0.76
+27              stroke_width    28|29                                    1.00                                       1.00                                    0.90
+28              stroke_width    29|30                                    0.92                                       0.91                                    0.98
+29              stroke_width    30|31                                    0.79                                       0.78                                    0.79
+76                 shape_raw    24|25                                    0.88                                       0.88                                    0.67
+77                 shape_raw    25|26                                    0.99                                       1.00                                    0.79
+78                 shape_raw    26|27                                    0.99                                       0.98                                    0.84
+79                 shape_raw    27|28                                    0.97                                       0.96                                    0.88
+80                 shape_raw    28|29                                    0.98                                       0.97                                    0.96
+81                 shape_raw    29|30                                    0.91                                       0.89                                    0.99
+82                 shape_raw    30|31                                    0.84                                       0.80                                    0.88
+129  shape_stroke_normalized    24|25                                    0.85                                       0.86                                    0.76
+130  shape_stroke_normalized    25|26                                    1.00                                       1.00                                    0.87
+131  shape_stroke_normalized    26|27                                    0.95                                       0.93                                    0.90
+132  shape_stroke_normalized    27|28                                    0.93                                       0.90                                    0.91
+133  shape_stroke_normalized    28|29                                    0.95                                       0.90                                    1.00
+134  shape_stroke_normalized    29|30                                    0.88                                       0.82                                    0.97
+135  shape_stroke_normalized    30|31                                    0.83                                       0.78                                    0.88
+   held_out_block                  feature held_out_columns left_training_position_full right_training_position_full reference_side_full left_training_position_matched right_training_position_matched reference_side_matched  reference_side_changed
+2         sheet 3                shape_raw             8-11          column 25, line 32            column 26, line 1                   A             column 26, line 27              column 26, line 28                      A                   False
+4         sheet 5                shape_raw            16-19          column 26, line 27           column 26, line 28                   A             column 25, line 32               column 26, line 1                      A                   False
+6         sheet 7                shape_raw            23-25          column 26, line 27           column 26, line 28                   A             column 22, line 22              column 22, line 23                      B                    True
+8         sheet 9                shape_raw            28-30          column 26, line 27           column 26, line 28                   B             column 25, line 32               column 26, line 1                      B                   False
+10       sheet 11                shape_raw            34-36          column 25, line 32            column 26, line 1                   B              column 26, line 1               column 26, line 2                      B                   False
+12       sheet 13                shape_raw            40-43          column 26, line 27           column 26, line 28                   B             column 28, line 31               column 29, line 1                      B                   False
+14       sheet 15                shape_raw            47-49          column 25, line 32            column 26, line 1                   B             column 26, line 27              column 26, line 28                      B                   False
+15       sheet 16                shape_raw            50-52          column 26, line 20           column 26, line 21                   B             column 25, line 32               column 26, line 1                      B                   False
+17        sheet 1  shape_stroke_normalized              1-3          column 25, line 32            column 26, line 1                   A              column 26, line 5               column 26, line 6                      A                   False

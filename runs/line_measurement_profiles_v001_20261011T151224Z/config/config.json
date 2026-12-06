@@ -1,0 +1,18 @@
+{
+ "run_id": "line_measurement_profiles_v001_20261011T151224Z",
+ "kind": "descriptive visualisation of existing line-level measurements",
+ "sources": {
+  "wikimedia_matched": {"run": "wikimedia_matched_20261005T150210Z", "expected_lines": 1548, "expected_columns": 52, "shape_representation": "deterministic re-execution of frozen fit_letter_model on frozen cache letters_c12.npz (52-column subset as matched_run.py), verified against frozen type labels and scan statistics"},
+  "zenodo_cleaned": {"run": "zenodo_isaiah_20261005T142538Z", "variant": "binet_cleaned", "expected_lines": 1502, "expected_columns": 52, "shape_representation": "frozen results/component_shape_vectors_binet_cleaned.npz"},
+  "wikimedia_full_54_optional": {"run": "isaiah_run_20261005T112916Z", "expected_lines": 1608, "expected_columns": 54, "shape_representation": "frozen results/letter_vectors.npz"}
+ },
+ "width": "line mean of component stroke_rel (ink pixels / skeleton pixels on the size-normalised 32x32 patch); not standardised",
+ "shape_score": "2*(z_line - (mA+mB)/2).(mB-mA)/|mB-mA|^2; mA, mB = component-weighted part means at the full-data strongest 1-line cut (frozen strongest_cut, margin_for); one fixed axis per family per source",
+ "moving_mean": {"window_lines": 5, "centred": true, "min_observations": 5, "within_column_only": true, "weights": "none"},
+ "inspection_region_columns": [25, 30],
+ "x_axis": "sequential 0-based line index of each source (frozen global_line); top axis physical column",
+ "fit_letter_model": {"n_types": 30, "seed": 0, "minibatchkmeans": {"n_init": 3, "batch_size": 4096}, "pca_variance": 0.8, "whiten": true},
+ "threads": "default (unset), as in the original matched run",
+ "figure": {"png_dpi": 200, "points": "#2a78d6", "moving_mean": "#eb6834", "inspection_shade": "#eda100 alpha 0.13", "column_boundaries": "#d9d8d4", "missing_column": "#52514e dashed"},
+ "tolerances": {"scan_F_rtol": 1e-9, "stroke_rel_roundtrip_abs": 1e-12, "width_vs_frozen_rtol": 1e-12, "column_width_abs": 1e-9}
+}

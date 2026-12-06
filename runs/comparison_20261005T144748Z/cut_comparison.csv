@@ -1,0 +1,10 @@
+source,feature,n_columns,n_lines,cut_after,cut_position_in_columns,F_like_max,bootstrap_95,modal_column,share_in_modal_column,exceedances_columns,exceedances_sheets
+wikimedia,stroke_width,54,1608,29:1,29.033333333333335,371.2327882189836,"column 26, line 22 to column 29, line 18",29,0.432,0,0
+binet_cleaned,stroke_width,52,1502,29:18,29.6,584.7080159885685,"column 29, line 15 to column 29, line 30",29,1.0,0,0
+binet_direct,stroke_width,52,1580,29:30,30.0,830.7240346834534,"column 29, line 26 to column 29, line 30",29,1.0,0,0
+wikimedia,shape_raw,54,1608,26:27,26.818181818181817,19.48895326310407,"column 25, line 32 to column 29, line 2",26,0.652,0,0
+binet_cleaned,shape_raw,52,1502,29:14,29.466666666666665,20.039516963722672,"column 29, line 9 to column 29, line 28",29,0.993,0,0
+binet_direct,shape_raw,52,1580,29:30,30.0,33.960713553241185,"column 29, line 28 to column 29, line 30",29,0.999,0,0
+wikimedia,shape_stroke_normalized,54,1608,25:32,26.0,12.389200595552104,"column 25, line 27 to column 29, line 2",25,0.697,0,107
+binet_cleaned,shape_stroke_normalized,52,1502,29:17,29.566666666666666,18.368450793120708,"column 28, line 22 to column 29, line 21",29,0.694,0,0
+binet_direct,shape_stroke_normalized,52,1580,26:24,26.75,26.86227085546472,"column 26, line 24 to column 29, line 30",26,0.484,0,0

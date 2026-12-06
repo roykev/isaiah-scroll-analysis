@@ -1,0 +1,9 @@
+item,finding,evidence,status
+block reordering,groups = indices of each block; order = concatenation of groups in a permuted block order; within-block index order is preserved (np.where returns sorted indices),block_permutation_test source,as declared
+statistic per permutation,nanmax of cut_scan over all admissible cuts; the full admissible scan is repeated for every permutation,np.nanmax(cut_scan(...)) in block_permutation_test,as declared
+line weights,units carry sums of letter vectors and letter counts; means are count-weighted; the F-like statistic weights units by letter count,cut_scan uses sums and counts,as declared
+cut eligibility,"margin = max(2, round(N_units * 6 / number of columns)); cuts closer than the margin to either end are NaN; the margin is computed from the unpermuted unit count and reused in permutations (same count)","margin_for, cut_scan",as declared; eligibility does not move with the permutation
+gaps (missing columns),the scan runs on the concatenated sequence of available lines; a cut between the last line before a missing column and the first after it is an ordinary admissible cut; the gap is only labelled in the exports,cut_curves bridges_missing_columns flag (zenodo_isaiah.analyse_variant),as declared; no special treatment in the statistic
+representation fitting,"letter types, PCA and standardisation are fitted once on all data before the scan; permutations reorder units of that fixed representation",analyse_variant computes vectors before the permutation loop,conditional calibration: the null is for a fixed representation
+p-value,(exceedances + 1) / (permutations + 1) with exceedance = null max >= observed,block_permutation_test,as declared
+what the test asks,"whether the ordered separation exceeds that under reordering of intact columns (or sheets); it does not distinguish a localized step from smooth drift, both of which make columns non-exchangeable",definition,interpretation

@@ -1,0 +1,13 @@
+feature,scenario_id,replicate,F_like_max,p,cut_left_global_line,cut_left_column,cut_left_line,cut_position_columns,step_vs_spline_rss_ratio,status,planted_boundary_position_columns,planted_left_global_line,signed_error_lines,abs_error_lines,signed_error_columns,abs_error_columns,within_one_column,within_30_lines
+shape_raw,constant_amp0.0__D1_independent_offsets_estimated_cov,7,3.939468414387291,0.41,350.0,12.0,29.0,12.935483870967742,1.0025539082811956,ok,,,,,,,,
+shape_raw,linear_drift_amp0.5__D3_stress,7,19.22944356727287,0.005,833.0,29.0,3.0,29.1,1.0144426628968892,ok,,,,,,,,
+shape_raw,nonlinear_drift_amp1.0__D2spl_serial_spline_detrended,7,4.820391564046309,0.05,1300.0,44.0,28.0,45.0,1.0037431331943771,ok,,,,,,,,
+shape_raw,step_after27_amp1.0__D2lin_serial_linear_detrended,7,10.271915625299163,0.005,736.0,25.0,31.0,25.96875,1.0043343013780457,ok,28.0,799.0,-63.0,63.0,-2.03125,2.03125,False,False
+shape_stroke_normalized,constant_amp0.0__D1_independent_offsets_estimated_cov,7,4.430180271618969,0.225,972.0,33.0,23.0,33.793103448275865,1.0012286114947562,ok,,,,,,,,
+shape_stroke_normalized,linear_drift_amp0.5__D3_stress,7,24.1578553339015,0.005,677.0,24.0,4.0,24.125,1.0155143651189522,ok,,,,,,,,
+shape_stroke_normalized,nonlinear_drift_amp1.0__D2spl_serial_spline_detrended,7,4.686322854065748,0.18,354.0,13.0,2.0,13.0625,1.0037507624094197,ok,,,,,,,,
+shape_stroke_normalized,step_after27_amp1.0__D2lin_serial_linear_detrended,7,11.599523989766816,0.005,804.0,28.0,5.0,28.161290322580644,1.0029262644984362,ok,28.0,799.0,5.0,5.0,0.16129032258064413,0.16129032258064413,True,True
+stroke_width,constant_amp0.0__D1_independent_offsets_estimated_cov,7,5.395474361554499,0.825,521.0,19.0,5.0,19.147058823529413,1.0000428873151304,ok,,,,,,,,
+stroke_width,linear_drift_amp0.5__D3_stress,7,125.56583722648234,0.02,453.0,17.0,2.0,17.060606060606062,0.9660770069082544,ok,,,,,,,,
+stroke_width,nonlinear_drift_amp1.0__D2spl_serial_spline_detrended,7,76.31012209336969,0.005,312.0,11.0,21.0,11.7,1.0410148539706587,ok,,,,,,,,
+stroke_width,step_after27_amp1.0__D2lin_serial_linear_detrended,7,431.88686659188994,0.005,814.0,28.0,15.0,28.483870967741936,0.966137660708792,ok,28.0,799.0,15.0,15.0,0.4838709677419359,0.4838709677419359,True,True

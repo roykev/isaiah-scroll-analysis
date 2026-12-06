@@ -1,0 +1,23 @@
+	Command being timed: "/home/roy/FS/miniconda3/bin/python -u -W ignore /media/roy/hdd/git/PythonProject/runs/isaiah_run_20261005T112916Z/code/scroll_lines_v4.py --image /media/roy/hdd/git/PythonProject/runs/isaiah_run_20261005T112916Z/input/Great_Isaiah_Scroll.jpg --columns-dir /media/roy/hdd/git/PythonProject/runs/isaiah_run_20261005T112916Z/columns --output-dir /media/roy/hdd/git/PythonProject/runs/isaiah_run_20261005T112916Z/results --baseline-dir /home/roy/FS/git/PythonProject/line_level_output"
+	User time (seconds): 1353.58
+	System time (seconds): 16.94
+	Percent of CPU this job got: 418%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:27.49
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1081300
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1462854
+	Voluntary context switches: 461236
+	Involuntary context switches: 507078
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 481664
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,13 @@
+source_a,source_b,measure,n_columns,pearson,spearman,same_sign_columns,columns_with_different_sign
+wikimedia,binet_cleaned,stroke_width_rel,52,0.8343491077802168,0.7711943993852984,,
+wikimedia,binet_cleaned,score_stroke_width,52,0.8271501742209907,0.7705967728165285,46.0,"[27, 29, 32, 37, 42, 45]"
+wikimedia,binet_cleaned,score_shape_raw,52,0.8543079462689931,0.8437633398787671,47.0,"[26, 27, 29, 42, 53]"
+wikimedia,binet_cleaned,score_shape_stroke_normalized,52,0.796963162029998,0.8011611030478955,43.0,"[10, 21, 26, 27, 28, 50, 52, 53, 54]"
+wikimedia,binet_direct,stroke_width_rel,52,0.7887515007261395,0.7267139076240076,,
+wikimedia,binet_direct,score_stroke_width,52,0.7805209712091077,0.7246649022453684,46.0,"[27, 29, 32, 37, 42, 52]"
+wikimedia,binet_direct,score_shape_raw,52,0.8344312065139875,0.8062836164944933,48.0,"[26, 27, 29, 53]"
+wikimedia,binet_direct,score_shape_stroke_normalized,52,0.8128709444301729,0.8121745069580808,46.0,"[10, 21, 26, 50, 53, 54]"
+binet_cleaned,binet_direct,stroke_width_rel,52,0.9432798360097039,0.9307606932468196,,
+binet_cleaned,binet_direct,score_stroke_width,52,0.9406811636582993,0.9287970630922905,50.0,"[45, 52]"
+binet_cleaned,binet_direct,score_shape_raw,52,0.9275013420247044,0.9030991206351916,51.0,[42]
+binet_cleaned,binet_direct,score_shape_stroke_normalized,52,0.956390437629473,0.9524460001707504,49.0,"[27, 28, 52]"

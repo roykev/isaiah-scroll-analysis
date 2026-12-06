@@ -1,0 +1,2 @@
+# position_free_units_v002_20261009T061328Z
+Multi-line units (1/5/10 lines), 128-dim residual means, PCA, first three PCs coloured by column; parent position_free_clustering_v001_20261008T185132Z. Read `comparison_report.md`; plan with deviations `analysis_plan.md`; code snapshot `code/`; `run_metadata.json`; `manifest.sha256`. Reproduce: `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python code/pf_units.py; python code/pf_package.py` with the frozen runs at `../<run>/` (hashes in `evidence/input_manifest.csv`).

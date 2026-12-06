@@ -1,0 +1,48 @@
+{
+ "run_id": "validation_stage3_v001_20261008T071144Z",
+ "analysis_version": "stage3 v001",
+ "code_version": "not a git repository; snapshot hashes below",
+ "configuration_version": "config.json sha256 a7bf452456df3a6f70420d5a573521bc7ee7e6330b08a5da64e4fff60a96a4b5",
+ "output_schema_version": 1,
+ "parent_runs": [
+  "wikimedia_matched_20261005T150210Z",
+  "zenodo_isaiah_20261005T142538Z",
+  "isaiah_run_20261005T112916Z",
+  "required_validation_b4_20261006T210729Z",
+  "followup_validation_20261008T062105Z",
+  "layout_features_20261008T063718Z"
+ ],
+ "code_sha256": {
+  "b2_calibration_reference.py": "f81b85f889d6b3753bf3f2e0215d6ee591f903c2f2f35b942cb588268e9b5bf6",
+  "b4_model_comparison.py": "13eff9e96d53ad6e6136b8187927ad8ac90e347e34d34e7ca03c7822444e892e",
+  "p1_shape_prediction.py": "6c3f3649d70a0a4655ae613eb8acb2dde45fbcac214f6c96279c5c77da11220c",
+  "s3_shape_prediction.py": "bac23c400fe1e7cbd92868c610d3fde536efdd690e809eec949de66084b8c0f9",
+  "s4_spacing.py": "3b21ed98ddcea1a56171da8fd14c963c91dc96eb0ac8f609f041eeb2a2801760",
+  "s5_calibration.py": "4217e7ef001970c1b1f4aa5f2ef9fdcecb5784e3011552a7ab4074e9bcd1d0e7",
+  "s5_summarise.py": "215dc4ecd078e85bae73464dc2d52606a869acc500056dc82aa00a2708854145",
+  "scroll.py": "8f7f79b39fcb36a610f8c42d3277e200476901ce1df5e735f471c08034d4619e",
+  "scroll_lines.py": "4ceb1dfef87568662714b269eb48bb26ed98ed955fb1988a539d7812aaddb450",
+  "scroll_lines_v4.py": "1be8b507b3c683ce5ba19a9120576d3cc8b878ac7bcb8f0b6e7b408f6ccbb731",
+  "zenodo_isaiah.py": "e8fbd767035dde460e1a416b9b6bf0bd99592cd915bc9fbd583bca84e09b1c31"
+ },
+ "seeds": {
+  "representation": 0,
+  "simulation": 0
+ },
+ "environment": {
+  "python": "3.12.9 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:56:27) [GCC 11.2.0]",
+  "platform": "Linux-6.8.0-55-generic-x86_64-with-glibc2.39",
+  "numpy": "2.4.6",
+  "pandas": "2.3.3",
+  "sklearn": "1.6.1",
+  "scipy": "1.15.2"
+ },
+ "commands": [
+  "python code/s3_shape_prediction.py",
+  "python code/s4_spacing.py",
+  "python code/s5_calibration.py --pilot",
+  "python code/s5_calibration.py",
+  "python code/s5_summarise.py"
+ ],
+ "finished_utc": "2026-10-08T08:16:39Z"
+}

@@ -1,0 +1,5 @@
+working directory: /media/roy/hdd/git/PythonProject/runs/zenodo_isaiah_20261005T142538Z
+environment: unchanged (no thread variables set); warnings not suppressed
+wrapper: /usr/bin/time -v -o /media/roy/hdd/git/PythonProject/runs/zenodo_isaiah_20261005T142538Z/evidence/gnu_time.txt strace -f --seccomp-bpf -e trace=open,openat -o /media/roy/hdd/git/PythonProject/runs/zenodo_isaiah_20261005T142538Z/evidence/file_access_strace.txt
+command:
+/home/roy/FS/miniconda3/bin/python -u /media/roy/hdd/git/PythonProject/runs/zenodo_isaiah_20261005T142538Z/code/zenodo_isaiah.py --images-dir /media/roy/hdd/git/PythonProject/runs/zenodo_isaiah_20261005T142538Z/acquisition/extracted/images --config /media/roy/hdd/git/PythonProject/runs/zenodo_isaiah_20261005T142538Z/config.json --output-dir /media/roy/hdd/git/PythonProject/runs/zenodo_isaiah_20261005T142538Z/results --overlay-dir /media/roy/hdd/git/PythonProject/runs/zenodo_isaiah_20261005T142538Z/overlays_private --run-id zenodo_isaiah_20261005T142538Z

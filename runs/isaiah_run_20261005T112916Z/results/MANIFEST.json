@@ -1,0 +1,555 @@
+{
+ "run_metadata.json": {
+  "description": "Provenance of this run: resolved paths, SHA-256 of the image, crops and scripts, configuration, seed, package versions, stage timings, cache hits and misses, and whether the run was clean or used caches.",
+  "stage": "line level",
+  "pipeline_version": "v4"
+ },
+ "line_level_v4_summary.json": {
+  "description": "Headline numbers of the revised (v4) line-level run. Stage: line level; run: see run_metadata.json.",
+  "stage": "line level",
+  "pipeline_version": "v4"
+ },
+ "baseline_check.json": {
+  "description": "Column-level results recomputed by this run and compared with the values recorded from scroll.py. The column pipeline fits two groups and compares two, three and four; it does not estimate the number of writers freely.",
+  "stage": "line level",
+  "pipeline_version": "v4"
+ },
+ "component_accounting.csv": {
+  "description": "Letter-sized components: total extracted, outside text lines only, clipped at a crop border only, both, and retained. Overall and per column.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 55,
+  "columns": [
+   "column",
+   "total_extracted",
+   "outside_text_lines_only",
+   "clipped_at_border_only",
+   "both",
+   "retained"
+  ]
+ },
+ "line_segmentation_metadata.json": {
+  "description": "Per column: size, line count, line pitch, line centres, slant. Lines come from a row profile rebuilt from component areas spread over bounding-box heights, aligned across vertical strips, then peak detection; not a pixelwise projection.",
+  "stage": "line level",
+  "pipeline_version": "v4"
+ },
+ "letter_features.csv.gz": {
+  "description": "One row per retained letter-sized component. stroke_rel = ink area / skeleton pixel count on the size-normalised patch (primary width). stroke_px = twice the mean distance-transform value on skeleton pixels, in source pixels. stroke_px_median = twice the median of the same.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 47405,
+  "columns": [
+   "x",
+   "y",
+   "w",
+   "h",
+   "area",
+   "touches_border",
+   "stroke_px",
+   "stroke_px_median",
+   "line",
+   "column",
+   "stroke_rel",
+   "global_line",
+   "type_raw",
+   "type_stroke_normalized"
+  ]
+ },
+ "letter_vectors.npz": {
+  "description": "Full-data shape vectors per retained component: deviation from the centre of its k-means type, whitened PCA retaining 80% of variance (raw and stroke-normalized). Frequency-free by construction, but type assignment can still depend on spelling-related shape variants.",
+  "stage": "line level",
+  "pipeline_version": "v4"
+ },
+ "line_features.csv": {
+  "description": "One row per text line: components, relative stroke width, and held-out score per feature with the representation, cut and centroids fitted without the line's own column.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 1608,
+  "columns": [
+   "column",
+   "line",
+   "global_line",
+   "components",
+   "stroke_width_rel",
+   "held_out_score_stroke_width",
+   "held_out_score_shape_raw",
+   "held_out_score_shape_stroke_normalized",
+   "held_out_score_shape_plus_frequency_raw"
+  ]
+ },
+ "column_summary.csv": {
+  "description": "One row per column: sheet, lines, components, widths, mean held-out scores, reference side from the training cut (or ambiguous) per feature.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 54,
+  "columns": [
+   "column",
+   "sheet",
+   "n_lines",
+   "components_retained",
+   "stroke_width_rel",
+   "stroke_width_px_mean_edt",
+   "stroke_width_px_median_edt",
+   "score_stroke_width",
+   "reference_side_stroke_width",
+   "score_shape_raw",
+   "reference_side_shape_raw",
+   "score_shape_stroke_normalized",
+   "reference_side_shape_stroke_normalized",
+   "score_shape_plus_frequency_raw",
+   "reference_side_shape_plus_frequency_raw"
+  ]
+ },
+ "cut_scan_curves.csv": {
+  "description": "Full-data descriptive scan: F-like weighted separation statistic for a cut after every line, per feature. Units are single lines.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 1607,
+  "columns": [
+   "cut_after_global_line",
+   "column",
+   "line",
+   "F_like_stroke_width",
+   "F_like_shape_raw",
+   "F_like_shape_stroke_normalized",
+   "F_like_shape_plus_frequency_raw"
+  ]
+ },
+ "cut_by_window.csv": {
+  "description": "Strongest full-data cut per feature and unit size. Units are non-overlapping within-column groups of 1, 2, 3 or 5 lines.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 16,
+  "columns": [
+   "feature",
+   "window_lines",
+   "F",
+   "n_units",
+   "units_before",
+   "after_global_line",
+   "after_column",
+   "after_line",
+   "lines_in_column",
+   "on_column_boundary"
+  ]
+ },
+ "permutation_tests.csv": {
+  "description": "Block permutation of whole columns and whole sheets: observed maximum, number of permutations reaching it, p = (exceedances + 1) / (permutations + 1). Calibrates the F-like statistic against block reordering only; no parametric F distribution is assumed.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 8,
+  "columns": [
+   "feature",
+   "blocks",
+   "observed_F_like_max",
+   "n_permutations",
+   "n_exceedances",
+   "p",
+   "null_95",
+   "null_99",
+   "null_max"
+  ]
+ },
+ "permutation_null.csv": {
+  "description": "Maximum of the scan in every permutation.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 80000,
+  "columns": [
+   "feature",
+   "blocks",
+   "permutation",
+   "max_F_like"
+  ]
+ },
+ "bootstrap_cuts.csv": {
+  "description": "Location of the strongest full-data cut in every resample, two schemes: components resampled within lines, and lines resampled within columns (sampled line indices sorted, so order is kept).",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 8000,
+  "columns": [
+   "feature",
+   "scheme",
+   "resample",
+   "after_global_line",
+   "column",
+   "line"
+  ]
+ },
+ "bootstrap_summary.csv": {
+  "description": "2.5th and 97.5th percentiles of the bootstrap cut location. Conditional on the fitted representation and on preprocessing; not a coverage guarantee under spatial dependence.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 8,
+  "columns": [
+   "feature",
+   "scheme",
+   "n_resamples",
+   "from_position",
+   "to_position",
+   "from_global_line",
+   "to_global_line",
+   "share_on_a_column_boundary",
+   "most_frequent_column",
+   "share_in_that_column"
+  ]
+ },
+ "column_held_out_folds.csv": {
+  "description": "One row per held-out column and feature: training cut bracket, reference side or ambiguity reason, component and line counts.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 216,
+  "columns": [
+   "held_out_block",
+   "held_out_columns",
+   "feature",
+   "left_training_line",
+   "right_training_line",
+   "left_training_position",
+   "right_training_position",
+   "held_out_first_line",
+   "held_out_last_line",
+   "reference_side",
+   "ambiguity_reason",
+   "n_training_components",
+   "n_training_lines",
+   "n_held_out_components",
+   "n_held_out_lines"
+  ]
+ },
+ "column_held_out_window_accuracy.csv": {
+  "description": "Column held out, representation refitted: for each window length, n_correct, n_evaluated, n_ambiguous, n_candidate_snippets, columns too short, accuracy and coverage. Windows overlap. Agreement with a training-derived division, not writer identification.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 20,
+  "columns": [
+   "window_lines",
+   "n_correct",
+   "n_evaluated",
+   "n_ambiguous",
+   "n_candidate_snippets",
+   "n_columns_too_short",
+   "accuracy",
+   "coverage",
+   "feature"
+  ]
+ },
+ "column_held_out_window_accuracy_by_column.csv": {
+  "description": "The same per column, with the share of windows predicted on side B (also for ambiguous columns).",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 1080,
+  "columns": [
+   "block",
+   "column",
+   "window_lines",
+   "reference_side",
+   "ambiguous",
+   "n_candidate_snippets",
+   "n_evaluated",
+   "n_correct",
+   "accuracy",
+   "share_predicted_side_B",
+   "too_short",
+   "feature"
+  ]
+ },
+ "sheet_held_out_folds.csv": {
+  "description": "One row per held-out sheet, letters variant and vector type: training cut bracket, reference side or ambiguity reason, counts.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 68,
+  "columns": [
+   "held_out_block",
+   "held_out_columns",
+   "left_training_line",
+   "right_training_line",
+   "left_training_position",
+   "right_training_position",
+   "held_out_first_line",
+   "held_out_last_line",
+   "reference_side",
+   "ambiguity_reason",
+   "n_training_components",
+   "n_training_lines",
+   "n_held_out_components",
+   "n_held_out_lines",
+   "letters",
+   "vectors"
+  ]
+ },
+ "sheet_held_out_snippet_accuracy.csv": {
+  "description": "Sheet held out, representation refitted: counts, accuracy and coverage per snippet length.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 20,
+  "columns": [
+   "window_lines",
+   "n_correct",
+   "n_evaluated",
+   "n_ambiguous",
+   "n_candidate_snippets",
+   "n_columns_too_short",
+   "accuracy",
+   "coverage",
+   "letters",
+   "vectors"
+  ]
+ },
+ "sheet_held_out_snippet_accuracy_by_column.csv": {
+  "description": "The same per column, with descriptive predictions for ambiguous sheets.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 1080,
+  "columns": [
+   "block",
+   "column",
+   "window_lines",
+   "reference_side",
+   "ambiguous",
+   "n_candidate_snippets",
+   "n_evaluated",
+   "n_correct",
+   "accuracy",
+   "share_predicted_side_B",
+   "too_short",
+   "letters",
+   "vectors"
+  ]
+ },
+ "held_out_audit.csv": {
+  "description": "For every fold and fitted quantity: components used and how many of them were held-out components (must be zero).",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 548,
+  "columns": [
+   "fold",
+   "stage",
+   "n_components_used",
+   "n_held_out_components_used",
+   "held_out",
+   "letters"
+  ]
+ },
+ "change_models.csv": {
+  "description": "Constant, trend, step, ramp and step-plus-ramp least-squares fits to the stroke-width series and to the held-out score series. BIC treats line residuals as independent.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 25,
+  "columns": [
+   "series",
+   "model",
+   "bic",
+   "slope_per_line",
+   "at_line",
+   "jump",
+   "from_line",
+   "to_line",
+   "rise",
+   "ramp_from_line",
+   "ramp_to_line",
+   "step_at_line",
+   "at_column",
+   "from_column",
+   "to_column",
+   "ramp_from_column",
+   "ramp_to_column",
+   "step_at_column"
+  ]
+ },
+ "further_cuts.csv": {
+  "description": "Binary segmentation inside each part of the full-data scan, with column-block permutation p.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 17,
+  "columns": [
+   "feature",
+   "depth_order",
+   "segment_from_column",
+   "segment_to_column",
+   "F",
+   "p",
+   "units_before",
+   "after_global_line",
+   "after_column",
+   "after_line",
+   "lines_in_column",
+   "on_column_boundary"
+  ]
+ },
+ "sensitivity_table.csv": {
+  "description": "Strongest full-data cut under every configuration.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 120,
+  "columns": [
+   "setting",
+   "feature",
+   "n_types",
+   "seed",
+   "whiten",
+   "window",
+   "after_column",
+   "after_line",
+   "lines_in_column",
+   "F"
+  ]
+ },
+ "dropout.csv": {
+  "description": "Column of the strongest full-data cut when letter types are removed.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 14,
+  "columns": [
+   "feature",
+   "test",
+   "cut_in_column",
+   "runs",
+   "n_runs"
+  ]
+ },
+ "seam_distances.csv": {
+  "description": "Distance between the mean shape vectors of neighbouring columns. Adjacent pairs share a column, so distances are not independent.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 53,
+  "columns": [
+   "pair",
+   "first_column",
+   "across_seam",
+   "excluded_from_test",
+   "distance_shape_raw",
+   "rank_shape_raw",
+   "distance_shape_stroke_normalized",
+   "rank_shape_stroke_normalized"
+  ]
+ },
+ "seam_tests.csv": {
+  "description": "One-sided Mann-Whitney test (across seams greater than within sheets). The seam map is supplied by hand; four neighbouring pairs around the data-derived strongest cut are excluded.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 2,
+  "columns": [
+   "feature",
+   "median_across_seams",
+   "n_across",
+   "median_within_sheet",
+   "n_within",
+   "mann_whitney_p",
+   "alternative",
+   "n_pairs",
+   "n_seams",
+   "excluded_pairs",
+   "exclusion_rule",
+   "seam_map"
+  ]
+ },
+ "thickness_simulation.csv": {
+  "description": "Artificial thickening and the real transition. Boundary statistics and maxima are separate fields; each maximum has its own location and distance from the boundary; stretch length, units, components and dimensionality are given because F-like values depend on them.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 18,
+  "columns": [
+   "row_type",
+   "stretch",
+   "method",
+   "feature",
+   "setting",
+   "stretch_from_column",
+   "stretch_to_column",
+   "n_columns_in_stretch",
+   "modified_from_column",
+   "modified_to_column",
+   "boundary_definition",
+   "boundary_after_column",
+   "target_width_ratio",
+   "target_definition",
+   "width_ratio_on_calibration_columns",
+   "calibration_columns",
+   "calibration_population",
+   "achieved_width_ratio_all_extracted",
+   "achieved_width_ratio_retained",
+   "achieved_population",
+   "F_at_boundary_before",
+   "F_at_boundary_after",
+   "F_at_boundary_difference",
+   "n_units_before",
+   "n_components_before",
+   "feature_dimensions_before",
+   "F_max_before",
+   "F_max_location_column_before",
+   "F_max_location_line_before",
+   "p_columns_of_F_max_before",
+   "null_95_of_F_max_before",
+   "n_units_after",
+   "n_components_after",
+   "feature_dimensions_after",
+   "F_max_after",
+   "F_max_location_column_after",
+   "F_max_location_line_after",
+   "p_columns_of_F_max_after",
+   "null_95_of_F_max_after",
+   "F_max_before_lines_from_boundary",
+   "F_max_after_lines_from_boundary",
+   "n_extracted_before",
+   "n_extracted_after",
+   "n_retained_before",
+   "n_retained_after",
+   "n_lines_before",
+   "n_lines_after",
+   "boundary_after_line"
+  ]
+ },
+ "thickness_simulation_calibration.csv": {
+  "description": "Stroke-width ratio reached by every candidate perturbation setting on the calibration columns.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 26,
+  "columns": [
+   "stretch",
+   "method",
+   "setting",
+   "calibration_columns",
+   "width_ratio_on_calibration_columns",
+   "target_ratio"
+  ]
+ },
+ "before_after_comparison.csv": {
+  "description": "Baseline (line_level_output) against this run: metric, definition, old value, new value, denominator or coverage, reason for change, and whether the two are directly comparable.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 80,
+  "columns": [
+   "metric",
+   "definition",
+   "baseline_value",
+   "revised_value",
+   "denominator_or_coverage",
+   "reason_for_change",
+   "directly_comparable"
+  ]
+ },
+ "position_in_column.csv": {
+  "description": "Mean stroke width and held-out scores by third of the column.",
+  "stage": "line level",
+  "pipeline_version": "v4",
+  "rows": 3,
+  "columns": [
+   "third",
+   "lines",
+   "stroke_width_rel",
+   "held_out_score_stroke_width",
+   "held_out_score_shape_raw",
+   "held_out_score_shape_stroke_normalized",
+   "held_out_score_shape_plus_frequency_raw"
+  ]
+ },
+ "MANIFEST.json": {
+  "description": "This index.",
+  "stage": "line level",
+  "pipeline_version": "v4"
+ },
+ "plots/": {
+  "description": "Figures; every plotted value comes from a named field of the tables above."
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "expected": {
+  "letters": 50834,
+  "silhouette": 0.072,
+  "loo_ari": 0.68,
+  "half_ari": 0.43,
+  "shape_cut_after_column": 27,
+  "held_out_correct": 53,
+  "held_out_correct_thinned": 46
+ },
+ "got": {
+  "letters": 50834,
+  "silhouette": 0.072,
+  "loo_ari": 0.68,
+  "half_ari": 0.43,
+  "two_group_split": "000000000000000000000000000111111111111101100011101010",
+  "shape_cut_after_column": 27,
+  "held_out_correct": 53,
+  "shape_cut_after_column_thinned": 27,
+  "held_out_correct_thinned": 46
+ },
+ "matches": {
+  "letters": true,
+  "silhouette": true,
+  "loo_ari": true,
+  "half_ari": true,
+  "shape_cut_after_column": true,
+  "held_out_correct": true,
+  "held_out_correct_thinned": true
+ },
+ "all_match": true
+}

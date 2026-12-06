@@ -1,0 +1,35 @@
+{
+ "all_passed": true,
+ "checks": [
+  {
+   "check": "frozen inputs unchanged after execution",
+   "passed": true
+  },
+  {
+   "check": "reproducible sampling (seed recorded, table saved)",
+   "passed": true
+  },
+  {
+   "check": "annotation coverage",
+   "passed": true,
+   "detail": "0 reviewed rows; A3/A4 blocked"
+  },
+  {
+   "check": "B2 replicate count reconciles (6300, all ok)",
+   "passed": true
+  },
+  {
+   "check": "B1 synthetic checks",
+   "passed": true
+  },
+  {
+   "check": "B4: no held-out component in training fits (training mask applied to components before every fit)",
+   "passed": true
+  },
+  {
+   "check": "matched representation recomputed equals frozen scan maxima",
+   "passed": true,
+   "detail": "asserted in b2_calibration.py"
+  }
+ ]
+}

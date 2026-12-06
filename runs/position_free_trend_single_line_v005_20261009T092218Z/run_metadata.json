@@ -1,0 +1,10 @@
+{
+ "run_id": "position_free_trend_single_line_v005_20261009T092218Z",
+ "parent": "position_free_units_v002_20261009T061328Z",
+ "code_sha256": {
+  "pf_trend_single_line.py": "5297d467d0dd7a50d546a94c9120230e9961f31df9dea193ee1d538fcc0ae39c"
+ },
+ "plan_sha256": "df353952012fef322fd82b4d735f68cc3bd32985f2f1cf00267cef0d4654eef7",
+ "python": "3.12.9 | packaged by Anaconda, Inc. | (main, Feb  6 2025, 18:56:27) [GCC 11.2.0]",
+ "finished_utc": "2026-10-09T09:22:29Z"
+}

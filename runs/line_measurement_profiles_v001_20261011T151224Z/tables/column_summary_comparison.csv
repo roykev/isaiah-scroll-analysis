@@ -1,0 +1,11 @@
+source,comparison,n_columns,max_abs_difference,reproduced,pearson
+wikimedia_matched,column width = component-weighted mean of line relative_width vs comparison_v2 per_column_side_by_side wikimedia_matched__stroke_width_rel,52,8.881784197001252e-16,True,
+wikimedia_matched,"column mean of full-data raw_shape_score vs wikimedia_matched__score_shape_raw (column cross-fitted; DIFFERENT definition, not expected to match)",52,0.48241679512483393,False,0.9912518435502793
+wikimedia_matched,"column mean of full-data normalized_shape_score vs wikimedia_matched__score_shape_stroke_normalized (column cross-fitted; DIFFERENT definition, not expected to match)",52,0.8389823171156295,False,0.9672018465818358
+zenodo_cleaned,column width = component-weighted mean of line relative_width vs comparison_v2 per_column_side_by_side zenodo_cleaned__stroke_width_rel,52,1.7763568394002505e-15,True,
+zenodo_cleaned,"column mean of full-data raw_shape_score vs zenodo_cleaned__score_shape_raw (column cross-fitted; DIFFERENT definition, not expected to match)",52,0.4330894220714041,False,0.9919412411226308
+zenodo_cleaned,"column mean of full-data normalized_shape_score vs zenodo_cleaned__score_shape_stroke_normalized (column cross-fitted; DIFFERENT definition, not expected to match)",52,0.8442115168843564,False,0.976035843323917
+wikimedia_full_54,column width = component-weighted mean of line relative_width vs comparison_v2 per_column_side_by_side wikimedia_full__stroke_width_rel,54,8.881784197001252e-16,True,
+wikimedia_full_54,column width vs isaiah_run column_summary.stroke_width_rel,54,1.7763568394002505e-15,True,
+wikimedia_full_54,"column mean of full-data raw_shape_score vs wikimedia_full__score_shape_raw (column cross-fitted; DIFFERENT definition, not expected to match)",54,0.4310773416737319,False,0.9909190058779347
+wikimedia_full_54,"column mean of full-data normalized_shape_score vs wikimedia_full__score_shape_stroke_normalized (column cross-fitted; DIFFERENT definition, not expected to match)",54,0.8672264060687597,False,0.9735684322716731

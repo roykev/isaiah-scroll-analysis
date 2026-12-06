@@ -1,0 +1,13 @@
+wikimedia_matched_20261005T150210Z verifies
+zenodo_isaiah_20261005T142538Z verifies
+isaiah_run_20261005T112916Z verifies
+../wikimedia_matched_20261005T150210Z/results/line_features.csv unchanged
+../wikimedia_matched_20261005T150210Z/results/component_features.csv.gz unchanged
+../wikimedia_matched_20261005T150210Z/results/cut_summary.csv unchanged
+../zenodo_isaiah_20261005T142538Z/results/line_features.csv unchanged
+../zenodo_isaiah_20261005T142538Z/results/component_features.csv.gz unchanged
+../zenodo_isaiah_20261005T142538Z/results/cut_summary.csv unchanged
+../zenodo_isaiah_20261005T142538Z/results/component_shape_vectors_binet_cleaned.npz unchanged
+../zenodo_isaiah_20261005T142538Z/results/input_manifest.csv unchanged
+../zenodo_isaiah_20261005T142538Z/config.json unchanged
+../isaiah_run_20261005T112916Z/results/cache/letters_c12.npz unchanged

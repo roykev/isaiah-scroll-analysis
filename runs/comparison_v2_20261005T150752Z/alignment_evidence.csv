@@ -1,0 +1,10 @@
+columns,method,outcome,uncertainty
+1-54 (52 shared),"Pearson correlation of lines per column, Wikimedia against Zenodo cleaned, with the Zenodo numbering shifted by -2..2","0.84 with no shift; 0.41-0.61 with any shift","global; does not test any single column"
+25,"visual: top eight lines of the Wikimedia crop beside the Zenodo cleaned overlay","same layout: eight full-width lines, line 8 with a gap near its left end","layout anchors only; text not transcribed"
+26,"visual, as above","same layout: third line is a short fragment at the right margin, followed by full lines","Zenodo segmentation leaves that short line outside its numbered lines, so line numbers differ between sources from line 3 on"
+27,"visual, as above","same layout: first line short and set at the right, second line indented at the left","layout anchors only"
+28,"visual, as above","same layout: wide column, seven full lines at the top","layout anchors only; Wikimedia crop includes the sewn edge at the right"
+29,"visual, as above (also checked in the first comparison)","same layout and same opening words in line 1; first two lines shorter than the following ones","layout anchors; one line read"
+30,"visual, as above","same layout: second line is a short fragment at the right margin","layout anchors only"
+25-30,"Pearson correlation of components per line (best of line shifts -2..2), same column against the neighbouring Zenodo columns","same column highest for 25 (0.86), 27 (0.80), 28 (0.42), 30 (0.89); not for 26 (0.33 against 0.46 for Zenodo 27) and 29 (0.28 against 0.36 for Zenodo 30)","weak check: components per line depend on each source's segmentation; inconclusive for 26 and 29, where the visual check stands alone"
+all other columns,"none","not visually inspected in this comparison","only the global line-count check applies"

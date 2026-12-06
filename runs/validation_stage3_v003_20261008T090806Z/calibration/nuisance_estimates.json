@@ -1,0 +1,26 @@
+{
+ "stroke_width": {
+  "d": 1,
+  "within_total_var": 0.05168606327111297,
+  "column_offset_total_var": 0.00329764641219109,
+  "rho_c_linear": 0.0928528080542327,
+  "rho_c_spline": -0.1302811334351787,
+  "rho_l": 0.1799990238498275
+ },
+ "shape_raw": {
+  "d": 71,
+  "within_total_var": 2.7731863846431497,
+  "column_offset_total_var": 0.16588050415958921,
+  "rho_c_linear": 0.1929191541238691,
+  "rho_c_spline": 0.0931342389565018,
+  "rho_l": -0.0057212990576202
+ },
+ "shape_stroke_normalized": {
+  "d": 37,
+  "within_total_var": 1.4381160255620207,
+  "column_offset_total_var": 0.0870860584336023,
+  "rho_c_linear": 0.1661043013009805,
+  "rho_c_spline": 0.084081132117792,
+  "rho_l": 0.004680997088449
+ }
+}

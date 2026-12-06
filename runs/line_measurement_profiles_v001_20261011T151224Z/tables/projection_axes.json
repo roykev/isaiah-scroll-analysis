@@ -1,0 +1,68 @@
+{
+ "wikimedia_matched": {
+  "shape_raw": {
+   "dimension": 71,
+   "cut_after": "25:32",
+   "first_after": "26:1",
+   "F_like_max": 19.72276883893714,
+   "margin_lines": 179,
+   "components_part_A": 20988,
+   "components_part_B": 24669,
+   "axis_norm": 0.3659947983664949
+  },
+  "shape_stroke_normalized": {
+   "dimension": 37,
+   "cut_after": "25:32",
+   "first_after": "26:1",
+   "F_like_max": 11.473741594745237,
+   "margin_lines": 179,
+   "components_part_A": 20988,
+   "components_part_B": 24669,
+   "axis_norm": 0.20088954402477407
+  }
+ },
+ "zenodo_cleaned": {
+  "shape_raw": {
+   "dimension": 75,
+   "cut_after": "29:14",
+   "first_after": "29:15",
+   "F_like_max": 20.039516963722672,
+   "margin_lines": 173,
+   "components_part_A": 21717,
+   "components_part_B": 20299,
+   "axis_norm": 0.39871686590110167
+  },
+  "shape_stroke_normalized": {
+   "dimension": 36,
+   "cut_after": "29:17",
+   "first_after": "29:18",
+   "F_like_max": 18.368450793120708,
+   "margin_lines": 173,
+   "components_part_A": 21802,
+   "components_part_B": 20214,
+   "axis_norm": 0.2636738660448596
+  }
+ },
+ "wikimedia_full_54": {
+  "shape_raw": {
+   "dimension": 72,
+   "cut_after": "26:27",
+   "first_after": "26:28",
+   "F_like_max": 19.48895326310407,
+   "margin_lines": 179,
+   "components_part_A": 22576,
+   "components_part_B": 24829,
+   "axis_norm": 0.35835693349765246
+  },
+  "shape_stroke_normalized": {
+   "dimension": 37,
+   "cut_after": "25:32",
+   "first_after": "26:1",
+   "F_like_max": 12.389200595552103,
+   "margin_lines": 179,
+   "components_part_A": 21890,
+   "components_part_B": 25515,
+   "axis_norm": 0.20510021308300547
+  }
+ }
+}

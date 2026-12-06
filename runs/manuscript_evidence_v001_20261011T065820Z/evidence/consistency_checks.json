@@ -1,0 +1,126 @@
+{
+ "v004_axis_reproduced[wikimedia_matched|shape_raw]": {
+  "passed": true,
+  "detail": "pc1 vs frozen pc1"
+ },
+ "v004_rss_constant_reproduced[wikimedia_matched|shape_raw]": {
+  "passed": true,
+  "detail": "0.4562813922218534 vs 0.4562813922218533"
+ },
+ "v004_rss_linear_reproduced[wikimedia_matched|shape_raw]": {
+  "passed": true,
+  "detail": "0.3398175810838795 vs 0.3398175810838795"
+ },
+ "v004_rss_step_reproduced[wikimedia_matched|shape_raw]": {
+  "passed": true,
+  "detail": "0.29077397590765425 vs 0.2907739759076542"
+ },
+ "v004_step_cut_reproduced[wikimedia_matched|shape_raw]": {
+  "passed": true,
+  "detail": "20.5 vs 20.5"
+ },
+ "v004_axis_reproduced[wikimedia_matched|shape_stroke_normalized]": {
+  "passed": true,
+  "detail": "pc2 vs frozen pc2"
+ },
+ "v004_rss_constant_reproduced[wikimedia_matched|shape_stroke_normalized]": {
+  "passed": true,
+  "detail": "0.2017462689930426 vs 0.2017462689930426"
+ },
+ "v004_rss_linear_reproduced[wikimedia_matched|shape_stroke_normalized]": {
+  "passed": true,
+  "detail": "0.1858680063818436 vs 0.1858680063818436"
+ },
+ "v004_rss_step_reproduced[wikimedia_matched|shape_stroke_normalized]": {
+  "passed": true,
+  "detail": "0.15136429596967352 vs 0.1513642959696735"
+ },
+ "v004_step_cut_reproduced[wikimedia_matched|shape_stroke_normalized]": {
+  "passed": true,
+  "detail": "19.5 vs 19.5"
+ },
+ "v004_axis_reproduced[zenodo_cleaned|shape_raw]": {
+  "passed": true,
+  "detail": "pc2 vs frozen pc2"
+ },
+ "v004_rss_constant_reproduced[zenodo_cleaned|shape_raw]": {
+  "passed": true,
+  "detail": "0.4511087622663268 vs 0.4511087622663268"
+ },
+ "v004_rss_linear_reproduced[zenodo_cleaned|shape_raw]": {
+  "passed": true,
+  "detail": "0.3364119487524089 vs 0.3364119487524089"
+ },
+ "v004_rss_step_reproduced[zenodo_cleaned|shape_raw]": {
+  "passed": true,
+  "detail": "0.279371273477 vs 0.279371273477"
+ },
+ "v004_step_cut_reproduced[zenodo_cleaned|shape_raw]": {
+  "passed": true,
+  "detail": "26.5 vs 26.5"
+ },
+ "v004_axis_reproduced[zenodo_cleaned|shape_stroke_normalized]": {
+  "passed": true,
+  "detail": "pc2 vs frozen pc2"
+ },
+ "v004_rss_constant_reproduced[zenodo_cleaned|shape_stroke_normalized]": {
+  "passed": true,
+  "detail": "0.2571890929880588 vs 0.2571890929880588"
+ },
+ "v004_rss_linear_reproduced[zenodo_cleaned|shape_stroke_normalized]": {
+  "passed": true,
+  "detail": "0.1890044098427762 vs 0.1890044098427762"
+ },
+ "v004_rss_step_reproduced[zenodo_cleaned|shape_stroke_normalized]": {
+  "passed": true,
+  "detail": "0.15450883369534596 vs 0.1545088336953459"
+ },
+ "v004_step_cut_reproduced[zenodo_cleaned|shape_stroke_normalized]": {
+  "passed": true,
+  "detail": "26.5 vs 26.5"
+ },
+ "v004_all_frozen_midpoint_cuts_split_a_column": {
+  "passed": true,
+  "detail": "[True, True, True, True]"
+ },
+ "stage3_identical_denominators_and_dimension_across_models_within_fold": {
+  "passed": true,
+  "detail": "156 (source,feature,target,fold) cells"
+ },
+ "stage3_all_six_folds_every_cell": {
+  "passed": true,
+  "detail": ""
+ },
+ "stage3_representation_training_only": {
+  "passed": true,
+  "detail": ""
+ },
+ "stage3_loss_convention_is_component_weighted_mean": {
+  "passed": true,
+  "detail": "data dictionary: weighted_held_out_loss = component-weighted mean; n_f = held_out_components gives total weighted squared error ratio"
+ },
+ "pooled_R_reproduces_s3_summary": {
+  "passed": true,
+  "detail": "max abs diff 9.99e-16 over 104 rows"
+ },
+ "mean_fold_ratio_and_folds_better_reproduce_s3_summary": {
+  "passed": true,
+  "detail": ""
+ },
+ "fig6_every_fold_inside_axis": {
+  "passed": true,
+  "detail": "range 0.557-2.596"
+ },
+ "p3_identical_held_out_columns_across_models_within_fold": {
+  "passed": true,
+  "detail": ""
+ },
+ "p3_summary_mean_ratio_reproduced": {
+  "passed": true,
+  "detail": ""
+ },
+ "inputs_unchanged_after_execution": {
+  "passed": true,
+  "detail": "91 files"
+ }
+}

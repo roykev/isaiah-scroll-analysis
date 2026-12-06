@@ -1,0 +1,3 @@
+324 replicates to run (0 done)
+200/324 12s
+done 17.38769841194153

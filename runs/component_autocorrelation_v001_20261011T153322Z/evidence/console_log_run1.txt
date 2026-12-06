@@ -1,0 +1,40 @@
+[check] PASS crops_equal_hashes_in_frozen_cache_signature 
+[check] PASS frozen_threshold_settings_as_assumed 
+[stage] {'stage': 'hash inputs, checks', 'wall_s': 0.06, 'cpu_s': 0.06}
+[check] PASS col05_every_frozen_component_matched_exactly 778 components, 0 unmatched
+[check] PASS col14_every_frozen_component_matched_exactly 950 components, 0 unmatched
+[check] PASS col23_every_frozen_component_matched_exactly 1031 components, 0 unmatched
+[check] PASS col32_every_frozen_component_matched_exactly 864 components, 0 unmatched
+[check] PASS col41_every_frozen_component_matched_exactly 933 components, 0 unmatched
+[check] PASS col50_every_frozen_component_matched_exactly 881 components, 0 unmatched
+[check] PASS stroke_px_recomputed_equals_frozen max abs diff 2.35e-07 (frozen CSV stores float32 precision)
+[stage] {'stage': 'mask re-derivation and darkness', 'wall_s': 0.556, 'cpu_s': 1.287}
+[check] PASS order_strictly_right_to_left_within_lines 
+[stage] {'stage': 'ordering, adjustment, centring', 'wall_s': 0.029, 'cpu_s': 0.029}
+[acf] column 5 done
+[acf] column 5 done
+[acf] column 5 done
+[acf] column 14 done
+[acf] column 14 done
+[acf] column 14 done
+[acf] column 23 done
+[acf] column 23 done
+[acf] column 23 done
+[acf] column 32 done
+[acf] column 32 done
+[acf] column 32 done
+[acf] column 41 done
+[acf] column 41 done
+[acf] column 41 done
+[acf] column 50 done
+[acf] column 50 done
+[acf] column 50 done
+[acf] column pooled done
+[acf] column pooled done
+[acf] column pooled done
+[check] PASS pairs_never_cross_lines_and_counts_positive 
+[stage] {'stage': 'ACF + 999 within-line permutations per series', 'wall_s': 23.918, 'cpu_s': 23.915}
+[stage] {'stage': 'exports', 'wall_s': 0.066, 'cpu_s': 0.066}
+[stage] {'stage': 'figures', 'wall_s': 2.582, 'cpu_s': 2.582}
+[check] PASS frozen_inputs_unchanged 9 files
+done; checks 12

@@ -1,0 +1,18 @@
+{
+  "version": "v001",
+  "fit": "OLS with intercept",
+  "predictors": [
+    3,
+    10
+  ],
+  "weights": "equal units",
+  "windows": [
+    1,
+    5,
+    10
+  ],
+  "evaluation": "in sample only",
+  "mae_baseline": "constant median physical column",
+  "r2_baseline": "constant mean physical column",
+  "clip_predictions": false
+}

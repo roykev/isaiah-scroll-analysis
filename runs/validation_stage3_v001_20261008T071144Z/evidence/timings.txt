@@ -1,0 +1,9 @@
+exit 0 2026-10-08T07:12:19Z 2026-10-08T07:13:18Z
+s4 exit 1 2026-10-08T07:14:53Z 2026-10-08T07:15:26Z
+s4 exit 0 2026-10-08T07:15:36Z 2026-10-08T07:16:10Z
+s5 pilot exit 0 2026-10-08T07:16:55Z 2026-10-08T07:26:33Z
+s5 pilot (closed form) exit 0 2026-10-08T07:27:09Z 2026-10-08T07:27:28Z
+s5 full start 2026-10-08T07:27:28Z
+s5 interrupted at 30800 saved replicates; resumed 2026-10-08T07:54:01Z after replacing per-row concat by list accumulation
+s5 full end 2026-10-08T08:14:30Z
+packaging seconds: 0

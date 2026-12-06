@@ -1,0 +1,121 @@
+setting,feature,n_types,seed,whiten,window,after_column,after_line,lines_in_column,F
+default,shape_raw,20,0,True,1,26,27,33,20.48586257574633
+default,shape_raw,20,0,True,2,25,32,32,19.184477498211958
+default,shape_raw,20,0,True,3,26,27,33,18.411963228109954
+default,shape_raw,20,0,True,5,25,32,32,16.942692545343046
+default,shape_raw,20,1,True,1,25,32,32,20.8803970861775
+default,shape_raw,20,1,True,2,25,32,32,19.564243069709903
+default,shape_raw,20,1,True,3,25,32,32,18.779027467356986
+default,shape_raw,20,1,True,5,25,32,32,17.184362504874755
+default,shape_raw,20,2,True,1,25,32,32,21.181993170989884
+default,shape_raw,20,2,True,2,25,32,32,19.837345785500922
+default,shape_raw,20,2,True,3,25,32,32,19.034722445320337
+default,shape_raw,20,2,True,5,25,32,32,17.53066353862858
+default,shape_raw,30,0,True,1,26,27,33,19.48895326310407
+default,shape_raw,30,0,True,2,26,20,33,18.26785190988775
+default,shape_raw,30,0,True,3,26,27,33,17.54871560690777
+default,shape_raw,30,0,True,5,26,20,33,16.123246455455373
+default,shape_raw,30,1,True,1,26,27,33,19.781016512295757
+default,shape_raw,30,1,True,2,26,26,33,18.488161981974176
+default,shape_raw,30,1,True,3,26,27,33,17.81968254899324
+default,shape_raw,30,1,True,5,26,20,33,16.34434012448445
+default,shape_raw,30,2,True,1,26,27,33,21.425940994029414
+default,shape_raw,30,2,True,2,26,20,33,20.094382890379702
+default,shape_raw,30,2,True,3,26,27,33,19.25422913129264
+default,shape_raw,30,2,True,5,26,20,33,17.68102333796409
+default,shape_raw,50,0,True,1,25,32,32,19.446883703463797
+default,shape_raw,50,0,True,2,25,32,32,18.30328592030807
+default,shape_raw,50,0,True,3,25,32,32,17.608272817207133
+default,shape_raw,50,0,True,5,25,32,32,16.226945974453656
+default,shape_raw,50,1,True,1,26,27,33,18.339911992102273
+default,shape_raw,50,1,True,2,26,26,33,17.1928902046132
+default,shape_raw,50,1,True,3,26,27,33,16.591038901508675
+default,shape_raw,50,1,True,5,26,20,33,15.195502259276639
+default,shape_raw,50,2,True,1,26,20,33,20.491961662521632
+default,shape_raw,50,2,True,2,26,20,33,19.321704091166556
+default,shape_raw,50,2,True,3,26,27,33,18.516674550057694
+default,shape_raw,50,2,True,5,26,20,33,17.112428589898553
+default,shape_raw,80,0,True,1,26,27,33,17.918438534402743
+default,shape_raw,80,0,True,2,26,26,33,16.927763704622656
+default,shape_raw,80,0,True,3,26,27,33,16.304907637132743
+default,shape_raw,80,0,True,5,26,25,33,15.038211304362767
+default,shape_raw,80,1,True,1,26,27,33,19.002152330207487
+default,shape_raw,80,1,True,2,26,20,33,17.93611595657525
+default,shape_raw,80,1,True,3,26,27,33,17.261112734978646
+default,shape_raw,80,1,True,5,26,20,33,16.02264986776597
+default,shape_raw,80,2,True,1,26,27,33,18.41485351422696
+default,shape_raw,80,2,True,2,25,32,32,17.37894917910395
+default,shape_raw,80,2,True,3,26,27,33,16.750173019734557
+default,shape_raw,80,2,True,5,25,32,32,15.456322486559202
+default,shape_thin,20,0,True,1,25,32,32,15.316743209998137
+default,shape_thin,20,0,True,2,25,32,32,14.273212212060361
+default,shape_thin,20,0,True,3,25,32,32,13.556568852755063
+default,shape_thin,20,0,True,5,25,32,32,12.362847809815014
+default,shape_thin,20,1,True,1,25,32,32,15.23987654847922
+default,shape_thin,20,1,True,2,25,32,32,14.236084679308728
+default,shape_thin,20,1,True,3,25,32,32,13.624104891092774
+default,shape_thin,20,1,True,5,25,32,32,12.44377749420539
+default,shape_thin,20,2,True,1,25,32,32,11.851994368060716
+default,shape_thin,20,2,True,2,25,32,32,11.081989819402429
+default,shape_thin,20,2,True,3,25,32,32,10.603140017533121
+default,shape_thin,20,2,True,5,25,32,32,9.683841106390233
+default,shape_thin,30,0,True,1,25,32,32,12.389200595552103
+default,shape_thin,30,0,True,2,25,32,32,11.65447424053729
+default,shape_thin,30,0,True,3,25,32,32,11.169714099195124
+default,shape_thin,30,0,True,5,25,32,32,10.310645676027569
+default,shape_thin,30,1,True,1,25,32,32,14.380632198209835
+default,shape_thin,30,1,True,2,25,32,32,13.49798631560543
+default,shape_thin,30,1,True,3,25,32,32,12.918066564475003
+default,shape_thin,30,1,True,5,25,32,32,11.93555123061977
+default,shape_thin,30,2,True,1,25,32,32,11.70790693300303
+default,shape_thin,30,2,True,2,25,32,32,11.019555999696326
+default,shape_thin,30,2,True,3,25,32,32,10.558031265554739
+default,shape_thin,30,2,True,5,25,32,32,9.661765525795962
+default,shape_thin,50,0,True,1,25,32,32,10.227177434523668
+default,shape_thin,50,0,True,2,25,32,32,9.649441356526204
+default,shape_thin,50,0,True,3,25,32,32,9.241993412162477
+default,shape_thin,50,0,True,5,25,32,32,8.494210226632935
+default,shape_thin,50,1,True,1,25,32,32,10.707462500523812
+default,shape_thin,50,1,True,2,25,32,32,10.115471621756866
+default,shape_thin,50,1,True,3,25,32,32,9.626874064766058
+default,shape_thin,50,1,True,5,25,32,32,8.914658475579328
+default,shape_thin,50,2,True,1,25,32,32,12.984179702835156
+default,shape_thin,50,2,True,2,25,32,32,12.201129599211958
+default,shape_thin,50,2,True,3,25,32,32,11.694826968244907
+default,shape_thin,50,2,True,5,25,32,32,10.857008127084516
+default,shape_thin,80,0,True,1,25,32,32,12.892648878726321
+default,shape_thin,80,0,True,2,25,32,32,12.170983805724406
+default,shape_thin,80,0,True,3,25,32,32,11.683202663707238
+default,shape_thin,80,0,True,5,25,32,32,10.760757670231554
+default,shape_thin,80,1,True,1,25,32,32,10.769111070599234
+default,shape_thin,80,1,True,2,25,32,32,10.148200974061776
+default,shape_thin,80,1,True,3,25,32,32,9.731337279511834
+default,shape_thin,80,1,True,5,25,32,32,9.067241611825303
+default,shape_thin,80,2,True,1,26,6,33,11.041029233283094
+default,shape_thin,80,2,True,2,26,6,33,10.482026518874596
+default,shape_thin,80,2,True,3,26,6,33,10.110754726577357
+default,shape_thin,80,2,True,5,25,32,32,9.392375584730397
+not whitened,shape_raw,30,0,False,1,25,32,32,23.857043234332057
+not whitened,shape_raw,30,0,False,2,25,32,32,21.937105678206795
+not whitened,shape_raw,30,0,False,3,25,32,32,20.660444686314005
+not whitened,shape_raw,30,0,False,5,25,32,32,18.450125744092748
+not whitened,shape_thin,30,0,False,1,25,32,32,11.92185542977183
+not whitened,shape_thin,30,0,False,2,25,32,32,11.126604303933892
+not whitened,shape_thin,30,0,False,3,25,32,32,10.591897946841708
+not whitened,shape_thin,30,0,False,5,25,32,32,9.678657714583894
+without column 54,shape_raw,30,0,True,1,26,27,33,19.10914436499943
+without column 54,shape_raw,30,0,True,2,26,26,33,17.970973431769146
+without column 54,shape_raw,30,0,True,3,26,27,33,17.237832144238535
+without column 54,shape_raw,30,0,True,5,26,20,33,15.870728705680348
+without column 54,shape_thin,30,0,True,1,25,32,32,15.330188289994597
+without column 54,shape_thin,30,0,True,2,25,32,32,14.382544743086584
+without column 54,shape_thin,30,0,True,3,25,32,32,13.716014922139063
+without column 54,shape_thin,30,0,True,5,25,32,32,12.648567584243764
+binarisation constant 9,shape_raw,30,0,True,1,28,8,32,19.341576757175375
+binarisation constant 9,shape_raw,30,0,True,2,28,8,32,18.20655623011095
+binarisation constant 9,shape_raw,30,0,True,3,28,9,32,17.510168305299487
+binarisation constant 9,shape_raw,30,0,True,5,28,10,32,16.166497518281005
+binarisation constant 9,shape_thin,30,0,True,1,26,20,34,11.525420500778845
+binarisation constant 9,shape_thin,30,0,True,2,26,20,34,10.923271180160949
+binarisation constant 9,shape_thin,30,0,True,3,25,32,32,10.443137545522463
+binarisation constant 9,shape_thin,30,0,True,5,26,20,34,9.857338686975238

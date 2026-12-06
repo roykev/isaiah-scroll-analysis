@@ -1,0 +1,10 @@
+{
+  "fits": 24,
+  "prediction_rows": 15900,
+  "source_export_unchanged": true,
+  "all_pc_inputs_finite": true,
+  "full_data_fit_disclosed": true,
+  "mae_baseline": "median",
+  "mse_baseline": "mean",
+  "all_plot_predictions_inside_vertical_range": true
+}

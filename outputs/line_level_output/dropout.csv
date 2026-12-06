@@ -1,0 +1,15 @@
+feature,test,cut_in_column,runs
+shape_raw,leave_one_type_out,26,30
+shape_raw,random_half_of_types,25,6
+shape_raw,random_half_of_types,26,56
+shape_raw,random_half_of_types,27,12
+shape_raw,random_half_of_types,28,16
+shape_raw,random_half_of_types,29,10
+shape_thin,leave_one_type_out,25,30
+shape_thin,random_half_of_types,8,2
+shape_thin,random_half_of_types,20,2
+shape_thin,random_half_of_types,25,49
+shape_thin,random_half_of_types,26,8
+shape_thin,random_half_of_types,27,16
+shape_thin,random_half_of_types,28,11
+shape_thin,random_half_of_types,29,12

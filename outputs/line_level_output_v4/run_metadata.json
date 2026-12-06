@@ -1,0 +1,277 @@
+{
+ "pipeline_version": "v4",
+ "finished": "2026-10-05 12:31:29",
+ "seed": 0,
+ "fast_mode": false,
+ "paths": {
+  "image": "/home/roy/FS/Dropbox/WORK/Code/Python/scrolls/Great_Isaiah_Scroll.jpg",
+  "columns_dir": "/media/roy/hdd/git/PythonProject/extracted_columns",
+  "output_dir": "/media/roy/hdd/git/PythonProject/line_level_output_v4",
+  "baseline_dir": "/media/roy/hdd/git/PythonProject/line_level_output"
+ },
+ "image_sha256": "093dee0b11bfff857edd495d7ba702ea168b81cc6d5de409dee614d01041d0a2",
+ "crops_sha256": {
+  "col_01.png": "c1acda2dc136adac89bddcbfa51ffc33d57b315e5125b3434a6059a8acd66764",
+  "col_02.png": "1dd89fc8c8659563e9f39160d9a2211a585b564b26a097f204e8af847666a2d4",
+  "col_03.png": "47f64624a55674c68de852ee4027655571efd5d6b75d151f54b6cbc57cde88e3",
+  "col_04.png": "141c2b9f82a704eff64dfc129964e838122bc829fe560d3c04631bfc52d47643",
+  "col_05.png": "622f5a5f8fa8f8b5c09be7fc79db9fb1db2f6007e159d4bcf8ea40a3b387a033",
+  "col_06.png": "a23d641057ffd5175abaab9bfe44221c4b8c5f838e15d8127a6a32f481c67eb3",
+  "col_07.png": "2d5c47c36c14dd9a74a822caf9e2e42e44595513f2339de951fbe25aa429c693",
+  "col_08.png": "8ebb26157871993dd567ed00c37a0877695cefd9449d0e6b746aadc84498ccb7",
+  "col_09.png": "00142ae819c5528699cd037535bf3a7fefeac489733feed5fa87ed3476b5ada9",
+  "col_10.png": "f06f72d3db3eb8e8c5a9d709eb0361f0aa139854a2fd0daeecf3e585d787be07",
+  "col_11.png": "e85e830673210500080d1e02be004ae13580202c94ed7cca060cdd7b6b209d04",
+  "col_12.png": "262edc1ea9d21a7702e0112fdbe0829093d93ec42f3482686d342a6bef1bb76b",
+  "col_13.png": "2a75825d7a7dcd1dedd1541624a8194f2c1944190f0dbe51fb0cf72b7118c620",
+  "col_14.png": "abbf01753bab0a3274083d402c8914227828dd706dcba18e602a810db29aab93",
+  "col_15.png": "3e5281ea10855e32fa482d6a365ae8ffcaeae62491f1f8fcfc1703323aad386c",
+  "col_16.png": "012db1e1f3afa261f880d93ca1b9d9a3b22128186a8879e548abf441726cef67",
+  "col_17.png": "22e8e72c677a319d8e7ea09109ca72a0aacbfd7b2702cd32cb3f84d3cc342db2",
+  "col_18.png": "b46b6e550fac1b80f1a60ccdd60ec679f02e898bbfb8df8e419dc4331983bf61",
+  "col_19.png": "f5e6cd7a1a7f624594da144c64af399c5d370b331e0e5d1815cb4c511f19c072",
+  "col_20.png": "d8f0a4ca59f57bb0ea4a7b8c9eef8987e2998c5f795189dae1de0106e32f6db0",
+  "col_21.png": "6f53434541862aa0decc52645c3c39272bbf035c847001c09853e82f20ad86b1",
+  "col_22.png": "5bf3b3e9de671ee0ba9e6af484bfdf70919c45934ae085d9c5ef27716c26f4a2",
+  "col_23.png": "f9f5c642f5d7177a7432eded8515ca254168c5248f8ea7bbc98b80768dc6287a",
+  "col_24.png": "f1cdf423d29ecfc12edfd2e62af985386ee9e26936d98293906c69d0bdb142d0",
+  "col_25.png": "a2d49a8a6858a56de6ba0b94c25d704377b9cdd8cd91dfcb69881a9fba2f13a3",
+  "col_26.png": "f50bdba058702586186b8dbab9c332e073c8a17782c500ce01bba902d71dab2f",
+  "col_27.png": "8bafdf5bf13da2ef71214c78711643e3438dcd7f3b1a8c6543790438a9a64875",
+  "col_28.png": "e1bb5200459e4562cbc831eac151a49a0f7e1f73e5f399d8253e60139aa4bc9e",
+  "col_29.png": "8590ad459968bab3cbd93e60075ce7716335b59e4655b87406df0baf5c727d01",
+  "col_30.png": "6bbc9fcdbb543f067473bca3e14768b429b79a53e4b3decf8167dae6357ef23f",
+  "col_31.png": "70f85c5f2e557cd79943a6dd46abbfec9b430e887861899d5a4551dca0e6bdf8",
+  "col_32.png": "b110a2995883b462bcdc53742a4852acb7726e3ff97c0215be81bfb226254489",
+  "col_33.png": "44dc9f9418cc9f25b9452c9d668c254fd20af3d1e240bf40f76247ccda0c9447",
+  "col_34.png": "bb119d0e2e4459a258db9baecf27bc826d89ec61a5a170802b9f7d7df35e2c7a",
+  "col_35.png": "d7a5bc10c4e98b320f591a0362ec9fbe02d5a511780406e7d7f1ef32339da56a",
+  "col_36.png": "5f5577b6b948f34f2e7179fd8da136a500da3a86826a89b70d5a79816c2fbab6",
+  "col_37.png": "e0fbe98b63a2027cf5e5b93c1f3bc8e17b61a53fc18564cd19aa548e41e4feae",
+  "col_38.png": "9efb630ccd3020fd2a50e51bbd7515b580a8243da8e1fb82dc8a38fe7b7fe86c",
+  "col_39.png": "6ed63a1d944f90dd0f71be3ff15e1d31f7777831f99cabc1822d367f044e4bd0",
+  "col_40.png": "8462b888bb9c0c159e76bdc2c9001e5ddd0a2f8c2b170cfff2019023ac557e99",
+  "col_41.png": "2d542cdf16af8d8bc4bc3320f28e3f2474a9381f770a8be021406e4315cdbcc8",
+  "col_42.png": "99883907ce104290845fc42ab8fd25dad9f745832f15de2685cef2da268d88dc",
+  "col_43.png": "8f72bc37afbb82e7bf161329d6a3dfa98b279de37f5ab049a954104871873e94",
+  "col_44.png": "545ca2155a232f0c5f76fb85c7b8b36149faaa5da014c3842af5360ab20030ce",
+  "col_45.png": "485d946a7a57ed6092b157d7e132e7d4de97c923f4bf6d2805554a8802b4bb5e",
+  "col_46.png": "5f8bf9c788ff52e04d2c79fd70c7c7841452921ae19c5eb9f730bd791077fe39",
+  "col_47.png": "c5994a4a097984432c84c3fa28ba1115ffcf47f5e5169c55bcf8f8d4dfd0ce8b",
+  "col_48.png": "bcfdeca453ffee72c379f311567424895df698b08b2083e8d2594c12261a24f2",
+  "col_49.png": "53f3a9ea99f1da47f0e385a1f6b90af70bb68eaaf4de295bb619272ec02e4544",
+  "col_50.png": "dca866431cc2ed893a3fef1fca82704c3ef07a50517118cf77f9aad7bd1fa67e",
+  "col_51.png": "7b546738dd9282c8a7c7327548250490e27d6e0c988c8729a9320217503dba38",
+  "col_52.png": "b6586d55eee287ed44a825d496ca64fde814fee28de3fdc11a58e1cceae52139",
+  "col_53.png": "d3e75afbcf469f2be2ee8d924ebc2002867da2a444d9f9271a289546dfbc4741",
+  "col_54.png": "2736df77dee4f169d8fc7056a413b21315625fc7b40a005ee7cf7a243e58960a"
+ },
+ "scripts_sha256": {
+  "scroll.py": "8f7f79b39fcb36a610f8c42d3277e200476901ce1df5e735f471c08034d4619e",
+  "scroll_lines.py": "4ceb1dfef87568662714b269eb48bb26ed98ed955fb1988a539d7812aaddb450",
+  "scroll_lines_v4.py": "1be8b507b3c683ce5ba19a9120576d3cc8b878ac7bcb8f0b6e7b408f6ccbb731"
+ },
+ "extraction_code_sha256": "f72247182438d2a8400eb089b5a07c9b4a69fbbeb7ad3358e8b883214867054a",
+ "source_control": "not a git repository",
+ "configuration": {
+  "extraction": {
+   "parchment_mask": {
+    "blur_sigma": 15,
+    "threshold": 90,
+    "erode_kernel": 41
+   },
+   "binarisation": {
+    "method": "adaptive gaussian",
+    "pre_blur": 3,
+    "block_size": 25
+   },
+   "component_size": {
+    "min_size": [
+     5,
+     8
+    ],
+    "max_size": [
+     45,
+     40
+    ],
+    "min_area": 25,
+    "patch_size": 32
+   },
+   "patch": {
+    "size": 32,
+    "inner": 24,
+    "interpolation": "area"
+   },
+   "segmentation": {
+    "n_strips": 4,
+    "interlinear_fraction": 0.35,
+    "min_letters_per_line": 4,
+    "min_ink_fraction": 0.12,
+    "profile_smoothing_sigma": 3
+   },
+   "hog": {
+    "orientations": 8,
+    "pixels_per_cell": 8,
+    "cells_per_block": 1
+   },
+   "stroke_normalisation": {
+    "skeleton": "skimage.morphology.skeletonize",
+    "redraw_kernel": "3x3 square"
+   }
+  },
+  "n_letter_types": 30,
+  "pca_variance": 0.8,
+  "whiten": true,
+  "unit_sizes": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "window_sizes": [
+   1,
+   2,
+   3,
+   5,
+   10
+  ],
+  "min_side_columns": 6,
+  "n_permutations": 10000,
+  "n_permutations_small": 2000,
+  "n_bootstrap": 1000,
+  "sheet_first_columns": [
+   1,
+   4,
+   8,
+   12,
+   16,
+   20,
+   23,
+   26,
+   28,
+   31,
+   34,
+   37,
+   40,
+   44,
+   47,
+   50,
+   53
+  ]
+ },
+ "versions": {
+  "python": "3.12.9",
+  "numpy": "2.4.6",
+  "opencv": "5.0.0",
+  "pandas": "2.3.3",
+  "scipy": "1.15.2",
+  "scikit_image": "0.26.0",
+  "scikit_learn": "1.6.1"
+ },
+ "caches": [
+  {
+   "stage": "letters",
+   "cache": "letters_c12.npz",
+   "threshold_c": 12,
+   "ink_spread": 0.0,
+   "cache_hit": false,
+   "reason": "no cache file",
+   "seconds": 26.323450803756714
+  },
+  {
+   "stage": "letters",
+   "cache": "letters_c9.npz",
+   "threshold_c": 9,
+   "ink_spread": 0.0,
+   "cache_hit": false,
+   "reason": "no cache file",
+   "seconds": 25.894102573394775
+  },
+  {
+   "stage": "letters",
+   "cache": "sim_first_part_threshold_c9.npz",
+   "threshold_c": 9,
+   "ink_spread": 0.0,
+   "cache_hit": false,
+   "reason": "no cache file",
+   "seconds": 5.929137468338013
+  },
+  {
+   "stage": "letters",
+   "cache": "sim_first_part_ink_spread0.3.npz",
+   "threshold_c": 12,
+   "ink_spread": 0.3,
+   "cache_hit": false,
+   "reason": "no cache file",
+   "seconds": 5.673114538192749
+  },
+  {
+   "stage": "letters",
+   "cache": "sim_second_part_threshold_c8.npz",
+   "threshold_c": 8,
+   "ink_spread": 0.0,
+   "cache_hit": false,
+   "reason": "no cache file",
+   "seconds": 5.857187986373901
+  },
+  {
+   "stage": "letters",
+   "cache": "sim_second_part_ink_spread0.4.npz",
+   "threshold_c": 12,
+   "ink_spread": 0.4,
+   "cache_hit": false,
+   "reason": "no cache file",
+   "seconds": 5.2660231590271
+  }
+ ],
+ "run_kind": "clean (no cache reused)",
+ "stage_timings": [
+  {
+   "stage": "letters and lines: 50834 components, 1608 lines, 47405 retained",
+   "seconds": 26.4
+  },
+  {
+   "stage": "column-level baseline reproduced: True",
+   "seconds": 4.6
+  },
+  {
+   "stage": "full-data scan, permutation tests, bootstrap, further cuts",
+   "seconds": 143.4
+  },
+  {
+   "stage": "column-held-out scores with fold-specific representations",
+   "seconds": 60.1
+  },
+  {
+   "stage": "change models and stroke-width splits",
+   "seconds": 3.2
+  },
+  {
+   "stage": "sensitivity and dropout",
+   "seconds": 44.1
+  },
+  {
+   "stage": "seam comparison",
+   "seconds": 0.0
+  },
+  {
+   "stage": "thickness simulation",
+   "seconds": 50.7
+  },
+  {
+   "stage": "sheet-held-out snippets",
+   "seconds": 29.2
+  },
+  {
+   "stage": "tables",
+   "seconds": 2.1
+  },
+  {
+   "stage": "plots",
+   "seconds": 4.5
+  }
+ ],
+ "total_seconds": 368.4,
+ "rerun_in_this_run": "everything; the full-data scan, permutation, bootstrap, further cuts, sensitivity, dropout and seam computations are the baseline code rerun with the same seed",
+ "retained_from_baseline": "nothing is copied from the baseline outputs; they are read only for before_after_comparison.csv"
+}

@@ -1,0 +1,5 @@
+[     0s] shared columns: 52; excluded from the Wikimedia set: [16, 46]
+[     0s] measurement identity: 47405 retained components equal the full run's in all 54 columns (max stroke-width difference 1.8e-15); raw HOG arrays come from the same verified cache
+[     1s] adapter check: the 54-column scan maxima recomputed here equal the full run's
+[   110s] matched run: scans, permutation tests, bootstrap, held-out evaluation
+[   112s] done

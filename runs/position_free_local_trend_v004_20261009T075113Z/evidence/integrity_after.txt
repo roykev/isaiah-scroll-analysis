@@ -1,0 +1,3 @@
+position_free_units_v002_20261009T061328Z verifies
+wikimedia_matched_20261005T150210Z verifies
+zenodo_isaiah_20261005T142538Z verifies

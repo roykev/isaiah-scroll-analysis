@@ -1,0 +1,8 @@
+[     3s] inventory: 208 files; binet_cleaned 52 columns, missing [16, 46]; binet_direct 52 columns, missing [16, 46]
+[    22s] binet_cleaned: scale k = 2.222; 42736 letter-sized components, 42016 retained, 1502 lines; 1 columns flagged, 0 ineligible
+[    56s] binet_direct: scale k = 2.264; 75282 letter-sized components, 69648 retained, 1580 lines; 2 columns flagged, 0 ineligible
+[   172s] binet_cleaned: scans, permutation tests, bootstrap, held-out evaluation
+[   314s] binet_direct: scans, permutation tests, bootstrap, held-out evaluation
+[   317s] tables
+[   321s] figures
+[   321s] done; 0 warnings captured

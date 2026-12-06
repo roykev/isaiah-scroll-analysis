@@ -1,0 +1,22 @@
+{
+ "wikimedia_matched": {
+  "n_components": 45657,
+  "cache_rows_matched_in_order": true,
+  "id_convention": "row index within the cache restricted to the 52 shared columns (as in matched_run.py)",
+  "fields_compared": [
+   "x",
+   "y",
+   "w",
+   "h",
+   "area",
+   "line",
+   "column",
+   "stroke_px",
+   "stroke_rel"
+  ]
+ },
+ "zenodo_cleaned": {
+  "n_components": 42016,
+  "shape_vector_ids_match_in_order": true
+ }
+}

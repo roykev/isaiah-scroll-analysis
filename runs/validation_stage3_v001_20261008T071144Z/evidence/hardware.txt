@@ -1,0 +1,7 @@
+CPU(s):                               20
+Model name:                           12th Gen Intel(R) Core(TM) i7-12700F
+CPU(s) scaling MHz:                   43%
+MemTotal:       32695964 kB
+Linux 6.8.0-55-generic
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+threads: OMP/OPENBLAS/MKL/NUMEXPR unset; multiprocessing pool of 16 for calibration; GPU: not used by any code path

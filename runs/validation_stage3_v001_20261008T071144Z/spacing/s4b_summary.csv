@@ -1,0 +1,55 @@
+source,target_feature,model,mean_loss,mean_fold_ratio_vs_constant,pooled_ratio_vs_constant,folds_better_than_constant,paired_mean_fold_ratio,paired_pooled_ratio,folds_improved,fold_ratios
+wikimedia_matched,shape_raw,constant,0.03419421405736166,1.0,1.0,0.0,,,,
+wikimedia_matched,shape_raw,linear,0.03590028617279445,1.4605315505526077,1.0498935905522149,5.0,,,,
+wikimedia_matched,shape_raw,linear_plus_spacing,0.04394055778592587,1.9252294015434,1.285029031876986,5.0,,,,
+wikimedia_matched,shape_raw,smooth,0.025991022404392893,0.9482958062486903,0.760100008755642,5.0,,,,
+wikimedia_matched,shape_raw,smooth_plus_spacing,0.027835464799586717,1.15317382932905,0.8140401985228267,5.0,,,,
+wikimedia_matched,shape_raw,spacing,0.044202435319106975,1.2359947604118158,1.292687565357001,3.0,,,,
+wikimedia_matched,shape_raw,spacing vs constant (paired),0.044202435319106975,,,,1.2359947604118158,1.292687565357001,3.0,"[2.146, 1.12, 0.964, 0.794, 1.419, 0.974]"
+wikimedia_matched,shape_raw,linear_plus_spacing vs linear (paired),0.04394055778592587,,,,1.027207903751102,1.223961212298759,3.0,"[0.417, 1.104, 1.355, 0.918, 0.926, 1.443]"
+wikimedia_matched,shape_raw,smooth_plus_spacing vs smooth (paired),0.027835464799586717,,,,0.9516413735475617,1.0709645956398424,4.0,"[0.319, 1.383, 0.954, 0.95, 0.454, 1.65]"
+wikimedia_matched,shape_stroke_normalized,constant,0.014972381864563645,1.0,1.0,0.0,,,,
+wikimedia_matched,shape_stroke_normalized,linear,0.015781978409118654,2.4380166683427564,1.054072662043916,5.0,,,,
+wikimedia_matched,shape_stroke_normalized,linear_plus_spacing,0.023350800025635676,3.7161533247425083,1.559591535726317,5.0,,,,
+wikimedia_matched,shape_stroke_normalized,smooth,0.007877054818542952,0.7794752522235594,0.526105658391349,3.0,,,,
+wikimedia_matched,shape_stroke_normalized,smooth_plus_spacing,0.01581794832294754,1.8337563076964127,1.056475079652167,3.0,,,,
+wikimedia_matched,shape_stroke_normalized,spacing,0.01868144681490976,1.152868201689823,1.247727114088952,2.0,,,,
+wikimedia_matched,shape_stroke_normalized,spacing vs constant (paired),0.01868144681490976,,,,1.152868201689823,1.247727114088952,2.0,"[1.693, 0.985, 0.926, 1.017, 1.182, 1.114]"
+wikimedia_matched,shape_stroke_normalized,linear_plus_spacing vs linear (paired),0.023350800025635676,,,,1.5021562665632768,1.4795863623881174,1.0,"[3.05, 0.995, 1.09, 1.242, 1.032, 1.603]"
+wikimedia_matched,shape_stroke_normalized,smooth_plus_spacing vs smooth (paired),0.01581794832294754,,,,2.3730438937603533,2.008104385120103,2.0,"[4.682, 1.409, 0.866, 1.638, 0.784, 4.859]"
+wikimedia_matched,stroke_width,constant,0.021413839286285305,1.0,1.0,0.0,,,,
+wikimedia_matched,stroke_width,linear,0.006105031329318261,0.34377348715327144,0.2850974665354982,6.0,,,,
+wikimedia_matched,stroke_width,linear_plus_spacing,0.0045627837553720635,0.24392179719662002,0.2130763986023908,6.0,,,,
+wikimedia_matched,stroke_width,smooth,0.008731100339754376,0.45798194654062435,0.4077316646971518,5.0,,,,
+wikimedia_matched,stroke_width,smooth_plus_spacing,0.004819416432240177,0.2609049275199506,0.22506082948548217,6.0,,,,
+wikimedia_matched,stroke_width,spacing,0.021956428553732924,1.0645592414052583,1.0253382525288273,4.0,,,,
+wikimedia_matched,stroke_width,spacing vs constant (paired),0.021956428553732924,,,,1.0645592414052583,1.0253382525288273,4.0,"[2.274, 0.686, 0.384, 0.665, 1.646, 0.733]"
+wikimedia_matched,stroke_width,linear_plus_spacing vs linear (paired),0.0045627837553720635,,,,0.8778529636697621,0.7473808911446784,4.0,"[0.33, 0.515, 0.502, 0.805, 1.44, 1.676]"
+wikimedia_matched,stroke_width,smooth_plus_spacing vs smooth (paired),0.004819416432240177,,,,0.6762310283089734,0.5519827106208421,5.0,"[0.423, 0.525, 1.072, 0.59, 0.827, 0.621]"
+zenodo_cleaned,shape_raw,constant,0.044001530544614996,1.0,1.0,0.0,,,,
+zenodo_cleaned,shape_raw,linear,0.03310476579199819,0.8003886111766213,0.7523548699841676,4.0,,,,
+zenodo_cleaned,shape_raw,linear_plus_spacing,0.03866044964005288,1.0293657343892781,0.8786160199780649,5.0,,,,
+zenodo_cleaned,shape_raw,smooth,0.022749823854985723,0.48910833249695235,0.5170234665341635,6.0,,,,
+zenodo_cleaned,shape_raw,smooth_plus_spacing,0.036304389880557876,0.8520143139815345,0.8250710698289764,4.0,,,,
+zenodo_cleaned,shape_raw,spacing,0.031816486223846155,0.80564721797192,0.7230768073302833,3.0,,,,
+zenodo_cleaned,shape_raw,spacing vs constant (paired),0.031816486223846155,,,,0.80564721797192,0.7230768073302833,3.0,"[1.198, 0.103, 0.355, 0.514, 1.247, 1.417]"
+zenodo_cleaned,shape_raw,linear_plus_spacing vs linear (paired),0.03866044964005288,,,,1.1569157740577813,1.1678212702956974,4.0,"[0.234, 0.865, 0.756, 0.794, 1.659, 2.633]"
+zenodo_cleaned,shape_raw,smooth_plus_spacing vs smooth (paired),0.036304389880557876,,,,1.911452386896683,1.5958097131640696,2.0,"[3.31, 2.087, 0.893, 1.155, 0.745, 3.279]"
+zenodo_cleaned,shape_stroke_normalized,constant,0.020837362005860147,1.0,1.0,0.0,,,,
+zenodo_cleaned,shape_stroke_normalized,linear,0.011664066358167429,0.5962572328571101,0.5597669395428804,5.0,,,,
+zenodo_cleaned,shape_stroke_normalized,linear_plus_spacing,0.015173120699898984,0.8570368099833182,0.7281689829850729,5.0,,,,
+zenodo_cleaned,shape_stroke_normalized,smooth,0.00920968309968761,0.5002717737587359,0.4419793204676074,5.0,,,,
+zenodo_cleaned,shape_stroke_normalized,smooth_plus_spacing,0.01684125666290746,0.8357649763995162,0.8082240284624872,4.0,,,,
+zenodo_cleaned,shape_stroke_normalized,spacing,0.015498603561255627,0.7062188717883261,0.7437891397623612,4.0,,,,
+zenodo_cleaned,shape_stroke_normalized,spacing vs constant (paired),0.015498603561255627,,,,0.7062188717883261,0.7437891397623612,4.0,"[1.164, 0.19, 0.642, 0.624, 1.182, 0.436]"
+zenodo_cleaned,shape_stroke_normalized,linear_plus_spacing vs linear (paired),0.015173120699898984,,,,1.149807385048158,1.3008431394317677,1.0,"[0.448, 1.007, 1.075, 1.024, 1.269, 2.076]"
+zenodo_cleaned,shape_stroke_normalized,smooth_plus_spacing vs smooth (paired),0.01684125666290746,,,,2.4379429119781144,1.828646705930491,1.0,"[7.033, 1.723, 1.005, 1.903, 0.984, 1.979]"
+zenodo_cleaned,stroke_width,constant,0.03900717662951659,1.0,1.0,0.0,,,,
+zenodo_cleaned,stroke_width,linear,0.019933052775334883,0.5557075248469575,0.5110098832493201,5.0,,,,
+zenodo_cleaned,stroke_width,linear_plus_spacing,0.020457922769471313,0.5129455311777772,0.5244656121558635,6.0,,,,
+zenodo_cleaned,stroke_width,smooth,0.012167109506292913,0.29868800912131643,0.31191976855577147,6.0,,,,
+zenodo_cleaned,stroke_width,smooth_plus_spacing,0.020306364643585637,0.5774635931142201,0.5205802213385493,5.0,,,,
+zenodo_cleaned,stroke_width,spacing,0.024836239553487304,0.6741528947193562,0.6367094903939756,4.0,,,,
+zenodo_cleaned,stroke_width,spacing vs constant (paired),0.024836239553487304,,,,0.6741528947193562,0.6367094903939756,4.0,"[1.278, 0.189, 0.414, 0.573, 1.26, 0.331]"
+zenodo_cleaned,stroke_width,linear_plus_spacing vs linear (paired),0.020457922769471313,,,,1.2540076790030923,1.0263316412218557,4.0,"[0.38, 0.432, 0.81, 0.839, 1.944, 3.119]"
+zenodo_cleaned,stroke_width,smooth_plus_spacing vs smooth (paired),0.020306364643585637,,,,2.6899122889762146,1.6689555258036468,1.0,"[8.86, 1.513, 0.938, 1.118, 1.755, 1.956]"

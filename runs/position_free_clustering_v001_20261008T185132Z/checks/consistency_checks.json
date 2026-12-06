@@ -1,0 +1,100 @@
+{
+ "wikimedia_matched:shape_raw": {
+  "dictionary_assignments_identical": true,
+  "baseline_dimensions": 71,
+  "frozen_scan_F_like_max_reproduced": true,
+  "scan_cut_left_global_line": 737,
+  "n_lines": 1548,
+  "n_components": 45657
+ },
+ "wikimedia_matched:shape_stroke_normalized": {
+  "dictionary_assignments_identical": true,
+  "baseline_dimensions": 37,
+  "frozen_scan_F_like_max_reproduced": true,
+  "scan_cut_left_global_line": 737,
+  "n_lines": 1548,
+  "n_components": 45657
+ },
+ "zenodo_cleaned:shape_raw": {
+  "dictionary_assignments_identical": true,
+  "baseline_dimensions": 75,
+  "frozen_scan_F_like_max_reproduced": true,
+  "scan_cut_left_global_line": 813,
+  "n_lines": 1502,
+  "n_components": 42016
+ },
+ "zenodo_cleaned:shape_stroke_normalized": {
+  "dictionary_assignments_identical": true,
+  "baseline_dimensions": 36,
+  "frozen_scan_F_like_max_reproduced": true,
+  "scan_cut_left_global_line": 816,
+  "n_lines": 1502,
+  "n_components": 42016
+ },
+ "wikimedia_matched:loader": {
+  "n_components": 45657,
+  "cache_rows_matched_in_order": true,
+  "id_convention": "row index within the cache restricted to the 52 shared columns (as in matched_run.py)",
+  "fields_compared": [
+   "x",
+   "y",
+   "w",
+   "h",
+   "area",
+   "line",
+   "column",
+   "stroke_px",
+   "stroke_rel"
+  ]
+ },
+ "zenodo_cleaned:loader": {
+  "n_components": 42016,
+  "reextracted_measurements_identical": true,
+  "fields": [
+   "x",
+   "y",
+   "w",
+   "h",
+   "area",
+   "stroke_px",
+   "stroke_rel",
+   "column",
+   "line",
+   "global_line"
+  ]
+ },
+ "kmeans": {
+  "convergence_warnings": [],
+  "n_warnings": 0,
+  "max_n_iter_observed": 84,
+  "max_iter_limit": 500,
+  "any_hit_limit": false,
+  "smallest_k2_cluster": 506
+ },
+ "subsampling": {
+  "replicates": 100,
+  "rows": 1600,
+  "columns_per_replicate": 42,
+  "identical_column_sets_across_sources_and_families": true,
+  "distinct_column_sets": 100
+ },
+ "position_excluded_from_inputs": "model inputs are the 128-dim line residual means and the baseline line vectors only; positions joined after fitting (code: sections 2 and 6 use D[s][\"X\"], D[s][\"baseline\"] only)",
+ "lines": {
+  "wikimedia_matched": {
+   "n_lines": 1548,
+   "components_per_line": {
+    "min": 6,
+    "median": 30.0,
+    "max": 53
+   }
+  },
+  "zenodo_cleaned": {
+   "n_lines": 1502,
+   "components_per_line": {
+    "min": 6,
+    "median": 28.0,
+    "max": 48
+   }
+  }
+ }
+}

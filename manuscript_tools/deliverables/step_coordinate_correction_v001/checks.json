@@ -1,0 +1,122 @@
+[
+  {
+    "source": "wikimedia_matched",
+    "family": "shape_raw",
+    "check": "old_step",
+    "passed": true,
+    "max_abs_diff": 5.551115123125783e-17
+  },
+  {
+    "source": "wikimedia_matched",
+    "family": "shape_raw",
+    "check": "ramp_fixed_endpoints",
+    "passed": true,
+    "max_abs_diff": 5.551115123125783e-17
+  },
+  {
+    "source": "wikimedia_matched",
+    "family": "shape_raw",
+    "check": "constant",
+    "passed": true,
+    "max_abs_diff": 5.551115123125783e-17
+  },
+  {
+    "source": "wikimedia_matched",
+    "family": "shape_raw",
+    "check": "linear",
+    "passed": true,
+    "max_abs_diff": 5.551115123125783e-17
+  },
+  {
+    "source": "wikimedia_matched",
+    "family": "shape_stroke_normalized",
+    "check": "old_step",
+    "passed": true,
+    "max_abs_diff": 2.7755575615628914e-17
+  },
+  {
+    "source": "wikimedia_matched",
+    "family": "shape_stroke_normalized",
+    "check": "ramp_fixed_endpoints",
+    "passed": true,
+    "max_abs_diff": 2.7755575615628914e-17
+  },
+  {
+    "source": "wikimedia_matched",
+    "family": "shape_stroke_normalized",
+    "check": "constant",
+    "passed": true,
+    "max_abs_diff": 0.0
+  },
+  {
+    "source": "wikimedia_matched",
+    "family": "shape_stroke_normalized",
+    "check": "linear",
+    "passed": true,
+    "max_abs_diff": 0.0
+  },
+  {
+    "source": "zenodo_cleaned",
+    "family": "shape_raw",
+    "check": "old_step",
+    "passed": true,
+    "max_abs_diff": 0.0
+  },
+  {
+    "source": "zenodo_cleaned",
+    "family": "shape_raw",
+    "check": "ramp_fixed_endpoints",
+    "passed": true,
+    "max_abs_diff": 5.551115123125783e-17
+  },
+  {
+    "source": "zenodo_cleaned",
+    "family": "shape_raw",
+    "check": "constant",
+    "passed": true,
+    "max_abs_diff": 0.0
+  },
+  {
+    "source": "zenodo_cleaned",
+    "family": "shape_raw",
+    "check": "linear",
+    "passed": true,
+    "max_abs_diff": 5.551115123125783e-17
+  },
+  {
+    "source": "zenodo_cleaned",
+    "family": "shape_stroke_normalized",
+    "check": "old_step",
+    "passed": true,
+    "max_abs_diff": 8.326672684688674e-17
+  },
+  {
+    "source": "zenodo_cleaned",
+    "family": "shape_stroke_normalized",
+    "check": "ramp_fixed_endpoints",
+    "passed": true,
+    "max_abs_diff": 5.551115123125783e-17
+  },
+  {
+    "source": "zenodo_cleaned",
+    "family": "shape_stroke_normalized",
+    "check": "constant",
+    "passed": true,
+    "max_abs_diff": 0.0
+  },
+  {
+    "source": "zenodo_cleaned",
+    "family": "shape_stroke_normalized",
+    "check": "linear",
+    "passed": true,
+    "max_abs_diff": 0.0
+  },
+  {
+    "check": "source_files_unchanged",
+    "passed": true
+  },
+  {
+    "check": "all_candidates_keep_columns_intact",
+    "passed": true
+  }
+]

@@ -1,0 +1,14 @@
+מחשב חלוקת עמודים...
+נוצרו 54 עמודים/טורים בתיקייה '/media/roy/hdd/git/PythonProject/runs/isaiah_run_20261005T112916Z/columns'.
+[    26s] letters and lines: 50834 components, 1608 lines, 47405 retained
+[    31s] column-level baseline reproduced: True
+[   161s] full-data scan, permutation tests, bootstrap, further cuts
+[   204s] column-held-out scores with fold-specific representations
+[   207s] change models and stroke-width splits
+[   246s] sensitivity and dropout
+[   246s] seam comparison
+[   293s] thickness simulation
+[   321s] sheet-held-out snippets
+[   323s] tables
+[   326s] plots
+[   326s] done; outputs in '/media/roy/hdd/git/PythonProject/runs/isaiah_run_20261005T112916Z/results'

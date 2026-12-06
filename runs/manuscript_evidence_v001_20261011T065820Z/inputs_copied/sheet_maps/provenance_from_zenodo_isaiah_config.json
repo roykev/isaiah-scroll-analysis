@@ -1,0 +1,26 @@
+{
+ "sheet_map": {
+  "first_columns": [
+   1,
+   4,
+   8,
+   12,
+   16,
+   20,
+   23,
+   26,
+   28,
+   31,
+   34,
+   37,
+   40,
+   44,
+   47,
+   50,
+   53
+  ],
+  "status": "external structural input, declared before any test; used only for sheet-block permutation and sheet-held-out evaluation",
+  "provenance": "the list carried in scroll.py (SHEET_FIRST_COLUMNS), read by eye from a photograph of the scroll during earlier work on this manuscript",
+  "uncertainty": "not verified against a published column-by-sheet table. It agrees with published summary statements (17 sheets, three or four columns on most sheets, two-column sheets at the end of each half, a sheet change between columns 27 and 28). Individual seam positions may be wrong."
+ }
+}

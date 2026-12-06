@@ -1,0 +1,3 @@
+{"analysis_version": "stage3 v002 (single-line spacing context)", "parent_run": "validation_stage3_v001_20261008T071144Z", "output_schema_version": 1, "seed": 0, "folds": [[1, 9], [10, 18], [19, 27], [28, 36], [37, 45], [47, 54]], "buffer_columns": 1,
+ "spacing": {"source_table": "layout_features_20261008T063718Z/tables/adjacent_line_pairs.csv", "primary": "separation_over_height", "secondary": "separation_median_px", "predictor_sets": {"A": ["above"], "B": ["below"], "C": ["above", "below"]}, "sparse_threshold_components": 5},
+ "models": ["constant", "spacing", "linear", "linear_plus_spacing", "smooth", "smooth_plus_spacing"], "targets": ["stroke_width", "shape_raw_axis", "shape_stroke_normalized_axis"]}

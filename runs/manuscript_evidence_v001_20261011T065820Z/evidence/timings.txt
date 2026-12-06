@@ -1,0 +1,22 @@
+Session (agent work: surveying runs, writing plan, executing, writing reports, packaging)
+  start_utc: 2026-10-11T06:51:09Z   (first command of the session)
+  end_utc:   2026-10-11T07:06:58Z   (immediately before ZIP creation)
+  wall: 15.8 min. Includes manual reading/writing and waiting on read-only survey agents; CPU time for this phase is not measurable meaningfully and is not reported.
+  of which: whole-tree SHA-256 snapshot of runs/ (1,551 files, ~1.7 GB on HDD): 2 min 18 s wall, 2.6 s user + 0.8 s sys CPU (I/O bound).
+
+Executed computation (precisely what was timed)
+  code/consolidate.py  (final run; GNU time, evidence/gnu_time.txt; in-script, run_metadata.json)
+    script_start_utc 2026-10-11T07:00:59Z, script_end_utc 2026-10-11T07:01:00Z
+    in-script wall 0.973 s, process CPU 0.973 s
+    stages (wall s / CPU s): hash inputs before 0.008/0.008; v004 S4 step reproduction + corrected fits 0.059/0.059;
+      Fig 6 + supplementary tables 0.065/0.065; Fig 6 rendering PNG/SVG/PDF 0.823/0.823; appearance arithmetic 0.010/0.010; hash inputs after 0.006/0.006
+    GNU time (includes interpreter start and imports): elapsed 1.62 s, user 1.52 s, sys 0.09 s, max RSS 251,692 kB
+    Earlier runs of the same script (first run, and one rerun after the Fig 6 layout fix) were overwritten; outputs differ only in figure layout.
+  code/check_evidence.py (GNU time, evidence/gnu_time_check_evidence.txt): elapsed 0.20 s, user 0.18 s, sys 0.02 s, max RSS 73,956 kB
+  code/build_evidence_csv.py: text only, < 0.1 s, not separately timed.
+
+Hardware / threads
+  12th Gen Intel Core i7-12700F, 20 logical CPUs (2 threads per core), Linux 6.8.0-55-generic
+  OMP_NUM_THREADS=OPENBLAS_NUM_THREADS=MKL_NUM_THREADS=1; single process; no parallelism.
+Seeds: none (no random numbers drawn).
+Note: run_metadata.json plan_sha256 = a947c496… is the frozen plan hash (consolidate.py last ran before deviations were appended).
