@@ -1,0 +1,1 @@
+Tables for the positional prediction models, dependence simulations, spacing analysis, and descriptive PCA profiles. The stage3_v001_s3 records are the training-only predictions carried forward into v003. See S1 File, Appendices B, C, G, and H. The unit_scores, pca_explained_variance, pc_column_context and trend_curves tables describe full-data fits.

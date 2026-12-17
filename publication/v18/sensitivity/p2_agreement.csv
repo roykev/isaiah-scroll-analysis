@@ -1,0 +1,82 @@
+config_id,source,feature,n_columns,pearson_with_baseline_profile,same_sign_as_baseline,cross_source_pearson,cross_source_config,n_shared
+baseline,wikimedia_matched,shape_raw,52,1.0,52,0.8547463444937577,baseline,52
+baseline,wikimedia_matched,shape_stroke_normalized,52,0.9999999999999998,52,0.8307174338385471,baseline,52
+baseline,wikimedia_matched,stroke_width,52,1.0,52,0.834349107780217,baseline,52
+baseline,zenodo_cleaned,shape_raw,52,1.0,52,0.8547463444937576,baseline,52
+baseline,zenodo_cleaned,shape_stroke_normalized,52,1.0,52,0.8307174338385471,baseline,52
+baseline,zenodo_cleaned,stroke_width,52,0.9999999999999998,52,0.834349107780217,baseline,52
+combo_minarea40_ntypes50,wikimedia_matched,shape_raw,52,0.9898016608031681,51,0.8854655133024057,combo_minarea40_ntypes50,52
+combo_minarea40_ntypes50,wikimedia_matched,shape_stroke_normalized,52,0.9702536304049836,50,0.8726392708884154,combo_minarea40_ntypes50,52
+combo_minarea40_ntypes50,wikimedia_matched,stroke_width,52,0.9427409485870906,50,0.8211335877278971,combo_minarea40_ntypes50,52
+combo_minarea40_ntypes50,zenodo_cleaned,shape_raw,52,0.9928775580737145,51,0.8854655133024057,combo_minarea40_ntypes50,52
+combo_minarea40_ntypes50,zenodo_cleaned,shape_stroke_normalized,52,0.9776845048074917,52,0.8726392708884154,combo_minarea40_ntypes50,52
+combo_minarea40_ntypes50,zenodo_cleaned,stroke_width,52,0.9818477599738566,52,0.821133587727897,combo_minarea40_ntypes50,52
+combo_minarea40_threshold15,wikimedia_matched,shape_raw,52,0.9624128861758592,50,0.8977743370839855,baseline (threshold applies to Wikimedia only),52
+combo_minarea40_threshold15,wikimedia_matched,shape_stroke_normalized,52,0.9358102579526454,47,0.8777083065848216,baseline (threshold applies to Wikimedia only),52
+combo_minarea40_threshold15,wikimedia_matched,stroke_width,52,0.9352115237000486,49,0.8157117226961413,baseline (threshold applies to Wikimedia only),52
+combo_ntypes50_patch40,wikimedia_matched,shape_raw,52,0.9700643717664676,51,0.8487941403848545,combo_ntypes50_patch40,52
+combo_ntypes50_patch40,wikimedia_matched,shape_stroke_normalized,52,0.8986572930685162,48,0.8999974594317962,combo_ntypes50_patch40,52
+combo_ntypes50_patch40,wikimedia_matched,stroke_width,52,0.9763747252684557,51,0.7394929738042036,combo_ntypes50_patch40,52
+combo_ntypes50_patch40,zenodo_cleaned,shape_raw,52,0.973649824807994,50,0.8487941403848545,combo_ntypes50_patch40,52
+combo_ntypes50_patch40,zenodo_cleaned,shape_stroke_normalized,52,0.9542166043106522,50,0.8999974594317961,combo_ntypes50_patch40,52
+combo_ntypes50_patch40,zenodo_cleaned,stroke_width,52,0.9702565412479494,50,0.7394929738042036,combo_ntypes50_patch40,52
+min_area_15,wikimedia_matched,shape_raw,52,0.9935583549477902,51,0.8648754643223383,min_area_15,52
+min_area_15,wikimedia_matched,shape_stroke_normalized,52,0.9664272130211314,51,0.8527332877737491,min_area_15,52
+min_area_15,wikimedia_matched,stroke_width,52,0.9991023809800834,52,0.8291707921479453,min_area_15,52
+min_area_15,zenodo_cleaned,shape_raw,52,0.9957954356038978,51,0.8648754643223383,min_area_15,52
+min_area_15,zenodo_cleaned,shape_stroke_normalized,52,0.9843978582756467,52,0.8527332877737492,min_area_15,52
+min_area_15,zenodo_cleaned,stroke_width,52,0.9999213059243773,52,0.8291707921479452,min_area_15,52
+min_area_40,wikimedia_matched,shape_raw,52,0.981516859303528,50,0.8900406499754768,min_area_40,52
+min_area_40,wikimedia_matched,shape_stroke_normalized,52,0.9623723026332042,50,0.8652293135419509,min_area_40,52
+min_area_40,wikimedia_matched,stroke_width,52,0.9427409485870906,50,0.8211335877278971,min_area_40,52
+min_area_40,zenodo_cleaned,shape_raw,52,0.9937779277315641,51,0.8900406499754768,min_area_40,52
+min_area_40,zenodo_cleaned,shape_stroke_normalized,52,0.9735016304918427,51,0.8652293135419509,min_area_40,52
+min_area_40,zenodo_cleaned,stroke_width,52,0.9818477599738566,52,0.821133587727897,min_area_40,52
+n_types_20,wikimedia_matched,shape_raw,52,0.995121095070807,52,0.8805571588893849,n_types_20,52
+n_types_20,wikimedia_matched,shape_stroke_normalized,52,0.9635289671029822,50,0.8435318153594976,n_types_20,52
+n_types_20,wikimedia_matched,stroke_width,52,1.0,52,0.834349107780217,n_types_20,52
+n_types_20,zenodo_cleaned,shape_raw,52,0.9972877827428315,51,0.8805571588893849,n_types_20,52
+n_types_20,zenodo_cleaned,shape_stroke_normalized,52,0.9678200701373166,50,0.8435318153594975,n_types_20,52
+n_types_20,zenodo_cleaned,stroke_width,52,0.9999999999999998,52,0.834349107780217,n_types_20,52
+n_types_50,wikimedia_matched,shape_raw,52,0.9959616851635884,51,0.8597783835644967,n_types_50,52
+n_types_50,wikimedia_matched,shape_stroke_normalized,52,0.9712141839985597,50,0.872367137216024,n_types_50,52
+n_types_50,wikimedia_matched,stroke_width,52,1.0,52,0.834349107780217,n_types_50,52
+n_types_50,zenodo_cleaned,shape_raw,52,0.994138827049184,51,0.8597783835644968,n_types_50,52
+n_types_50,zenodo_cleaned,shape_stroke_normalized,52,0.9849773211267797,52,0.8723671372160239,n_types_50,52
+n_types_50,zenodo_cleaned,stroke_width,52,0.9999999999999998,52,0.834349107780217,n_types_50,52
+n_types_80,wikimedia_matched,shape_raw,52,0.9939741949977282,51,0.8640878907923033,n_types_80,52
+n_types_80,wikimedia_matched,shape_stroke_normalized,52,0.978103337034609,49,0.8008246510622542,n_types_80,52
+n_types_80,wikimedia_matched,stroke_width,52,1.0,52,0.834349107780217,n_types_80,52
+n_types_80,zenodo_cleaned,shape_raw,52,0.9943024284879896,51,0.8640878907923034,n_types_80,52
+n_types_80,zenodo_cleaned,shape_stroke_normalized,52,0.9709381441143158,51,0.8008246510622541,n_types_80,52
+n_types_80,zenodo_cleaned,stroke_width,52,0.9999999999999998,52,0.834349107780217,n_types_80,52
+patch_24,wikimedia_matched,shape_raw,52,0.9600129720974573,51,0.8234008296571698,patch_24,52
+patch_24,wikimedia_matched,shape_stroke_normalized,52,0.8477962014514507,46,0.5427077443291201,patch_24,52
+patch_24,wikimedia_matched,stroke_width,52,0.9829840379263105,49,0.8374025639608497,patch_24,52
+patch_24,zenodo_cleaned,shape_raw,52,0.9098783872373327,48,0.8234008296571699,patch_24,52
+patch_24,zenodo_cleaned,shape_stroke_normalized,52,0.4736356512050463,31,0.5427077443291201,patch_24,52
+patch_24,zenodo_cleaned,stroke_width,52,0.9825596905767212,51,0.8374025639608497,patch_24,52
+patch_40,wikimedia_matched,shape_raw,52,0.967807451047091,51,0.8447167821762744,patch_40,52
+patch_40,wikimedia_matched,shape_stroke_normalized,52,0.9134469023613211,47,0.8970674456366241,patch_40,52
+patch_40,wikimedia_matched,stroke_width,52,0.9763747252684557,51,0.7394929738042036,patch_40,52
+patch_40,zenodo_cleaned,shape_raw,52,0.9737452426562849,52,0.8447167821762745,patch_40,52
+patch_40,zenodo_cleaned,shape_stroke_normalized,52,0.9546152622582642,50,0.8970674456366241,patch_40,52
+patch_40,zenodo_cleaned,stroke_width,52,0.9702565412479494,50,0.7394929738042036,patch_40,52
+seed_1,wikimedia_matched,shape_raw,52,0.9930167380101323,50,0.873775757417446,seed_1,52
+seed_1,wikimedia_matched,shape_stroke_normalized,52,0.9697475141995077,50,0.8376411850721726,seed_1,52
+seed_1,wikimedia_matched,stroke_width,52,1.0,52,0.834349107780217,seed_1,52
+seed_1,zenodo_cleaned,shape_raw,52,0.9966841769916978,51,0.8737757574174461,seed_1,52
+seed_1,zenodo_cleaned,shape_stroke_normalized,52,0.9633365892818446,51,0.8376411850721727,seed_1,52
+seed_1,zenodo_cleaned,stroke_width,52,0.9999999999999998,52,0.834349107780217,seed_1,52
+seed_2,wikimedia_matched,shape_raw,52,0.9948705564462433,51,0.8738863682838756,seed_2,52
+seed_2,wikimedia_matched,shape_stroke_normalized,52,0.9714079303805638,51,0.8254918465994475,seed_2,52
+seed_2,wikimedia_matched,stroke_width,52,1.0,52,0.834349107780217,seed_2,52
+seed_2,zenodo_cleaned,shape_raw,52,0.9972550008396622,51,0.8738863682838756,seed_2,52
+seed_2,zenodo_cleaned,shape_stroke_normalized,52,0.9848078632418765,52,0.8254918465994476,seed_2,52
+seed_2,zenodo_cleaned,stroke_width,52,0.9999999999999998,52,0.834349107780217,seed_2,52
+threshold_15,wikimedia_matched,shape_raw,52,0.9780740972945183,50,0.8782840563136255,baseline (threshold applies to Wikimedia only),52
+threshold_15,wikimedia_matched,shape_stroke_normalized,52,0.9263432772894289,49,0.8940620603071359,baseline (threshold applies to Wikimedia only),52
+threshold_15,wikimedia_matched,stroke_width,52,0.989293841102753,50,0.8492959491360071,baseline (threshold applies to Wikimedia only),52
+threshold_9,wikimedia_matched,shape_raw,52,0.9838532243651333,51,0.8335783807056609,baseline (threshold applies to Wikimedia only),52
+threshold_9,wikimedia_matched,shape_stroke_normalized,52,0.9629604185702517,50,0.816175922758479,baseline (threshold applies to Wikimedia only),52
+threshold_9,wikimedia_matched,stroke_width,52,0.9737273919266148,50,0.8191886776666939,baseline (threshold applies to Wikimedia only),52
