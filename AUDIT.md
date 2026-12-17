@@ -1,4 +1,4 @@
-# Figure and table audit: status (7 December 2026)
+# Figure and table audit: status (17 December 2026)
 
 All checks were read-only. No model was refitted and no original output was changed. The evidence bundles, with their scripts, inputs and results, are kept outside this repository because they contain source imagery or unpublished material.
 
@@ -32,3 +32,11 @@ All checks were read-only. No model was refitted and no original output was chan
 4. Image-reuse permission remains pending. Do not interpret public download access as publication permission.
 5. Final publication-size figure typography requires review. Current TIFF exports satisfy the checked file-format bounds, but typography is not certified.
 6. No archival release or DOI has been created yet.
+
+## Audit 18a: V18 submission materials (17 December 2026)
+
+The entries above are kept as written on 6 and 7 December. `publication/v18/` adds S2 File of the V18 submission unchanged (69 files under its `SHA256SUMS.txt`, plus the manifest). The following checks ran on 17 December in disposable copies, each in a fresh Python 3.12 environment built from that folder's `requirements.txt`. No model was refitted and no reported result was changed.
+
+- **Appearance analysis** (`publication/v18/appearance/`): `compare.py` and `verify.py` run from the supplied fold-specific targets, with no images needed. All 27 comparisons in `results/summary.csv` match the archived table, with identical counts of folds improved and a largest absolute difference of 5.6e-14. `verify.py` rechecks 936 component-weighted predictions (largest difference 3.2e-15). The image-dependent steps (`extract.py`, `validate.py`, `targets.py`) were not run.
+- **Main figures** (`publication/v18/figures/`): run on the Wikimedia JPEG, whose SHA-256 matched the value in the S2 README. `extract.py` and `units.py` reproduce the column split, the three ink masks, the 30 selected components and the saved line and component counts for Columns 1, 10, 20, 29, 40 and 50. In the `figures.py` output, compared with the V18 TIFFs, Figs 3, 4 and 6 are pixel-identical. Figs 2 and 5 differ by at most one intensity level, in 3,088 and 84 pixels. In Fig 1, panel A's image pair and three arrows match. The only differences above rounding are in the 54-column thumbnail strip under the photograph (about 12,500 pixels), which is consistent with resampling of the small thumbnails. `PyMuPDF` is not pinned in `figures/requirements.txt`; version 2.2 was used.
+- **Scope:** these checks rebuild figures from archived numerical tables, plus a partial rerun of image extraction (column split, masks, line counts for six columns). This is not a full image-to-results rerun and not an independent replication. Relation to the remaining limits above: for item 1 (Fig 3), the V18 figure now regenerates from saved tables, but this is not the original October export. For item 2 (Fig 5), the V18 scroll strip is newly rendered from the JPEG; the original thumbnails remain lost. Item 3 (full image-to-results reproducibility) is narrowed but not closed: clean-environment runs now cover these two V18 workflows only. Item 4 (image-reuse permission) is unchanged.
