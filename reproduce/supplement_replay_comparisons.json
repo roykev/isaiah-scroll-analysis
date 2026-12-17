@@ -1,0 +1,90 @@
+{
+  "description": "S7\u2013S11 replay from reproduce/render_supplement.py compared with the manuscript-submission rasters (plos_submission_20261207/figures). Replay rerun on the author's machine on 7 Dec 2026 with matplotlib 3.11.2, seaborn 0.13.2, pandas 2.3.3, numpy 2.4.6.",
+  "comparisons": [
+    {
+      "figure": "S7",
+      "manuscript_file": "descriptive_pcs_by_column_wikimedia_matched_shape_raw.png",
+      "replay_file": "pcs_by_column_wikimedia_matched_shape_raw.png",
+      "manuscript_sha256": "783556756738b69bd77ad3f462e375a6b57636423974b658d1bd555016c3ef36",
+      "replay_sha256": "783556756738b69bd77ad3f462e375a6b57636423974b658d1bd555016c3ef36",
+      "size": [
+        1759,
+        1524
+      ],
+      "replay_size": [
+        1759,
+        1524
+      ],
+      "pixels_identical": true,
+      "file_bytes_identical": true
+    },
+    {
+      "figure": "S8",
+      "manuscript_file": "descriptive_pcs_by_column_wikimedia_matched_shape_stroke_normalized.png",
+      "replay_file": "pcs_by_column_wikimedia_matched_shape_stroke_normalized.png",
+      "manuscript_sha256": "04b2b538139931601fa1aeabfb693bde2a8e7cb307ff0eed8c9279905fd34d1e",
+      "replay_sha256": "04b2b538139931601fa1aeabfb693bde2a8e7cb307ff0eed8c9279905fd34d1e",
+      "size": [
+        1863,
+        1524
+      ],
+      "replay_size": [
+        1863,
+        1524
+      ],
+      "pixels_identical": true,
+      "file_bytes_identical": true
+    },
+    {
+      "figure": "S9",
+      "manuscript_file": "descriptive_pcs_by_column_zenodo_cleaned_shape_raw.png",
+      "replay_file": "pcs_by_column_zenodo_cleaned_shape_raw.png",
+      "manuscript_sha256": "9882e1855768eeb9c4bb5bcbb26e469f527e13a6544b6fb33ca796e2f52a7b3d",
+      "replay_sha256": "9882e1855768eeb9c4bb5bcbb26e469f527e13a6544b6fb33ca796e2f52a7b3d",
+      "size": [
+        1733,
+        1524
+      ],
+      "replay_size": [
+        1733,
+        1524
+      ],
+      "pixels_identical": true,
+      "file_bytes_identical": true
+    },
+    {
+      "figure": "S10",
+      "manuscript_file": "descriptive_pcs_by_column_zenodo_cleaned_shape_stroke_normalized.png",
+      "replay_file": "pcs_by_column_zenodo_cleaned_shape_stroke_normalized.png",
+      "manuscript_sha256": "68afcfb5496c52c4d59ca11d08c180df7ee74a6c0c4753566b6dadb80908e706",
+      "replay_sha256": "68afcfb5496c52c4d59ca11d08c180df7ee74a6c0c4753566b6dadb80908e706",
+      "size": [
+        1837,
+        1524
+      ],
+      "replay_size": [
+        1837,
+        1524
+      ],
+      "pixels_identical": true,
+      "file_bytes_identical": true
+    },
+    {
+      "figure": "S11",
+      "manuscript_file": "descriptive_trend_by_column.png",
+      "replay_file": "trend_by_column.png",
+      "manuscript_sha256": "557f399291cc9ab3f6f190f464354ba2b92cbe11b9913fed800af328ce0de685",
+      "replay_sha256": "557f399291cc9ab3f6f190f464354ba2b92cbe11b9913fed800af328ce0de685",
+      "size": [
+        1800,
+        1680
+      ],
+      "replay_size": [
+        1800,
+        1680
+      ],
+      "pixels_identical": true,
+      "file_bytes_identical": true
+    }
+  ]
+}

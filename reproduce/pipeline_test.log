@@ -1,0 +1,9 @@
+# python pipeline/test_scroll_lines_v4.py, run from repo root, 7 Dec 2026 (Python 3.12.9, LOKY_MAX_CPU_COUNT=1). Exit status 0.
+# NOTE: the runner prints 'passed' after every test function, including one that returned early.
+# test_cache_signature_detects_changes was SKIPPED (no column crops), not passed: 4 passed, 1 skipped.
+  (skipped: no column crops)
+passed test_cache_signature_detects_changes
+passed test_held_out_values_cannot_change_training_cut_or_side
+passed test_json_has_no_nan
+passed test_reference_side_rule
+passed test_synthetic_folds_get_the_right_side_or_ambiguity

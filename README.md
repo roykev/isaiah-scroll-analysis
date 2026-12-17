@@ -1,6 +1,6 @@
 # Great Isaiah Scroll (1QIsa-a): unsupervised line-level analysis
 
-Code for *Revealing spatial structure in the Great Isaiah Scroll through minimalist unsupervised analysis* (working revision, 12 October 2026). It covers column- and line-level letter-shape extraction, held-out side assignment, validation and calibration, position-free unit analyses, and the scripts that build the manuscript's figures and tables.
+Code for *Revealing spatial structure in the Great Isaiah Scroll through minimalist unsupervised analysis* (submission preparation, 7 December 2026). It covers column- and line-level letter-shape extraction, held-out side assignment, validation and calibration, position-free unit analyses, and the scripts that build the manuscript's figures and tables.
 
 **Status:** a research archive, not a packaged release. Each run folder keeps the code exactly as it was frozen when that run was made, so the same pipeline file can appear in several runs. Nothing was re-executed when this repository was assembled.
 
@@ -45,9 +45,22 @@ Get the data as described in `data/README.md`. Run the v4 tests with `python pip
 
 - Several scripts contain absolute paths from the author's machine (`/home/roy/...`). Pass paths on the command line where a script supports it, or edit them.
 - Run scripts expect to be started from their own run folder, because they import siblings with `sys.path.insert(0, 'code')`. Several also need parent runs' outputs or the source imagery.
-- The numerical provenance of Fig 3 is still unresolved, according to the latest revision notes.
+- Fig 3 numerical provenance has been verified from saved tables. Its original run environment was not recorded; later same-code checks are separately documented.
 - Tables larger than 5 MB are left out (bootstrap/permutation replicates). See `PROVENANCE.csv`.
 
 ## License
 
 The code is under the MIT License (see `LICENSE`). Data is not covered; see `data/README.md`.
+
+## Saved-output replay (7 December 2026)
+
+The revised requirements install in a clean Python 3.12 environment. The OpenCV distribution pin is `5.0.0.93` (runtime version `5.0.0`). Plotting versions are pinned to the environment that reproduced S7–S11 exactly. This is a reconstructed environment, not an original run record.
+
+```bash
+python reproduce/render_supplement.py --output replay
+python pipeline/test_scroll_lines_v4.py
+```
+
+The replay rebuilds S6 from two saved consensus matrices and S7–S11 from saved scores. S7–S11 are byte-identical to the manuscript-submission rasters; file hashes are in `reproduce/supplement_replay_comparisons.json`. No image extraction or PCA/model refitting is performed. The pipeline test script passes its four runnable checks. Its crop-dependent cache-signature check is skipped because the input crops are absent, although the runner still prints "passed" for it (see `reproduce/pipeline_test.log`). This does not establish full image-to-results reproducibility.
+
+`reproduce/full_wikimedia_vector_metadata.json` records author-verified dimensions for an excluded local NPZ and its archived manifest hash; the binary was not independently inspected here.

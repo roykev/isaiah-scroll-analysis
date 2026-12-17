@@ -1,0 +1,11 @@
+{
+  "source_file": "runs/isaiah_run_20261005T112916Z/results/letter_vectors.npz",
+  "sha256_recorded_in_run_manifest": "d2fa362e420817a9e7362fdebe15877179075415383f82b80355bb21a01d3f83",
+  "array_names_from_frozen_writer_code": ["shape_raw", "shape_thin", "global_line"],
+  "shapes_reported_by_author_local_inspection": {
+    "shape_raw": [47405, 72],
+    "shape_thin": [47405, 37]
+  },
+  "verification_scope": "Array dimensions reported by author after local read-only inspection, 6 Dec 2026. Binary absent from public repository and not independently opened in this workspace. SHA-256 taken independently from public run manifest. shape_thin is the normalized-shape representation.",
+  "variant_warning": "Zenodo cleaned full-data dimensions are 75/36; direct variant is distinct and is not used for the manuscript comparison."
+}

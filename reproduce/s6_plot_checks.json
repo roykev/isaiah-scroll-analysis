@@ -1,0 +1,20 @@
+[
+  {
+    "file": "consensus_leave_one_shape_out.csv",
+    "shape": [
+      54,
+      54
+    ],
+    "all_plotted_values_identical": true,
+    "sha256": "d030e0883171fe4c208547fc1ea2939ddb78302c224f5ff053660d0d112b85a1"
+  },
+  {
+    "file": "consensus_random_half.csv",
+    "shape": [
+      54,
+      54
+    ],
+    "all_plotted_values_identical": true,
+    "sha256": "4d3ce378f2fa1c6874f5f5e304614d605b95ac7ed9624d3984395c1dc1b1f913"
+  }
+]

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the article and identify the archived code version used."
+title: "Great Isaiah Scroll: minimalist unsupervised spatial analysis"
+authors:
+  - family-names: Varshavsky
+    given-names: Roy
+    affiliation: "Nous Technologies LTD, Even Yehuda, Israel"
+    orcid: "https://orcid.org/0009-0007-7696-3603"
+repository-code: "https://github.com/roykev/isaiah-scroll-analysis"
+license: MIT
+type: software
